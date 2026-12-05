@@ -3963,11 +3963,15 @@ export class ServiceAPI extends ManageBaseAPI {
     })
   }
 
-  postServiceTicketsSearch(filterValues: FilterValues): Promise<Array<Ticket>> {
+  postServiceTicketsSearch(
+    filterValues: FilterValues,
+    params: CommonParameters<Ticket> = {},
+  ): Promise<Array<Ticket>> {
     return this.request({
       path: `/service/tickets/search`,
       method: 'post',
       data: filterValues,
+      params,
     })
   }
 

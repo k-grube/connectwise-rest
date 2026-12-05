@@ -2111,11 +2111,15 @@ export class ProjectAPI extends ManageBaseAPI {
     })
   }
 
-  postProjectTicketsSearch(filterValues: FilterValues): Promise<Array<ProjectTicket>> {
+  postProjectTicketsSearch(
+    filterValues: FilterValues,
+    params: CommonParameters<ProjectTicket> = {},
+  ): Promise<Array<ProjectTicket>> {
     return this.request({
       path: `/project/tickets/search`,
       method: 'post',
       data: filterValues,
+      params,
     })
   }
 }

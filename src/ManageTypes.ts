@@ -99552,7 +99552,11 @@ export interface operations {
     };
     postProjectTicketsSearch: {
         parameters: {
-            query?: never;
+            query?: {
+                fields?: string;
+                page?: number | null;
+                pageSize?: number | null;
+            };
             header: {
                 clientId: string;
             };
@@ -120603,7 +120607,11 @@ export interface operations {
     };
     postServiceTicketsSearch: {
         parameters: {
-            query?: never;
+            query?: {
+                fields?: string;
+                page?: number | null;
+                pageSize?: number | null;
+            };
             header: {
                 clientId: string;
             };

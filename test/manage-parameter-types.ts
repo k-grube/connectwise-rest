@@ -1,8 +1,10 @@
 import { expectTypeOf } from 'expect-type'
 import type { CommonParameters } from '../src/ManageAPI'
-import type { ServiceAPI, Ticket as ManageTicket } from '../src/Manage/ServiceAPI'
+import type { ProjectAPI, ProjectTicket } from '../src/Manage/ProjectAPI'
+import type { FilterValues, ServiceAPI, Ticket as ManageTicket } from '../src/Manage/ServiceAPI'
 
 declare const serviceApi: ServiceAPI
+declare const projectApi: ProjectAPI
 
 const serviceTickets = serviceApi.getServiceTickets({
   fields: ['id', 'summary', 'company/id'],
@@ -13,6 +15,13 @@ const serviceTickets = serviceApi.getServiceTickets({
 })
 
 expectTypeOf(serviceTickets).toEqualTypeOf<Promise<ManageTicket[]>>()
+
+expectTypeOf(serviceApi.postServiceTicketsSearch).toEqualTypeOf<
+  (filter: FilterValues, params?: CommonParameters<ManageTicket>) => Promise<ManageTicket[]>
+>()
+expectTypeOf(projectApi.postProjectTicketsSearch).toEqualTypeOf<
+  (filter: FilterValues, params?: CommonParameters<ProjectTicket>) => Promise<ProjectTicket[]>
+>()
 
 const ticketParams: CommonParameters<ManageTicket> = {
   fields: ['id', 'company/id'],
