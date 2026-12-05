@@ -126,6 +126,26 @@ function normalizeManageSpec(input) {
     }
     paths[path] = item
   }
+
+  // The vendor spec omits projection and paging on ticket searches. Reuse those
+  // query declarations from the matching list operations.
+  for (const path of ['/project/tickets', '/service/tickets']) {
+    const search = paths[`${path}/search`]?.post
+    if (!search) {
+      continue
+    }
+    const parameters = search.parameters ?? []
+    const missingParameters = (paths[path]?.get?.parameters ?? []).filter(
+      ({ in: location, name }) =>
+        location === 'query' &&
+        ['fields', 'page', 'pageSize'].includes(name) &&
+        !parameters.some((parameter) => parameter.in === location && parameter.name === name),
+    )
+    if (missingParameters.length) {
+      search.parameters = [...parameters, ...missingParameters]
+    }
+  }
+
   spec.paths = paths
   return spec
 }
