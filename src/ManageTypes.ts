@@ -56292,7 +56292,9 @@ export interface operations {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/octet-stream": string;
+                };
             };
         };
     };
@@ -60772,7 +60774,9 @@ export interface operations {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/octet-stream": string;
+                };
             };
         };
     };
@@ -74021,7 +74025,9 @@ export interface operations {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/pdf": string;
+                };
             };
             /** @description Reporting Services did not return a PDF (HTML error, connectivity, or misconfiguration). */
             502: {
@@ -99552,7 +99558,11 @@ export interface operations {
     };
     postProjectTicketsSearch: {
         parameters: {
-            query?: never;
+            query?: {
+                fields?: string;
+                page?: number | null;
+                pageSize?: number | null;
+            };
             header: {
                 clientId: string;
             };
@@ -114766,7 +114776,9 @@ export interface operations {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/octet-stream": string;
+                };
             };
         };
     };
@@ -120603,7 +120615,11 @@ export interface operations {
     };
     postServiceTicketsSearch: {
         parameters: {
-            query?: never;
+            query?: {
+                fields?: string;
+                page?: number | null;
+                pageSize?: number | null;
+            };
             header: {
                 clientId: string;
             };
@@ -124500,7 +124516,9 @@ export interface operations {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "text/html": string;
+                };
             };
         };
     };
@@ -130316,7 +130334,9 @@ export interface operations {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/octet-stream": string;
+                };
             };
         };
     };
@@ -132988,7 +133008,9 @@ export interface operations {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/octet-stream": string;
+                };
             };
         };
     };
@@ -144765,7 +144787,9 @@ export interface operations {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/vnd.connectwise.com+json; version=2026.11": components["schemas"]["TimeEntry"];
+                };
             };
         };
     };

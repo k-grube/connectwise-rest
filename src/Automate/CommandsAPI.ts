@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, stringPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 type schemas = components['schemas']
@@ -21,7 +21,7 @@ export class CommandsAPI extends AutomateBaseAPI {
 
   getCommand(entityId: string, params: CommonParameters = {}): Promise<LabTechModelsCommand> {
     return this.request({
-      path: `/api/v1/Commands/${entityId}`,
+      path: `/api/v1/Commands/${stringPathParam('entityId', entityId)}`,
       method: 'get',
       params,
     })

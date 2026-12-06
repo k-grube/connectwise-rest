@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 type schemas = components['schemas']
@@ -24,7 +24,7 @@ export class ConfigurationsAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTypeQuestionInfo> = {},
   ): Promise<ConfigurationTypeQuestionInfo> {
     return this.request({
-      path: `/configurations/types/${grandparentId}/questions/${parentId}/values/${id}/info`,
+      path: `/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -36,7 +36,7 @@ export class ConfigurationsAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTypeQuestionValueInfo> = {},
   ): Promise<Array<ConfigurationTypeQuestionValueInfo>> {
     return this.request({
-      path: `/configurations/types/${grandparentId}/questions/${parentId}/values/info`,
+      path: `/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/info`,
       method: 'get',
       params,
     })
@@ -48,7 +48,7 @@ export class ConfigurationsAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/configurations/types/${grandparentId}/questions/${parentId}/values/info/count`,
+      path: `/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/info/count`,
       method: 'get',
       params,
     })
@@ -60,7 +60,7 @@ export class ConfigurationsAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTypeQuestionInfo> = {},
   ): Promise<ConfigurationTypeQuestionInfo> {
     return this.request({
-      path: `/configurations/types/${parentId}/questions/${id}/info`,
+      path: `/configurations/types/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -71,7 +71,7 @@ export class ConfigurationsAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTypeQuestionInfo> = {},
   ): Promise<Array<ConfigurationTypeQuestionInfo>> {
     return this.request({
-      path: `/configurations/types/${parentId}/questions/info`,
+      path: `/configurations/types/${integerPathParam('parentId', parentId)}/questions/info`,
       method: 'get',
       params,
     })
@@ -82,7 +82,7 @@ export class ConfigurationsAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/configurations/types/${parentId}/questions/info/count`,
+      path: `/configurations/types/${integerPathParam('parentId', parentId)}/questions/info/count`,
       method: 'get',
       params,
     })

@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 type schemas = components['schemas']
@@ -51,7 +51,7 @@ export class MonitorsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsMonitorHistory>> {
     return this.request({
-      path: `/api/v1/MonitorHistory/${monitorId}`,
+      path: `/api/v1/MonitorHistory/${integerPathParam('monitorId', monitorId)}`,
       method: 'get',
       params,
     })
@@ -62,7 +62,7 @@ export class MonitorsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsMonitorsMonitorCollectedDatapoint>> {
     return this.request({
-      path: `/api/v1/Monitors/${monitorId}/CollectedData/DailyAverages`,
+      path: `/api/v1/Monitors/${integerPathParam('monitorId', monitorId)}/CollectedData/DailyAverages`,
       method: 'get',
       params,
     })
@@ -73,7 +73,7 @@ export class MonitorsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsMonitorsMonitorCollectedDatapoint>> {
     return this.request({
-      path: `/api/v1/Monitors/${monitorId}/CollectedData/MonthlyAverages`,
+      path: `/api/v1/Monitors/${integerPathParam('monitorId', monitorId)}/CollectedData/MonthlyAverages`,
       method: 'get',
       params,
     })
@@ -84,7 +84,7 @@ export class MonitorsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsMonitorsMonitorCollectedDatapoint>> {
     return this.request({
-      path: `/api/v1/Monitors/${monitorId}/CollectedData/WeeklyAverages`,
+      path: `/api/v1/Monitors/${integerPathParam('monitorId', monitorId)}/CollectedData/WeeklyAverages`,
       method: 'get',
       params,
     })
@@ -95,7 +95,7 @@ export class MonitorsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsMonitorsMonitorCollectedDatapoint>> {
     return this.request({
-      path: `/api/v1/Monitors/${monitorId}/CollectedData/YearlyAverages`,
+      path: `/api/v1/Monitors/${integerPathParam('monitorId', monitorId)}/CollectedData/YearlyAverages`,
       method: 'get',
       params,
     })
@@ -106,7 +106,7 @@ export class MonitorsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechRepositoriesMySQLDomainModelsMonitorDataCollectionSettings> {
     return this.request({
-      path: `/api/v1/Monitors/${monitorId}/DataCollectionSettings`,
+      path: `/api/v1/Monitors/${integerPathParam('monitorId', monitorId)}/DataCollectionSettings`,
       method: 'get',
       params,
     })

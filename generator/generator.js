@@ -26,18 +26,10 @@ const getResponseTypeInfo = ({ responses, types }) => {
     return toResponseTypeInfo('NoContentResponse')
   }
 
-  const { description, content } = getSuccessResponse(responses)
+  const { content } = getSuccessResponse(responses)
 
-  if (responses.default) {
+  if (responses.default || !content) {
     return toResponseTypeInfo('any')
-  }
-
-  if (!content) {
-    if (description?.startsWith('PDF attachment')) {
-      return toResponseTypeInfo('PDFResponse')
-    }
-    const typeName = description.split(' ').pop()
-    return toResponseTypeInfo(typeName)
   }
 
   const { schema } = content[Object.keys(content).pop()]
@@ -89,12 +81,6 @@ const typeMapSanitize = (input = '') => {
   switch (input) {
     case 'integer':
       return 'number'
-    case 'application/octet-stream':
-      return 'OctetStreamResponse'
-    case 'application/pdf':
-      return 'PDFResponse'
-    case 'text/html':
-      return 'HTMLResponse'
     default:
       return sanitizeType(input)
   }
@@ -127,6 +113,8 @@ function generateAPIClass({ apiName, operations = [], generatorType }) {
   const requestBodies = {}
   // whether any operation in this section needs the toFormData helper
   let usedToFormData = false
+  // path argument helpers used by this section
+  const usedPathHelpers = new Set()
 
   // First pass: count methodName usage within this section so we can disambiguate
   // collisions (distinct paths with the same stripped operationId).
@@ -271,7 +259,28 @@ function generateAPIClass({ apiName, operations = [], generatorType }) {
             functionParams.push(`${parameter.name}: ${tsType}`)
           })
         }
-        requestParams.push(`path: \`${url.replaceAll(/({.+?})/g, (_, p1) => `$${p1}`)}\``)
+        // Check each path argument at runtime, as untyped callers can pass any
+        // value and the URL parser would resolve one like `..` to another path.
+        const methodPathHelpers = new Set()
+        const pathTemplate = url.replaceAll(/{(.+?)}/g, (placeholder, name, offset) => {
+          const schema = referencedPathParams.find((p) => p.name === name)?.schema ?? {}
+          // A referenced or composite schema needs its own check, even beside a type.
+          const inline = !['$ref', 'allOf', 'anyOf', 'oneOf', 'not'].some((key) => key in schema)
+          const type = inline ? schema.type : undefined
+          const helper =
+            type === 'integer' ? 'integerPathParam' : type === 'string' ? 'stringPathParam' : null
+          if (!helper) {
+            throw new Error(`No check for path parameter ${name} of ${method} ${url}`)
+          }
+          const end = offset + placeholder.length
+          if (type === 'string' && (url[offset - 1] !== '/' || (url[end] ?? '/') !== '/')) {
+            // Its check keeps a whole segment apart, not part of one.
+            throw new Error(`Path parameter ${name} of ${method} ${url} shares its segment`)
+          }
+          methodPathHelpers.add(helper)
+          return `\${${helper}('${name}', ${name})}`
+        })
+        requestParams.push(`path: \`${pathTemplate}\``)
         requestParams.push(`method: '${method}'`)
 
         if (
@@ -319,10 +328,8 @@ function generateAPIClass({ apiName, operations = [], generatorType }) {
             returnType = 'OctetStreamResponse'
           } else if (contentTypes.includes('text/html')) {
             responseTypeHint = 'text'
+            returnType = 'HTMLResponse'
           }
-        } else if (response?.description?.startsWith('PDF attachment')) {
-          // Manage's customer statement endpoint describes its PDF only in prose.
-          responseTypeHint = 'arraybuffer'
         }
 
         if (!returnType) {
@@ -341,6 +348,15 @@ function generateAPIClass({ apiName, operations = [], generatorType }) {
           functionParams.push(`params: ${commonParametersType} = {}`)
           requestParams.push(`params`)
         }
+
+        // An argument named as a check the method calls would hide it.
+        for (const param of functionParams) {
+          const name = param.split(':')[0]
+          if (methodPathHelpers.has(name)) {
+            throw new Error(`Argument ${name} of ${method} ${url} hides its check`)
+          }
+        }
+        methodPathHelpers.forEach((helper) => usedPathHelpers.add(helper))
 
         return `
    ${emittedName}(${functionParams.map((param) => param).join(', ')}): Promise<${returnType}> {
@@ -367,6 +383,7 @@ function generateAPIClass({ apiName, operations = [], generatorType }) {
   if (usedToFormData) {
     baseImports.push('toFormData')
   }
+  baseImports.push(...[...usedPathHelpers].sort())
 
   // Only import helper types actually referenced by the emitted functions.
   const joinedFns = functions.join('\n')

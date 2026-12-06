@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse } from '../types'
@@ -69,7 +69,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Campaign> = {},
   ): Promise<Campaign> {
     return this.request({
-      path: `/marketing/campaigns/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -77,14 +77,14 @@ export class MarketingAPI extends ManageBaseAPI {
 
   deleteMarketingCampaignsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/campaigns/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putMarketingCampaignsById(id: number, campaign: Campaign): Promise<Campaign> {
     return this.request({
-      path: `/marketing/campaigns/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('id', id)}`,
       method: 'put',
       data: campaign,
     })
@@ -95,7 +95,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Campaign> {
     return this.request({
-      path: `/marketing/campaigns/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -106,7 +106,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<ActivityReference> = {},
   ): Promise<Array<ActivityReference>> {
     return this.request({
-      path: `/marketing/campaigns/${id}/activities`,
+      path: `/marketing/campaigns/${integerPathParam('id', id)}/activities`,
       method: 'get',
       params,
     })
@@ -117,7 +117,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/marketing/campaigns/${id}/activities/count`,
+      path: `/marketing/campaigns/${integerPathParam('id', id)}/activities/count`,
       method: 'get',
       params,
     })
@@ -128,7 +128,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityReference> = {},
   ): Promise<Array<OpportunityReference>> {
     return this.request({
-      path: `/marketing/campaigns/${id}/opportunities`,
+      path: `/marketing/campaigns/${integerPathParam('id', id)}/opportunities`,
       method: 'get',
       params,
     })
@@ -139,7 +139,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/marketing/campaigns/${id}/opportunities/count`,
+      path: `/marketing/campaigns/${integerPathParam('id', id)}/opportunities/count`,
       method: 'get',
       params,
     })
@@ -150,7 +150,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<CampaignAudit> = {},
   ): Promise<Array<CampaignAudit>> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/audits`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/audits`,
       method: 'get',
       params,
     })
@@ -161,7 +161,7 @@ export class MarketingAPI extends ManageBaseAPI {
     campaignAudit: CampaignAudit,
   ): Promise<CampaignAudit> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/audits`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/audits`,
       method: 'post',
       data: campaignAudit,
     })
@@ -173,7 +173,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<CampaignAudit> = {},
   ): Promise<CampaignAudit> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/audits/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/audits/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -184,7 +184,7 @@ export class MarketingAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/audits/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/audits/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -195,7 +195,7 @@ export class MarketingAPI extends ManageBaseAPI {
     campaignAudit: CampaignAudit,
   ): Promise<CampaignAudit> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/audits/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/audits/${integerPathParam('id', id)}`,
       method: 'put',
       data: campaignAudit,
     })
@@ -207,7 +207,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CampaignAudit> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/audits/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/audits/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -218,7 +218,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/audits/count`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/audits/count`,
       method: 'get',
       params,
     })
@@ -229,7 +229,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<EmailOpened> = {},
   ): Promise<Array<EmailOpened>> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/emailsOpened`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/emailsOpened`,
       method: 'get',
       params,
     })
@@ -240,7 +240,7 @@ export class MarketingAPI extends ManageBaseAPI {
     emailOpened: EmailOpened,
   ): Promise<EmailOpened> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/emailsOpened`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/emailsOpened`,
       method: 'post',
       data: emailOpened,
     })
@@ -252,7 +252,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<EmailOpened> = {},
   ): Promise<EmailOpened> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/emailsOpened/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/emailsOpened/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -263,7 +263,7 @@ export class MarketingAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/emailsOpened/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/emailsOpened/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -274,7 +274,7 @@ export class MarketingAPI extends ManageBaseAPI {
     emailOpened: EmailOpened,
   ): Promise<EmailOpened> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/emailsOpened/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/emailsOpened/${integerPathParam('id', id)}`,
       method: 'put',
       data: emailOpened,
     })
@@ -286,7 +286,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<EmailOpened> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/emailsOpened/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/emailsOpened/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -297,7 +297,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/emailsOpened/count`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/emailsOpened/count`,
       method: 'get',
       params,
     })
@@ -308,7 +308,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<FormSubmitted> = {},
   ): Promise<Array<FormSubmitted>> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/formsSubmitted`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/formsSubmitted`,
       method: 'get',
       params,
     })
@@ -319,7 +319,7 @@ export class MarketingAPI extends ManageBaseAPI {
     formSubmitted: FormSubmitted,
   ): Promise<FormSubmitted> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/formsSubmitted`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/formsSubmitted`,
       method: 'post',
       data: formSubmitted,
     })
@@ -331,7 +331,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<FormSubmitted> = {},
   ): Promise<FormSubmitted> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/formsSubmitted/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/formsSubmitted/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -342,7 +342,7 @@ export class MarketingAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/formsSubmitted/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/formsSubmitted/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -353,7 +353,7 @@ export class MarketingAPI extends ManageBaseAPI {
     formSubmitted: FormSubmitted,
   ): Promise<FormSubmitted> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/formsSubmitted/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/formsSubmitted/${integerPathParam('id', id)}`,
       method: 'put',
       data: formSubmitted,
     })
@@ -365,7 +365,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<FormSubmitted> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/formsSubmitted/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/formsSubmitted/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -376,7 +376,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/formsSubmitted/count`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/formsSubmitted/count`,
       method: 'get',
       params,
     })
@@ -387,7 +387,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<LinkClicked> = {},
   ): Promise<Array<LinkClicked>> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/linksClicked`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/linksClicked`,
       method: 'get',
       params,
     })
@@ -398,7 +398,7 @@ export class MarketingAPI extends ManageBaseAPI {
     linkClicked: LinkClicked,
   ): Promise<LinkClicked> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/linksClicked`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/linksClicked`,
       method: 'post',
       data: linkClicked,
     })
@@ -410,7 +410,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<LinkClicked> = {},
   ): Promise<LinkClicked> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/linksClicked/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/linksClicked/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -421,7 +421,7 @@ export class MarketingAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/linksClicked/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/linksClicked/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -432,7 +432,7 @@ export class MarketingAPI extends ManageBaseAPI {
     linkClicked: LinkClicked,
   ): Promise<LinkClicked> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/linksClicked/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/linksClicked/${integerPathParam('id', id)}`,
       method: 'put',
       data: linkClicked,
     })
@@ -444,7 +444,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<LinkClicked> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/linksClicked/${id}`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/linksClicked/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -455,7 +455,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/marketing/campaigns/${parentId}/linksClicked/count`,
+      path: `/marketing/campaigns/${integerPathParam('parentId', parentId)}/linksClicked/count`,
       method: 'get',
       params,
     })
@@ -492,7 +492,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<CampaignStatus> = {},
   ): Promise<CampaignStatus> {
     return this.request({
-      path: `/marketing/campaigns/statuses/${id}`,
+      path: `/marketing/campaigns/statuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -500,7 +500,7 @@ export class MarketingAPI extends ManageBaseAPI {
 
   deleteMarketingCampaignsStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/campaigns/statuses/${id}`,
+      path: `/marketing/campaigns/statuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -510,7 +510,7 @@ export class MarketingAPI extends ManageBaseAPI {
     campaignStatus: CampaignStatus,
   ): Promise<CampaignStatus> {
     return this.request({
-      path: `/marketing/campaigns/statuses/${id}`,
+      path: `/marketing/campaigns/statuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: campaignStatus,
     })
@@ -521,7 +521,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CampaignStatus> {
     return this.request({
-      path: `/marketing/campaigns/statuses/${id}`,
+      path: `/marketing/campaigns/statuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -560,7 +560,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<CampaignSubTypeCampaignSubType> = {},
   ): Promise<CampaignSubTypeCampaignSubType> {
     return this.request({
-      path: `/marketing/campaigns/subTypes/${id}`,
+      path: `/marketing/campaigns/subTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -568,7 +568,7 @@ export class MarketingAPI extends ManageBaseAPI {
 
   deleteMarketingCampaignsSubTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/campaigns/subTypes/${id}`,
+      path: `/marketing/campaigns/subTypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -578,7 +578,7 @@ export class MarketingAPI extends ManageBaseAPI {
     campaignSubType: CampaignSubTypeCampaignSubType,
   ): Promise<CampaignSubTypeCampaignSubType> {
     return this.request({
-      path: `/marketing/campaigns/subTypes/${id}`,
+      path: `/marketing/campaigns/subTypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: campaignSubType,
     })
@@ -589,7 +589,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CampaignSubTypeCampaignSubType> {
     return this.request({
-      path: `/marketing/campaigns/subTypes/${id}`,
+      path: `/marketing/campaigns/subTypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -626,7 +626,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<CampaignType> = {},
   ): Promise<CampaignType> {
     return this.request({
-      path: `/marketing/campaigns/types/${id}`,
+      path: `/marketing/campaigns/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -634,14 +634,14 @@ export class MarketingAPI extends ManageBaseAPI {
 
   deleteMarketingCampaignsTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/campaigns/types/${id}`,
+      path: `/marketing/campaigns/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putMarketingCampaignsTypesById(id: number, campaignType: CampaignType): Promise<CampaignType> {
     return this.request({
-      path: `/marketing/campaigns/types/${id}`,
+      path: `/marketing/campaigns/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: campaignType,
     })
@@ -652,7 +652,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CampaignType> {
     return this.request({
-      path: `/marketing/campaigns/types/${id}`,
+      path: `/marketing/campaigns/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -663,7 +663,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<CampaignTypeInfo> = {},
   ): Promise<CampaignTypeInfo> {
     return this.request({
-      path: `/marketing/campaigns/types/${id}/info`,
+      path: `/marketing/campaigns/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -674,7 +674,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<TypeSubTypeCampaignSubType> = {},
   ): Promise<Array<TypeSubTypeCampaignSubType>> {
     return this.request({
-      path: `/marketing/campaigns/types/${parentId}/subTypes`,
+      path: `/marketing/campaigns/types/${integerPathParam('parentId', parentId)}/subTypes`,
       method: 'get',
       params,
     })
@@ -686,7 +686,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<TypeSubTypeCampaignSubType> = {},
   ): Promise<TypeSubTypeCampaignSubType> {
     return this.request({
-      path: `/marketing/campaigns/types/${parentId}/subTypes/${id}`,
+      path: `/marketing/campaigns/types/${integerPathParam('parentId', parentId)}/subTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -697,7 +697,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/marketing/campaigns/types/${parentId}/subTypes/count`,
+      path: `/marketing/campaigns/types/${integerPathParam('parentId', parentId)}/subTypes/count`,
       method: 'get',
       params,
     })
@@ -747,7 +747,7 @@ export class MarketingAPI extends ManageBaseAPI {
 
   getMarketingGroupsById(id: number, params: CommonParameters<Group> = {}): Promise<Group> {
     return this.request({
-      path: `/marketing/groups/${id}`,
+      path: `/marketing/groups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -755,14 +755,14 @@ export class MarketingAPI extends ManageBaseAPI {
 
   deleteMarketingGroupsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/groups/${id}`,
+      path: `/marketing/groups/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putMarketingGroupsById(id: number, group: Group): Promise<Group> {
     return this.request({
-      path: `/marketing/groups/${id}`,
+      path: `/marketing/groups/${integerPathParam('id', id)}`,
       method: 'put',
       data: group,
     })
@@ -770,7 +770,7 @@ export class MarketingAPI extends ManageBaseAPI {
 
   patchMarketingGroupsById(id: number, patchOperations: Array<PatchOperation>): Promise<Group> {
     return this.request({
-      path: `/marketing/groups/${id}`,
+      path: `/marketing/groups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -781,7 +781,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<GroupInfo> = {},
   ): Promise<GroupInfo> {
     return this.request({
-      path: `/marketing/groups/${id}/info`,
+      path: `/marketing/groups/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -792,7 +792,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/marketing/groups/${id}/usages`,
+      path: `/marketing/groups/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -803,7 +803,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/marketing/groups/${id}/usages/list`,
+      path: `/marketing/groups/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -814,7 +814,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<MarketingCompany> = {},
   ): Promise<Array<MarketingCompany>> {
     return this.request({
-      path: `/marketing/groups/${parentId}/companies`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/companies`,
       method: 'get',
       params,
     })
@@ -825,7 +825,7 @@ export class MarketingAPI extends ManageBaseAPI {
     marketingCompany: MarketingCompany,
   ): Promise<MarketingCompany> {
     return this.request({
-      path: `/marketing/groups/${parentId}/companies`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/companies`,
       method: 'post',
       data: marketingCompany,
     })
@@ -837,7 +837,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<MarketingCompany> = {},
   ): Promise<MarketingCompany> {
     return this.request({
-      path: `/marketing/groups/${parentId}/companies/${id}`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/companies/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -848,7 +848,7 @@ export class MarketingAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/groups/${parentId}/companies/${id}`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/companies/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -859,7 +859,7 @@ export class MarketingAPI extends ManageBaseAPI {
     marketingCompany: MarketingCompany,
   ): Promise<MarketingCompany> {
     return this.request({
-      path: `/marketing/groups/${parentId}/companies/${id}`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/companies/${integerPathParam('id', id)}`,
       method: 'put',
       data: marketingCompany,
     })
@@ -871,7 +871,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MarketingCompany> {
     return this.request({
-      path: `/marketing/groups/${parentId}/companies/${id}`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/companies/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -882,7 +882,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/marketing/groups/${parentId}/companies/count`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/companies/count`,
       method: 'get',
       params,
     })
@@ -893,7 +893,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<MarketingContact> = {},
   ): Promise<Array<MarketingContact>> {
     return this.request({
-      path: `/marketing/groups/${parentId}/contacts`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/contacts`,
       method: 'get',
       params,
     })
@@ -904,7 +904,7 @@ export class MarketingAPI extends ManageBaseAPI {
     marketingContact: MarketingContact,
   ): Promise<MarketingContact> {
     return this.request({
-      path: `/marketing/groups/${parentId}/contacts`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/contacts`,
       method: 'post',
       data: marketingContact,
     })
@@ -916,7 +916,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<MarketingContact> = {},
   ): Promise<MarketingContact> {
     return this.request({
-      path: `/marketing/groups/${parentId}/contacts/${id}`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -927,7 +927,7 @@ export class MarketingAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/marketing/groups/${parentId}/contacts/${id}`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -938,7 +938,7 @@ export class MarketingAPI extends ManageBaseAPI {
     marketingContact: MarketingContact,
   ): Promise<MarketingContact> {
     return this.request({
-      path: `/marketing/groups/${parentId}/contacts/${id}`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'put',
       data: marketingContact,
     })
@@ -950,7 +950,7 @@ export class MarketingAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MarketingContact> {
     return this.request({
-      path: `/marketing/groups/${parentId}/contacts/${id}`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -961,7 +961,7 @@ export class MarketingAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/marketing/groups/${parentId}/contacts/count`,
+      path: `/marketing/groups/${integerPathParam('parentId', parentId)}/contacts/count`,
       method: 'get',
       params,
     })

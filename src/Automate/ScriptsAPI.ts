@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam, stringPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 import { NoContentResponse } from '../types'
@@ -61,7 +61,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechModelsScriptFolder> {
     return this.request({
-      path: `/api/v1/ScriptFolders/${entityId}`,
+      path: `/api/v1/ScriptFolders/${stringPathParam('entityId', entityId)}`,
       method: 'get',
       params,
     })
@@ -71,7 +71,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
     entityId: string,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/ScriptFolders/${entityId}`,
+      path: `/api/v1/ScriptFolders/${stringPathParam('entityId', entityId)}`,
       method: 'delete',
     })
   }
@@ -81,7 +81,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<LabTechModelsScriptFolder> {
     return this.request({
-      path: `/api/v1/ScriptFolders/${entityId}`,
+      path: `/api/v1/ScriptFolders/${stringPathParam('entityId', entityId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -109,7 +109,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
 
   deleteScriptSchedule(scheduledId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Scripting/ScriptSchedules/${scheduledId}`,
+      path: `/api/v1/Scripting/ScriptSchedules/${integerPathParam('scheduledId', scheduledId)}`,
       method: 'delete',
     })
   }
@@ -119,7 +119,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<AutomateApiDomainContractsScriptsScheduledScript> {
     return this.request({
-      path: `/api/v1/Scripting/ScriptSchedules/${scheduledId}`,
+      path: `/api/v1/Scripting/ScriptSchedules/${integerPathParam('scheduledId', scheduledId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -143,7 +143,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
 
   getScriptCopyAsync(scriptId: number): Promise<number> {
     return this.request({
-      path: `/api/v1/Scripts/${scriptId}/Copy`,
+      path: `/api/v1/Scripts/${integerPathParam('scriptId', scriptId)}/Copy`,
       method: 'post',
     })
   }
@@ -153,7 +153,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<AutomateApiDomainContractsScriptsScript> {
     return this.request({
-      path: `/api/v2/Scripts/${scriptId}`,
+      path: `/api/v2/Scripts/${integerPathParam('scriptId', scriptId)}`,
       method: 'get',
       params,
     })
@@ -165,7 +165,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<AutomateApiDomainContractsScriptsScript> {
     return this.request({
-      path: `/api/v2/Scripts/${scriptId}`,
+      path: `/api/v2/Scripts/${integerPathParam('scriptId', scriptId)}`,
       method: 'put',
       data: Script,
       params,
@@ -174,7 +174,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
 
   deleteScript(scriptId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v2/Scripts/${scriptId}`,
+      path: `/api/v2/Scripts/${integerPathParam('scriptId', scriptId)}`,
       method: 'delete',
     })
   }
@@ -204,7 +204,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
     SubmittableScriptFolder: AutomateApiDomainContractsScriptsSubmittableScriptFolder,
   ): Promise<AutomateApiDomainContractsScriptsSubmittableScriptFolder> {
     return this.request({
-      path: `/api/v2/Scripts/ScriptFolders/${scriptFolderId}`,
+      path: `/api/v2/Scripts/ScriptFolders/${integerPathParam('scriptFolderId', scriptFolderId)}`,
       method: 'put',
       data: SubmittableScriptFolder,
     })
@@ -214,7 +214,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
     scriptFolderId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v2/Scripts/ScriptFolders/${scriptFolderId}`,
+      path: `/api/v2/Scripts/ScriptFolders/${integerPathParam('scriptFolderId', scriptFolderId)}`,
       method: 'delete',
     })
   }
@@ -224,7 +224,7 @@ export class ScriptsAPI extends AutomateBaseAPI {
     SubmittableScriptFolder: AutomateApiDomainContractsScriptsSubmittableScriptFolder,
   ): Promise<AutomateApiDomainContractsScriptsSubmittableScriptFolder> {
     return this.request({
-      path: `/api/v2/Scripts/ScriptFolders/${parentFolderId}`,
+      path: `/api/v2/Scripts/ScriptFolders/${integerPathParam('parentFolderId', parentFolderId)}`,
       method: 'post',
       data: SubmittableScriptFolder,
     })

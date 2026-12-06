@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam, stringPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse } from '../types'
@@ -68,7 +68,7 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   getScheduleCalendarsById(id: number, params: CommonParameters<Calendar> = {}): Promise<Calendar> {
     return this.request({
-      path: `/schedule/calendars/${id}`,
+      path: `/schedule/calendars/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -79,7 +79,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Calendar> {
     return this.request({
-      path: `/schedule/calendars/${id}`,
+      path: `/schedule/calendars/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -87,7 +87,7 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   putScheduleCalendarsById(id: number, calendar: Calendar): Promise<Calendar> {
     return this.request({
-      path: `/schedule/calendars/${id}`,
+      path: `/schedule/calendars/${integerPathParam('id', id)}`,
       method: 'put',
       data: calendar,
     })
@@ -95,14 +95,14 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   deleteScheduleCalendarsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/schedule/calendars/${id}`,
+      path: `/schedule/calendars/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   postScheduleCalendarsByIdCopy(id: number): Promise<Calendar> {
     return this.request({
-      path: `/schedule/calendars/${id}/copy`,
+      path: `/schedule/calendars/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -112,7 +112,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<CalendarInfo> = {},
   ): Promise<CalendarInfo> {
     return this.request({
-      path: `/schedule/calendars/${id}/info`,
+      path: `/schedule/calendars/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -123,7 +123,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/schedule/calendars/${id}/usages`,
+      path: `/schedule/calendars/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -134,7 +134,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/schedule/calendars/${id}/usages/list`,
+      path: `/schedule/calendars/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -181,7 +181,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleColor> = {},
   ): Promise<ScheduleColor> {
     return this.request({
-      path: `/schedule/colors/${id}`,
+      path: `/schedule/colors/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -189,7 +189,7 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   putScheduleColorsById(id: number, scheduleColor: ScheduleColor): Promise<ScheduleColor> {
     return this.request({
-      path: `/schedule/colors/${id}`,
+      path: `/schedule/colors/${integerPathParam('id', id)}`,
       method: 'put',
       data: scheduleColor,
     })
@@ -200,7 +200,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ScheduleColor> {
     return this.request({
-      path: `/schedule/colors/${id}`,
+      path: `/schedule/colors/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -208,7 +208,7 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   postScheduleColorsByIdClear(id: number): Promise<ScheduleColor> {
     return this.request({
-      path: `/schedule/colors/${id}/clear`,
+      path: `/schedule/colors/${integerPathParam('id', id)}/clear`,
       method: 'post',
     })
   }
@@ -243,7 +243,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleEntryDetail> = {},
   ): Promise<ScheduleEntryDetail> {
     return this.request({
-      path: `/schedule/details/${id}`,
+      path: `/schedule/details/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -278,7 +278,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleEntry> = {},
   ): Promise<ScheduleEntry> {
     return this.request({
-      path: `/schedule/entries/${id}`,
+      path: `/schedule/entries/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -286,14 +286,14 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   deleteScheduleEntriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/schedule/entries/${id}`,
+      path: `/schedule/entries/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putScheduleEntriesById(id: number, scheduleEntry: ScheduleEntry): Promise<ScheduleEntry> {
     return this.request({
-      path: `/schedule/entries/${id}`,
+      path: `/schedule/entries/${integerPathParam('id', id)}`,
       method: 'put',
       data: scheduleEntry,
     })
@@ -304,7 +304,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ScheduleEntry> {
     return this.request({
-      path: `/schedule/entries/${id}`,
+      path: `/schedule/entries/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -315,7 +315,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     notifyResource: string,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/schedule/entries/${id}/${notifyResource}`,
+      path: `/schedule/entries/${integerPathParam('id', id)}/${stringPathParam('notifyResource', notifyResource)}`,
       method: 'delete',
     })
   }
@@ -325,7 +325,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleDetail> = {},
   ): Promise<Array<ScheduleDetail>> {
     return this.request({
-      path: `/schedule/entries/${parentId}/details`,
+      path: `/schedule/entries/${integerPathParam('parentId', parentId)}/details`,
       method: 'get',
       params,
     })
@@ -337,7 +337,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleDetail> = {},
   ): Promise<ScheduleDetail> {
     return this.request({
-      path: `/schedule/entries/${parentId}/details/${id}`,
+      path: `/schedule/entries/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -348,7 +348,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/schedule/entries/${parentId}/details/count`,
+      path: `/schedule/entries/${integerPathParam('parentId', parentId)}/details/count`,
       method: 'get',
       params,
     })
@@ -383,7 +383,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<HolidayList> = {},
   ): Promise<HolidayList> {
     return this.request({
-      path: `/schedule/holidayLists/${id}`,
+      path: `/schedule/holidayLists/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -391,14 +391,14 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   deleteScheduleHolidayListsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/schedule/holidayLists/${id}`,
+      path: `/schedule/holidayLists/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putScheduleHolidayListsById(id: number, holidayList: HolidayList): Promise<HolidayList> {
     return this.request({
-      path: `/schedule/holidayLists/${id}`,
+      path: `/schedule/holidayLists/${integerPathParam('id', id)}`,
       method: 'put',
       data: holidayList,
     })
@@ -409,7 +409,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<HolidayList> {
     return this.request({
-      path: `/schedule/holidayLists/${id}`,
+      path: `/schedule/holidayLists/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -420,7 +420,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<HolidayListInfo> = {},
   ): Promise<HolidayListInfo> {
     return this.request({
-      path: `/schedule/holidaylists/${id}/info`,
+      path: `/schedule/holidaylists/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -431,7 +431,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/schedule/holidayLists/${id}/usages`,
+      path: `/schedule/holidayLists/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -442,7 +442,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/schedule/holidayLists/${id}/usages/list`,
+      path: `/schedule/holidayLists/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -453,7 +453,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Holiday> = {},
   ): Promise<Array<Holiday>> {
     return this.request({
-      path: `/schedule/holidayLists/${parentId}/holidays`,
+      path: `/schedule/holidayLists/${integerPathParam('parentId', parentId)}/holidays`,
       method: 'get',
       params,
     })
@@ -461,7 +461,7 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   postScheduleHolidayListsByParentIdHolidays(parentId: number, holiday: Holiday): Promise<Holiday> {
     return this.request({
-      path: `/schedule/holidayLists/${parentId}/holidays`,
+      path: `/schedule/holidayLists/${integerPathParam('parentId', parentId)}/holidays`,
       method: 'post',
       data: holiday,
     })
@@ -473,7 +473,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Holiday> = {},
   ): Promise<Holiday> {
     return this.request({
-      path: `/schedule/holidayLists/${parentId}/holidays/${id}`,
+      path: `/schedule/holidayLists/${integerPathParam('parentId', parentId)}/holidays/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -484,7 +484,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/schedule/holidayLists/${parentId}/holidays/${id}`,
+      path: `/schedule/holidayLists/${integerPathParam('parentId', parentId)}/holidays/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -495,7 +495,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     holiday: Holiday,
   ): Promise<Holiday> {
     return this.request({
-      path: `/schedule/holidayLists/${parentId}/holidays/${id}`,
+      path: `/schedule/holidayLists/${integerPathParam('parentId', parentId)}/holidays/${integerPathParam('id', id)}`,
       method: 'put',
       data: holiday,
     })
@@ -507,7 +507,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Holiday> {
     return this.request({
-      path: `/schedule/holidayLists/${parentId}/holidays/${id}`,
+      path: `/schedule/holidayLists/${integerPathParam('parentId', parentId)}/holidays/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -519,7 +519,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<HolidayInfo> = {},
   ): Promise<HolidayInfo> {
     return this.request({
-      path: `/schedule/holidaylists/${parentId}/holidays/${id}/info`,
+      path: `/schedule/holidaylists/${integerPathParam('parentId', parentId)}/holidays/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -530,7 +530,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/schedule/holidayLists/${parentId}/holidays/count`,
+      path: `/schedule/holidayLists/${integerPathParam('parentId', parentId)}/holidays/count`,
       method: 'get',
       params,
     })
@@ -541,7 +541,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<HolidayInfo> = {},
   ): Promise<Array<HolidayInfo>> {
     return this.request({
-      path: `/schedule/holidaylists/${parentId}/holidays/info`,
+      path: `/schedule/holidaylists/${integerPathParam('parentId', parentId)}/holidays/info`,
       method: 'get',
       params,
     })
@@ -588,7 +588,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<PortalCalendar> = {},
   ): Promise<PortalCalendar> {
     return this.request({
-      path: `/schedule/portalcalendars/${id}`,
+      path: `/schedule/portalcalendars/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -599,7 +599,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     portalCalendar: PortalCalendar,
   ): Promise<PortalCalendar> {
     return this.request({
-      path: `/schedule/portalcalendars/${id}`,
+      path: `/schedule/portalcalendars/${integerPathParam('id', id)}`,
       method: 'put',
       data: portalCalendar,
     })
@@ -610,7 +610,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalCalendar> {
     return this.request({
-      path: `/schedule/portalcalendars/${id}`,
+      path: `/schedule/portalcalendars/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -639,7 +639,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleReminderTime> = {},
   ): Promise<ScheduleReminderTime> {
     return this.request({
-      path: `/schedule/reminderTimes/${id}`,
+      path: `/schedule/reminderTimes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -650,7 +650,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     reminderTime: ScheduleReminderTime,
   ): Promise<ScheduleReminderTime> {
     return this.request({
-      path: `/schedule/reminderTimes/${id}`,
+      path: `/schedule/reminderTimes/${integerPathParam('id', id)}`,
       method: 'put',
       data: reminderTime,
     })
@@ -661,7 +661,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ScheduleReminderTime> {
     return this.request({
-      path: `/schedule/reminderTimes/${id}`,
+      path: `/schedule/reminderTimes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -672,7 +672,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleReminderTimeInfo> = {},
   ): Promise<ScheduleReminderTimeInfo> {
     return this.request({
-      path: `/schedule/reminderTimes/${id}/info`,
+      path: `/schedule/reminderTimes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -729,7 +729,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleStatus> = {},
   ): Promise<ScheduleStatus> {
     return this.request({
-      path: `/schedule/statuses/${id}`,
+      path: `/schedule/statuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -737,14 +737,14 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   deleteScheduleStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/schedule/statuses/${id}`,
+      path: `/schedule/statuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putScheduleStatusesById(id: number, scheduleStatus: ScheduleStatus): Promise<ScheduleStatus> {
     return this.request({
-      path: `/schedule/statuses/${id}`,
+      path: `/schedule/statuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: scheduleStatus,
     })
@@ -755,7 +755,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ScheduleStatus> {
     return this.request({
-      path: `/schedule/statuses/${id}`,
+      path: `/schedule/statuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -766,7 +766,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleStatusInfo> = {},
   ): Promise<ScheduleStatusInfo> {
     return this.request({
-      path: `/schedule/statuses/${id}/info`,
+      path: `/schedule/statuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -819,7 +819,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleType> = {},
   ): Promise<ScheduleType> {
     return this.request({
-      path: `/schedule/types/${id}`,
+      path: `/schedule/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -827,14 +827,14 @@ export class ScheduleAPI extends ManageBaseAPI {
 
   deleteScheduleTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/schedule/types/${id}`,
+      path: `/schedule/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putScheduleTypesById(id: number, scheduleType: ScheduleType): Promise<ScheduleType> {
     return this.request({
-      path: `/schedule/types/${id}`,
+      path: `/schedule/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: scheduleType,
     })
@@ -845,7 +845,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ScheduleType> {
     return this.request({
-      path: `/schedule/types/${id}`,
+      path: `/schedule/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -856,7 +856,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleTypeInfo> = {},
   ): Promise<ScheduleTypeInfo> {
     return this.request({
-      path: `/schedule/types/${id}/info`,
+      path: `/schedule/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -867,7 +867,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/schedule/types/${id}/usages`,
+      path: `/schedule/types/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -878,7 +878,7 @@ export class ScheduleAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/schedule/types/${id}/usages/list`,
+      path: `/schedule/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })

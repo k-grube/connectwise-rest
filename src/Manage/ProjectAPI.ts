@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse } from '../types'
@@ -105,7 +105,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBillingRate> = {},
   ): Promise<Array<ProjectBillingRate>> {
     return this.request({
-      path: `/project/${parentId}/billingRates`,
+      path: `/project/${integerPathParam('parentId', parentId)}/billingRates`,
       method: 'get',
       params,
     })
@@ -116,7 +116,7 @@ export class ProjectAPI extends ManageBaseAPI {
     billingRate: ProjectBillingRate,
   ): Promise<ProjectBillingRate> {
     return this.request({
-      path: `/project/${parentId}/billingRates`,
+      path: `/project/${integerPathParam('parentId', parentId)}/billingRates`,
       method: 'post',
       data: billingRate,
     })
@@ -128,7 +128,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBillingRate> = {},
   ): Promise<ProjectBillingRate> {
     return this.request({
-      path: `/project/${parentId}/billingRates/${id}`,
+      path: `/project/${integerPathParam('parentId', parentId)}/billingRates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -139,7 +139,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/${parentId}/billingRates/${id}`,
+      path: `/project/${integerPathParam('parentId', parentId)}/billingRates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -150,7 +150,7 @@ export class ProjectAPI extends ManageBaseAPI {
     billingRate: ProjectBillingRate,
   ): Promise<ProjectBillingRate> {
     return this.request({
-      path: `/project/${parentId}/billingRates/${id}`,
+      path: `/project/${integerPathParam('parentId', parentId)}/billingRates/${integerPathParam('id', id)}`,
       method: 'put',
       data: billingRate,
     })
@@ -161,7 +161,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/${parentId}/billingRates/count`,
+      path: `/project/${integerPathParam('parentId', parentId)}/billingRates/count`,
       method: 'get',
       params,
     })
@@ -173,7 +173,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectBillingRate> {
     return this.request({
-      path: `/project/billingRates/${parentId}/billingRates/${id}`,
+      path: `/project/billingRates/${integerPathParam('parentId', parentId)}/billingRates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -185,7 +185,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBoardTeamMember> = {},
   ): Promise<Array<ProjectBoardTeamMember>> {
     return this.request({
-      path: `/project/boards/${grandparentId}/teams/${parentId}/members`,
+      path: `/project/boards/${integerPathParam('grandparentId', grandparentId)}/teams/${integerPathParam('parentId', parentId)}/members`,
       method: 'get',
       params,
     })
@@ -197,7 +197,7 @@ export class ProjectAPI extends ManageBaseAPI {
     teamMember: ProjectBoardTeamMember,
   ): Promise<ProjectBoardTeamMember> {
     return this.request({
-      path: `/project/boards/${grandparentId}/teams/${parentId}/members`,
+      path: `/project/boards/${integerPathParam('grandparentId', grandparentId)}/teams/${integerPathParam('parentId', parentId)}/members`,
       method: 'post',
       data: teamMember,
     })
@@ -210,7 +210,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBoardTeamMember> = {},
   ): Promise<ProjectBoardTeamMember> {
     return this.request({
-      path: `/project/boards/${grandparentId}/teams/${parentId}/members/${id}`,
+      path: `/project/boards/${integerPathParam('grandparentId', grandparentId)}/teams/${integerPathParam('parentId', parentId)}/members/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -222,7 +222,7 @@ export class ProjectAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/boards/${grandparentId}/teams/${parentId}/members/${id}`,
+      path: `/project/boards/${integerPathParam('grandparentId', grandparentId)}/teams/${integerPathParam('parentId', parentId)}/members/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -234,7 +234,7 @@ export class ProjectAPI extends ManageBaseAPI {
     teamMember: ProjectBoardTeamMember,
   ): Promise<ProjectBoardTeamMember> {
     return this.request({
-      path: `/project/boards/${grandparentId}/teams/${parentId}/members/${id}`,
+      path: `/project/boards/${integerPathParam('grandparentId', grandparentId)}/teams/${integerPathParam('parentId', parentId)}/members/${integerPathParam('id', id)}`,
       method: 'put',
       data: teamMember,
     })
@@ -247,7 +247,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectBoardTeamMember> {
     return this.request({
-      path: `/project/boards/${grandparentId}/teams/${parentId}/members/${id}`,
+      path: `/project/boards/${integerPathParam('grandparentId', grandparentId)}/teams/${integerPathParam('parentId', parentId)}/members/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -258,7 +258,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBoardKanbanSetting> = {},
   ): Promise<Array<ProjectBoardKanbanSetting>> {
     return this.request({
-      path: `/project/boards/${parentId}/kanbanSettings`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/kanbanSettings`,
       method: 'get',
       params,
     })
@@ -269,7 +269,7 @@ export class ProjectAPI extends ManageBaseAPI {
     kanbanSettings: ProjectBoardKanbanSetting,
   ): Promise<ProjectBoardKanbanSetting> {
     return this.request({
-      path: `/project/boards/${parentId}/kanbanSettings`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/kanbanSettings`,
       method: 'post',
       data: kanbanSettings,
     })
@@ -281,7 +281,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBoardKanbanSetting> = {},
   ): Promise<ProjectBoardKanbanSetting> {
     return this.request({
-      path: `/project/boards/${parentId}/kanbanSettings/${id}`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/kanbanSettings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -292,7 +292,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/boards/${parentId}/kanbanSettings/${id}`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/kanbanSettings/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -303,7 +303,7 @@ export class ProjectAPI extends ManageBaseAPI {
     Kanban: ProjectBoardKanbanSetting,
   ): Promise<ProjectBoardKanbanSetting> {
     return this.request({
-      path: `/project/boards/${parentId}/kanbanSettings/${id}`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/kanbanSettings/${integerPathParam('id', id)}`,
       method: 'put',
       data: Kanban,
     })
@@ -315,7 +315,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectBoardKanbanSetting> {
     return this.request({
-      path: `/project/boards/${parentId}/kanbanSettings/${id}`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/kanbanSettings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -326,7 +326,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBoardTeam> = {},
   ): Promise<Array<ProjectBoardTeam>> {
     return this.request({
-      path: `/project/boards/${parentId}/teams`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams`,
       method: 'get',
       params,
     })
@@ -337,7 +337,7 @@ export class ProjectAPI extends ManageBaseAPI {
     team: ProjectBoardTeam,
   ): Promise<ProjectBoardTeam> {
     return this.request({
-      path: `/project/boards/${parentId}/teams`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams`,
       method: 'post',
       data: team,
     })
@@ -349,7 +349,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBoardTeam> = {},
   ): Promise<ProjectBoardTeam> {
     return this.request({
-      path: `/project/boards/${parentId}/teams/${id}`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -357,7 +357,7 @@ export class ProjectAPI extends ManageBaseAPI {
 
   deleteProjectBoardsByParentIdTeamsById(id: number, parentId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/boards/${parentId}/teams/${id}`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -368,7 +368,7 @@ export class ProjectAPI extends ManageBaseAPI {
     team: ProjectBoardTeam,
   ): Promise<ProjectBoardTeam> {
     return this.request({
-      path: `/project/boards/${parentId}/teams/${id}`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'put',
       data: team,
     })
@@ -380,7 +380,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectBoardTeam> {
     return this.request({
-      path: `/project/boards/${parentId}/teams/${id}`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -392,7 +392,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBoardTeamInfo> = {},
   ): Promise<ProjectBoardTeamInfo> {
     return this.request({
-      path: `/project/boards/${parentId}/teams/${id}/info`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -404,7 +404,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/boards/${parentId}/teams/${id}/info/count`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}/info/count`,
       method: 'get',
       params,
     })
@@ -415,7 +415,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/boards/${parentId}/teams/count`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams/count`,
       method: 'get',
       params,
     })
@@ -426,7 +426,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectBoardTeamInfo> = {},
   ): Promise<Array<ProjectBoardTeamInfo>> {
     return this.request({
-      path: `/project/boards/${parentId}/teams/info`,
+      path: `/project/boards/${integerPathParam('parentId', parentId)}/teams/info`,
       method: 'get',
       params,
     })
@@ -453,7 +453,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<PhaseStatus> = {},
   ): Promise<PhaseStatus> {
     return this.request({
-      path: `/project/phaseStatuses/${id}`,
+      path: `/project/phaseStatuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -461,14 +461,14 @@ export class ProjectAPI extends ManageBaseAPI {
 
   deleteProjectPhaseStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/phaseStatuses/${id}`,
+      path: `/project/phaseStatuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProjectPhaseStatusesById(id: number, phaseStatus: PhaseStatus): Promise<PhaseStatus> {
     return this.request({
-      path: `/project/phaseStatuses/${id}`,
+      path: `/project/phaseStatuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: phaseStatus,
     })
@@ -479,7 +479,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PhaseStatus> {
     return this.request({
-      path: `/project/phaseStatuses/${id}`,
+      path: `/project/phaseStatuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -490,7 +490,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<PhaseStatusInfo> = {},
   ): Promise<PhaseStatusInfo> {
     return this.request({
-      path: `/project/phaseStatuses/${id}/info`,
+      path: `/project/phaseStatuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -501,7 +501,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/project/phaseStatuses/${id}/usages`,
+      path: `/project/phaseStatuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -512,7 +512,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/project/phaseStatuses/${id}/usages/list`,
+      path: `/project/phaseStatuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -554,7 +554,7 @@ export class ProjectAPI extends ManageBaseAPI {
 
   getProjectProjectsById(id: number, params: CommonParameters<Project> = {}): Promise<Project> {
     return this.request({
-      path: `/project/projects/${id}`,
+      path: `/project/projects/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -562,14 +562,14 @@ export class ProjectAPI extends ManageBaseAPI {
 
   deleteProjectProjectsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projects/${id}`,
+      path: `/project/projects/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProjectProjectsById(id: number, project: Project): Promise<Project> {
     return this.request({
-      path: `/project/projects/${id}`,
+      path: `/project/projects/${integerPathParam('id', id)}`,
       method: 'put',
       data: project,
     })
@@ -577,7 +577,7 @@ export class ProjectAPI extends ManageBaseAPI {
 
   patchProjectProjectsById(id: number, patchOperations: Array<PatchOperation>): Promise<Project> {
     return this.request({
-      path: `/project/projects/${id}`,
+      path: `/project/projects/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -588,7 +588,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectRecap> = {},
   ): Promise<ProjectRecap> {
     return this.request({
-      path: `/project/projects/${id}/projectRecap`,
+      path: `/project/projects/${integerPathParam('id', id)}/projectRecap`,
       method: 'get',
       params,
     })
@@ -599,7 +599,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectWorkplan> = {},
   ): Promise<ProjectWorkplan> {
     return this.request({
-      path: `/project/projects/${id}/projectWorkplan`,
+      path: `/project/projects/${integerPathParam('id', id)}/projectWorkplan`,
       method: 'get',
       params,
     })
@@ -610,7 +610,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<ProjectWorkplan> {
     return this.request({
-      path: `/project/projects/${parentId}/applyTemplate/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/applyTemplate/${integerPathParam('id', id)}`,
       method: 'post',
     })
   }
@@ -620,7 +620,7 @@ export class ProjectAPI extends ManageBaseAPI {
     projectTemplates: Array<ProjectTemplate>,
   ): Promise<ProjectWorkplan> {
     return this.request({
-      path: `/project/projects/${parentId}/applyTemplates`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/applyTemplates`,
       method: 'post',
       data: projectTemplates,
     })
@@ -631,7 +631,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectContact> = {},
   ): Promise<Array<ProjectContact>> {
     return this.request({
-      path: `/project/projects/${parentId}/contacts`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/contacts`,
       method: 'get',
       params,
     })
@@ -642,7 +642,7 @@ export class ProjectAPI extends ManageBaseAPI {
     contact: ProjectContact,
   ): Promise<ProjectContact> {
     return this.request({
-      path: `/project/projects/${parentId}/contacts`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/contacts`,
       method: 'post',
       data: contact,
     })
@@ -654,7 +654,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectContact> = {},
   ): Promise<ProjectContact> {
     return this.request({
-      path: `/project/projects/${parentId}/contacts/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -665,7 +665,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projects/${parentId}/contacts/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -675,7 +675,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectNote> = {},
   ): Promise<Array<ProjectNote>> {
     return this.request({
-      path: `/project/projects/${parentId}/notes`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/notes`,
       method: 'get',
       params,
     })
@@ -683,7 +683,7 @@ export class ProjectAPI extends ManageBaseAPI {
 
   postProjectProjectsByParentIdNotes(parentId: number, note: ProjectNote): Promise<ProjectNote> {
     return this.request({
-      path: `/project/projects/${parentId}/notes`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/notes`,
       method: 'post',
       data: note,
     })
@@ -695,7 +695,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectNote> = {},
   ): Promise<ProjectNote> {
     return this.request({
-      path: `/project/projects/${parentId}/notes/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -706,7 +706,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projects/${parentId}/notes/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -717,7 +717,7 @@ export class ProjectAPI extends ManageBaseAPI {
     note: ProjectNote,
   ): Promise<ProjectNote> {
     return this.request({
-      path: `/project/projects/${parentId}/notes/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'put',
       data: note,
     })
@@ -729,7 +729,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectNote> {
     return this.request({
-      path: `/project/projects/${parentId}/notes/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -740,7 +740,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/projects/${parentId}/notes/count`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/notes/count`,
       method: 'get',
       params,
     })
@@ -751,7 +751,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectPhase> = {},
   ): Promise<Array<ProjectPhase>> {
     return this.request({
-      path: `/project/projects/${parentId}/phases`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/phases`,
       method: 'get',
       params,
     })
@@ -762,7 +762,7 @@ export class ProjectAPI extends ManageBaseAPI {
     projectPhase: ProjectPhase,
   ): Promise<ProjectPhase> {
     return this.request({
-      path: `/project/projects/${parentId}/phases`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/phases`,
       method: 'post',
       data: projectPhase,
     })
@@ -774,7 +774,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectPhase> = {},
   ): Promise<ProjectPhase> {
     return this.request({
-      path: `/project/projects/${parentId}/phases/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/phases/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -785,7 +785,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projects/${parentId}/phases/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/phases/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -796,7 +796,7 @@ export class ProjectAPI extends ManageBaseAPI {
     projectPhase: ProjectPhase,
   ): Promise<ProjectPhase> {
     return this.request({
-      path: `/project/projects/${parentId}/phases/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/phases/${integerPathParam('id', id)}`,
       method: 'put',
       data: projectPhase,
     })
@@ -808,7 +808,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectPhase> {
     return this.request({
-      path: `/project/projects/${parentId}/phases/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/phases/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -819,7 +819,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/projects/${parentId}/phases/count`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/phases/count`,
       method: 'get',
       params,
     })
@@ -830,7 +830,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTeamMember> = {},
   ): Promise<Array<ProjectTeamMember>> {
     return this.request({
-      path: `/project/projects/${parentId}/teamMembers`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/teamMembers`,
       method: 'get',
       params,
     })
@@ -841,7 +841,7 @@ export class ProjectAPI extends ManageBaseAPI {
     teamMember: ProjectTeamMember,
   ): Promise<ProjectTeamMember> {
     return this.request({
-      path: `/project/projects/${parentId}/teamMembers`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/teamMembers`,
       method: 'post',
       data: teamMember,
     })
@@ -853,7 +853,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTeamMember> = {},
   ): Promise<ProjectTeamMember> {
     return this.request({
-      path: `/project/projects/${parentId}/teamMembers/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/teamMembers/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -864,7 +864,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projects/${parentId}/teamMembers/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/teamMembers/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -875,7 +875,7 @@ export class ProjectAPI extends ManageBaseAPI {
     teamMember: ProjectTeamMember,
   ): Promise<ProjectTeamMember> {
     return this.request({
-      path: `/project/projects/${parentId}/teamMembers/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/teamMembers/${integerPathParam('id', id)}`,
       method: 'put',
       data: teamMember,
     })
@@ -887,7 +887,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectTeamMember> {
     return this.request({
-      path: `/project/projects/${parentId}/teamMembers/${id}`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/teamMembers/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -898,7 +898,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/projects/${parentId}/teamMembers/count`,
+      path: `/project/projects/${integerPathParam('parentId', parentId)}/teamMembers/count`,
       method: 'get',
       params,
     })
@@ -936,7 +936,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTemplateTask> = {},
   ): Promise<Array<ProjectTemplateTask>> {
     return this.request({
-      path: `/project/projectTemplates/${grandParentId}/projectTemplateTickets/${parentId}/tasks`,
+      path: `/project/projectTemplates/${integerPathParam('grandParentId', grandParentId)}/projectTemplateTickets/${integerPathParam('parentId', parentId)}/tasks`,
       method: 'get',
       params,
     })
@@ -948,7 +948,7 @@ export class ProjectAPI extends ManageBaseAPI {
     ProjectTemplateTask: ProjectTemplateTask,
   ): Promise<ProjectTemplateTask> {
     return this.request({
-      path: `/project/projectTemplates/${grandParentId}/projectTemplateTickets/${parentId}/tasks`,
+      path: `/project/projectTemplates/${integerPathParam('grandParentId', grandParentId)}/projectTemplateTickets/${integerPathParam('parentId', parentId)}/tasks`,
       method: 'post',
       data: ProjectTemplateTask,
     })
@@ -961,7 +961,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTemplateTask> = {},
   ): Promise<ProjectTemplateTask> {
     return this.request({
-      path: `/project/projectTemplates/${grandParentId}/projectTemplateTickets/${parentId}/tasks/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('grandParentId', grandParentId)}/projectTemplateTickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -973,7 +973,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projectTemplates/${grandParentId}/projectTemplateTickets/${parentId}/tasks/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('grandParentId', grandParentId)}/projectTemplateTickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -985,7 +985,7 @@ export class ProjectAPI extends ManageBaseAPI {
     companyTypeAssociation: ProjectTemplateTask,
   ): Promise<ProjectTemplateTask> {
     return this.request({
-      path: `/project/projectTemplates/${grandParentId}/projectTemplateTickets/${parentId}/tasks/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('grandParentId', grandParentId)}/projectTemplateTickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTypeAssociation,
     })
@@ -998,7 +998,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectTemplateTask> {
     return this.request({
-      path: `/project/projectTemplates/${grandParentId}/projectTemplateTickets/${parentId}/tasks/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('grandParentId', grandParentId)}/projectTemplateTickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1010,7 +1010,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/projectTemplates/${grandParentId}/projectTemplateTickets/${parentId}/tasks/count`,
+      path: `/project/projectTemplates/${integerPathParam('grandParentId', grandParentId)}/projectTemplateTickets/${integerPathParam('parentId', parentId)}/tasks/count`,
       method: 'get',
       params,
     })
@@ -1021,7 +1021,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTemplate> = {},
   ): Promise<ProjectTemplate> {
     return this.request({
-      path: `/project/projectTemplates/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1029,7 +1029,7 @@ export class ProjectAPI extends ManageBaseAPI {
 
   deleteProjectProjectTemplatesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projectTemplates/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1039,7 +1039,7 @@ export class ProjectAPI extends ManageBaseAPI {
     companyTypeAssociation: ProjectTemplate,
   ): Promise<ProjectTemplate> {
     return this.request({
-      path: `/project/projectTemplates/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTypeAssociation,
     })
@@ -1050,7 +1050,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectTemplate> {
     return this.request({
-      path: `/project/projectTemplates/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1061,7 +1061,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTemplateWorkPlan> = {},
   ): Promise<Array<ProjectTemplateWorkPlan>> {
     return this.request({
-      path: `/project/projectTemplates/${id}/workplan`,
+      path: `/project/projectTemplates/${integerPathParam('id', id)}/workplan`,
       method: 'get',
       params,
     })
@@ -1072,7 +1072,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTemplatePhase> = {},
   ): Promise<Array<ProjectTemplatePhase>> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplatePhases`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplatePhases`,
       method: 'get',
       params,
     })
@@ -1083,7 +1083,7 @@ export class ProjectAPI extends ManageBaseAPI {
     ProjectTemplatePhase: ProjectTemplatePhase,
   ): Promise<ProjectTemplatePhase> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplatePhases`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplatePhases`,
       method: 'post',
       data: ProjectTemplatePhase,
     })
@@ -1095,7 +1095,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTemplatePhase> = {},
   ): Promise<ProjectTemplatePhase> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplatePhases/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplatePhases/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1106,7 +1106,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplatePhases/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplatePhases/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1117,7 +1117,7 @@ export class ProjectAPI extends ManageBaseAPI {
     projectTemplatePhase: ProjectTemplatePhase,
   ): Promise<ProjectTemplatePhase> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplatePhases/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplatePhases/${integerPathParam('id', id)}`,
       method: 'put',
       data: projectTemplatePhase,
     })
@@ -1129,7 +1129,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectTemplatePhase> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplatePhases/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplatePhases/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1140,7 +1140,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTemplateTicket> = {},
   ): Promise<Array<ProjectTemplateTicket>> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplateTickets`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplateTickets`,
       method: 'get',
       params,
     })
@@ -1151,7 +1151,7 @@ export class ProjectAPI extends ManageBaseAPI {
     ProjectTemplateTicket: ProjectTemplateTicket,
   ): Promise<ProjectTemplateTicket> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplateTickets`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplateTickets`,
       method: 'post',
       data: ProjectTemplateTicket,
     })
@@ -1163,7 +1163,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTemplateTicket> = {},
   ): Promise<ProjectTemplateTicket> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplateTickets/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplateTickets/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1174,7 +1174,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplateTickets/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplateTickets/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1185,7 +1185,7 @@ export class ProjectAPI extends ManageBaseAPI {
     companyTypeAssociation: ProjectTemplateTicket,
   ): Promise<ProjectTemplateTicket> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplateTickets/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplateTickets/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTypeAssociation,
     })
@@ -1197,7 +1197,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectTemplateTicket> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplateTickets/${id}`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplateTickets/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1208,7 +1208,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/projectTemplates/${parentId}/projectTemplateTickets/count`,
+      path: `/project/projectTemplates/${integerPathParam('parentId', parentId)}/projectTemplateTickets/count`,
       method: 'get',
       params,
     })
@@ -1227,7 +1227,7 @@ export class ProjectAPI extends ManageBaseAPI {
     ProjectTemplate: ProjectTemplate,
   ): Promise<ProjectTemplate> {
     return this.request({
-      path: `/project/projectTemplates/createFromProject/${id}`,
+      path: `/project/projectTemplates/createFromProject/${integerPathParam('id', id)}`,
       method: 'post',
       data: ProjectTemplate,
     })
@@ -1284,7 +1284,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectType> = {},
   ): Promise<ProjectType> {
     return this.request({
-      path: `/project/projectTypes/${id}`,
+      path: `/project/projectTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1292,14 +1292,14 @@ export class ProjectAPI extends ManageBaseAPI {
 
   deleteProjectProjectTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/projectTypes/${id}`,
+      path: `/project/projectTypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProjectProjectTypesById(id: number, projectType: ProjectType): Promise<ProjectType> {
     return this.request({
-      path: `/project/projectTypes/${id}`,
+      path: `/project/projectTypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: projectType,
     })
@@ -1310,7 +1310,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectType> {
     return this.request({
-      path: `/project/projectTypes/${id}`,
+      path: `/project/projectTypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1321,7 +1321,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTypeInfo> = {},
   ): Promise<ProjectTypeInfo> {
     return this.request({
-      path: `/project/projectTypes/${id}/info`,
+      path: `/project/projectTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1332,7 +1332,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/project/projectTypes/${id}/usages`,
+      path: `/project/projectTypes/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1343,7 +1343,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/project/projectTypes/${id}/usages/list`,
+      path: `/project/projectTypes/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1398,7 +1398,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectSecurityRole> = {},
   ): Promise<ProjectSecurityRole> {
     return this.request({
-      path: `/project/securityRoles/${id}`,
+      path: `/project/securityRoles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1406,7 +1406,7 @@ export class ProjectAPI extends ManageBaseAPI {
 
   deleteProjectSecurityRolesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/securityRoles/${id}`,
+      path: `/project/securityRoles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1416,7 +1416,7 @@ export class ProjectAPI extends ManageBaseAPI {
     projectSecurityRole: ProjectSecurityRole,
   ): Promise<ProjectSecurityRole> {
     return this.request({
-      path: `/project/securityRoles/${id}`,
+      path: `/project/securityRoles/${integerPathParam('id', id)}`,
       method: 'put',
       data: projectSecurityRole,
     })
@@ -1427,7 +1427,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectSecurityRole> {
     return this.request({
-      path: `/project/securityRoles/${id}`,
+      path: `/project/securityRoles/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1438,7 +1438,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectSecurityRoleInfo> = {},
   ): Promise<ProjectSecurityRoleInfo> {
     return this.request({
-      path: `/project/securityRoles/${id}/info`,
+      path: `/project/securityRoles/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1449,7 +1449,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectSecurityRoleSetting> = {},
   ): Promise<Array<ProjectSecurityRoleSetting>> {
     return this.request({
-      path: `/project/securityRoles/${parentId}/settings`,
+      path: `/project/securityRoles/${integerPathParam('parentId', parentId)}/settings`,
       method: 'get',
       params,
     })
@@ -1461,7 +1461,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectSecurityRoleSetting> = {},
   ): Promise<ProjectSecurityRoleSetting> {
     return this.request({
-      path: `/project/securityRoles/${parentId}/settings/${id}`,
+      path: `/project/securityRoles/${integerPathParam('parentId', parentId)}/settings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1473,7 +1473,7 @@ export class ProjectAPI extends ManageBaseAPI {
     projectSecurityRoleSetting: ProjectSecurityRoleSetting,
   ): Promise<ProjectSecurityRoleSetting> {
     return this.request({
-      path: `/project/securityRoles/${parentId}/settings/${id}`,
+      path: `/project/securityRoles/${integerPathParam('parentId', parentId)}/settings/${integerPathParam('id', id)}`,
       method: 'put',
       data: projectSecurityRoleSetting,
     })
@@ -1485,7 +1485,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectSecurityRoleSetting> {
     return this.request({
-      path: `/project/securityRoles/${parentId}/settings/${id}`,
+      path: `/project/securityRoles/${integerPathParam('parentId', parentId)}/settings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1496,7 +1496,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/securityRoles/${parentId}/settings/count`,
+      path: `/project/securityRoles/${integerPathParam('parentId', parentId)}/settings/count`,
       method: 'get',
       params,
     })
@@ -1541,7 +1541,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectStatus> = {},
   ): Promise<ProjectStatus> {
     return this.request({
-      path: `/project/statuses/${id}`,
+      path: `/project/statuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1549,14 +1549,14 @@ export class ProjectAPI extends ManageBaseAPI {
 
   deleteProjectStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/statuses/${id}`,
+      path: `/project/statuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProjectStatusesById(id: number, projectStatus: ProjectStatus): Promise<ProjectStatus> {
     return this.request({
-      path: `/project/statuses/${id}`,
+      path: `/project/statuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: projectStatus,
     })
@@ -1567,7 +1567,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectStatus> {
     return this.request({
-      path: `/project/statuses/${id}`,
+      path: `/project/statuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1578,7 +1578,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectStatusInfo> = {},
   ): Promise<ProjectStatusInfo> {
     return this.request({
-      path: `/project/statuses/${id}/info`,
+      path: `/project/statuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1589,7 +1589,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/project/statuses/${id}/usages`,
+      path: `/project/statuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1600,7 +1600,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/project/statuses/${id}/usages/list`,
+      path: `/project/statuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1647,7 +1647,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<StatusIndicator> = {},
   ): Promise<StatusIndicator> {
     return this.request({
-      path: `/project/statusIndicators/${id}`,
+      path: `/project/statusIndicators/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1663,7 +1663,7 @@ export class ProjectAPI extends ManageBaseAPI {
 
   postProjectTicketNoteByIdMarkAs(id: number, item: ProjectTicketNote): Promise<any> {
     return this.request({
-      path: `/project/ticketNote/${id}/markAs/`,
+      path: `/project/ticketNote/${integerPathParam('id', id)}/markAs/`,
       method: 'post',
       data: item,
     })
@@ -1710,7 +1710,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTicket> = {},
   ): Promise<ProjectTicket> {
     return this.request({
-      path: `/project/tickets/${id}`,
+      path: `/project/tickets/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1718,14 +1718,14 @@ export class ProjectAPI extends ManageBaseAPI {
 
   deleteProjectTicketsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/tickets/${id}`,
+      path: `/project/tickets/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProjectTicketsById(id: number, ticket: ProjectTicket): Promise<ProjectTicket> {
     return this.request({
-      path: `/project/tickets/${id}`,
+      path: `/project/tickets/${integerPathParam('id', id)}`,
       method: 'put',
       data: ticket,
     })
@@ -1736,7 +1736,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProjectTicket> {
     return this.request({
-      path: `/project/tickets/${id}`,
+      path: `/project/tickets/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1747,7 +1747,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTicketFinance> = {},
   ): Promise<ProjectTicketFinance> {
     return this.request({
-      path: `/project/tickets/${id}/finance`,
+      path: `/project/tickets/${integerPathParam('id', id)}/finance`,
       method: 'get',
       params,
     })
@@ -1758,7 +1758,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ActivityReference> = {},
   ): Promise<Array<ActivityReference>> {
     return this.request({
-      path: `/project/tickets/${parentId}/activities`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/activities`,
       method: 'get',
       params,
     })
@@ -1769,7 +1769,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/tickets/${parentId}/activities/count`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/activities/count`,
       method: 'get',
       params,
     })
@@ -1780,7 +1780,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProjectTicketNote> = {},
   ): Promise<Array<ProjectTicketNote>> {
     return this.request({
-      path: `/project/tickets/${parentId}/allNotes`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/allNotes`,
       method: 'get',
       params,
     })
@@ -1791,7 +1791,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/tickets/${parentId}/allNotes/count`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/allNotes/count`,
       method: 'get',
       params,
     })
@@ -1802,7 +1802,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationReference> = {},
   ): Promise<Array<ConfigurationReference>> {
     return this.request({
-      path: `/project/tickets/${parentId}/configurations`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/configurations`,
       method: 'get',
       params,
     })
@@ -1813,7 +1813,7 @@ export class ProjectAPI extends ManageBaseAPI {
     configuration: ConfigurationReference,
   ): Promise<ConfigurationReference> {
     return this.request({
-      path: `/project/tickets/${parentId}/configurations`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/configurations`,
       method: 'post',
       data: configuration,
     })
@@ -1825,7 +1825,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationReference> = {},
   ): Promise<ConfigurationReference> {
     return this.request({
-      path: `/project/tickets/${parentId}/configurations/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/configurations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1836,7 +1836,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/tickets/${parentId}/configurations/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/configurations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1846,7 +1846,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/tickets/${parentId}/configurations/count`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/configurations/count`,
       method: 'get',
       params,
     })
@@ -1857,7 +1857,7 @@ export class ProjectAPI extends ManageBaseAPI {
     item: ConvertItem,
   ): Promise<SuccessResponse> {
     return this.request({
-      path: `/project/tickets/${parentId}/convert`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/convert`,
       method: 'post',
       data: item,
     })
@@ -1868,7 +1868,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<DocumentReference> = {},
   ): Promise<Array<DocumentReference>> {
     return this.request({
-      path: `/project/tickets/${parentId}/documents`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/documents`,
       method: 'get',
       params,
     })
@@ -1879,7 +1879,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/tickets/${parentId}/documents/count`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/documents/count`,
       method: 'get',
       params,
     })
@@ -1890,7 +1890,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<TicketNote> = {},
   ): Promise<Array<TicketNote>> {
     return this.request({
-      path: `/project/tickets/${parentId}/notes`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/notes`,
       method: 'get',
       params,
     })
@@ -1898,7 +1898,7 @@ export class ProjectAPI extends ManageBaseAPI {
 
   postProjectTicketsByParentIdNotes(parentId: number, ticketNote: TicketNote): Promise<TicketNote> {
     return this.request({
-      path: `/project/tickets/${parentId}/notes`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/notes`,
       method: 'post',
       data: ticketNote,
     })
@@ -1910,7 +1910,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<TicketNote> = {},
   ): Promise<TicketNote> {
     return this.request({
-      path: `/project/tickets/${parentId}/notes/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1921,7 +1921,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/tickets/${parentId}/notes/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1932,7 +1932,7 @@ export class ProjectAPI extends ManageBaseAPI {
     ticketNote: TicketNote,
   ): Promise<TicketNote> {
     return this.request({
-      path: `/project/tickets/${parentId}/notes/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'put',
       data: ticketNote,
     })
@@ -1944,7 +1944,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TicketNote> {
     return this.request({
-      path: `/project/tickets/${parentId}/notes/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1955,7 +1955,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/tickets/${parentId}/notes/count`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/notes/count`,
       method: 'get',
       params,
     })
@@ -1966,7 +1966,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ProductReference> = {},
   ): Promise<Array<ProductReference>> {
     return this.request({
-      path: `/project/tickets/${parentId}/products`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/products`,
       method: 'get',
       params,
     })
@@ -1977,7 +1977,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/tickets/${parentId}/products/count`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/products/count`,
       method: 'get',
       params,
     })
@@ -1988,7 +1988,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleEntryReference> = {},
   ): Promise<Array<ScheduleEntryReference>> {
     return this.request({
-      path: `/project/tickets/${parentId}/scheduleentries`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/scheduleentries`,
       method: 'get',
       params,
     })
@@ -1999,7 +1999,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/tickets/${parentId}/scheduleentries/count`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/scheduleentries/count`,
       method: 'get',
       params,
     })
@@ -2010,7 +2010,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<TicketTask> = {},
   ): Promise<Array<TicketTask>> {
     return this.request({
-      path: `/project/tickets/${parentId}/tasks`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/tasks`,
       method: 'get',
       params,
     })
@@ -2018,7 +2018,7 @@ export class ProjectAPI extends ManageBaseAPI {
 
   postProjectTicketsByParentIdTasks(parentId: number, ticketTask: TicketTask): Promise<TicketTask> {
     return this.request({
-      path: `/project/tickets/${parentId}/tasks`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/tasks`,
       method: 'post',
       data: ticketTask,
     })
@@ -2030,7 +2030,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<TicketTask> = {},
   ): Promise<TicketTask> {
     return this.request({
-      path: `/project/tickets/${parentId}/tasks/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2041,7 +2041,7 @@ export class ProjectAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/project/tickets/${parentId}/tasks/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2052,7 +2052,7 @@ export class ProjectAPI extends ManageBaseAPI {
     ticketTask: TicketTask,
   ): Promise<TicketTask> {
     return this.request({
-      path: `/project/tickets/${parentId}/tasks/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'put',
       data: ticketTask,
     })
@@ -2064,7 +2064,7 @@ export class ProjectAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TicketTask> {
     return this.request({
-      path: `/project/tickets/${parentId}/tasks/${id}`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2075,7 +2075,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/tickets/${parentId}/tasks/count`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/tasks/count`,
       method: 'get',
       params,
     })
@@ -2086,7 +2086,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<TimeEntryReference> = {},
   ): Promise<Array<TimeEntryReference>> {
     return this.request({
-      path: `/project/tickets/${parentId}/timeentries`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/timeentries`,
       method: 'get',
       params,
     })
@@ -2097,7 +2097,7 @@ export class ProjectAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/project/tickets/${parentId}/timeentries/count`,
+      path: `/project/tickets/${integerPathParam('parentId', parentId)}/timeentries/count`,
       method: 'get',
       params,
     })
@@ -2111,11 +2111,15 @@ export class ProjectAPI extends ManageBaseAPI {
     })
   }
 
-  postProjectTicketsSearch(filterValues: FilterValues): Promise<Array<ProjectTicket>> {
+  postProjectTicketsSearch(
+    filterValues: FilterValues,
+    params: CommonParameters<ProjectTicket> = {},
+  ): Promise<Array<ProjectTicket>> {
     return this.request({
       path: `/project/tickets/search`,
       method: 'post',
       data: filterValues,
+      params,
     })
   }
 }

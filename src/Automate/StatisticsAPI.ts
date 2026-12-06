@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 type schemas = components['schemas']
@@ -20,7 +20,7 @@ export class StatisticsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsDriveStats>> {
     return this.request({
-      path: `/api/v1/drives/${driveId}/drivestats/daily`,
+      path: `/api/v1/drives/${integerPathParam('driveId', driveId)}/drivestats/daily`,
       method: 'get',
       params,
     })
@@ -31,7 +31,7 @@ export class StatisticsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsDriveStats>> {
     return this.request({
-      path: `/api/v1/drives/${driveId}/drivestats/weekly`,
+      path: `/api/v1/drives/${integerPathParam('driveId', driveId)}/drivestats/weekly`,
       method: 'get',
       params,
     })
@@ -42,7 +42,7 @@ export class StatisticsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsDriveStats>> {
     return this.request({
-      path: `/api/v1/drives/${driveId}/drivestats/yearly`,
+      path: `/api/v1/drives/${integerPathParam('driveId', driveId)}/drivestats/yearly`,
       method: 'get',
       params,
     })
@@ -53,7 +53,7 @@ export class StatisticsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsDriveStats>> {
     return this.request({
-      path: `/api/v1/drives/${driveId}/drivestats/monthly`,
+      path: `/api/v1/drives/${integerPathParam('driveId', driveId)}/drivestats/monthly`,
       method: 'get',
       params,
     })

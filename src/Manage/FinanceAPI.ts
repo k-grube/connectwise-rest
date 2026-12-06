@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam, stringPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse, PDFResponse } from '../types'
@@ -201,7 +201,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AccountingBatch> = {},
   ): Promise<AccountingBatch> {
     return this.request({
-      path: `/finance/accounting/batches/${id}`,
+      path: `/finance/accounting/batches/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -209,7 +209,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceAccountingBatchesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/accounting/batches/${id}`,
+      path: `/finance/accounting/batches/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -219,7 +219,7 @@ export class FinanceAPI extends ManageBaseAPI {
     batchExportParameters: ExportAccountingBatchRequest,
   ): Promise<GLExport> {
     return this.request({
-      path: `/finance/accounting/batches/${id}/export`,
+      path: `/finance/accounting/batches/${integerPathParam('id', id)}/export`,
       method: 'post',
       data: batchExportParameters,
     })
@@ -230,7 +230,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BatchEntry> = {},
   ): Promise<Array<BatchEntry>> {
     return this.request({
-      path: `/finance/accounting/batches/${parentId}/entries`,
+      path: `/finance/accounting/batches/${integerPathParam('parentId', parentId)}/entries`,
       method: 'get',
       params,
     })
@@ -242,7 +242,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BatchEntry> = {},
   ): Promise<BatchEntry> {
     return this.request({
-      path: `/finance/accounting/batches/${parentId}/entries/${id}`,
+      path: `/finance/accounting/batches/${integerPathParam('parentId', parentId)}/entries/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -253,7 +253,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/accounting/batches/${parentId}/entries/count`,
+      path: `/finance/accounting/batches/${integerPathParam('parentId', parentId)}/entries/count`,
       method: 'get',
       params,
     })
@@ -292,7 +292,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedExpense> = {},
   ): Promise<UnpostedExpense> {
     return this.request({
-      path: `/finance/accounting/unpostedexpenses/${id}`,
+      path: `/finance/accounting/unpostedexpenses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -303,7 +303,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedExpenseTaxableLevel> = {},
   ): Promise<Array<UnpostedExpenseTaxableLevel>> {
     return this.request({
-      path: `/finance/accounting/unpostedexpenses/${parentId}/taxableLevels`,
+      path: `/finance/accounting/unpostedexpenses/${integerPathParam('parentId', parentId)}/taxableLevels`,
       method: 'get',
       params,
     })
@@ -315,7 +315,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedExpenseTaxableLevel> = {},
   ): Promise<UnpostedExpenseTaxableLevel> {
     return this.request({
-      path: `/finance/accounting/unpostedexpenses/${parentId}/taxableLevels/${id}`,
+      path: `/finance/accounting/unpostedexpenses/${integerPathParam('parentId', parentId)}/taxableLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -326,7 +326,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/accounting/unpostedexpenses/${parentId}/taxableLevels/count`,
+      path: `/finance/accounting/unpostedexpenses/${integerPathParam('parentId', parentId)}/taxableLevels/count`,
       method: 'get',
       params,
     })
@@ -355,7 +355,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedInvoice> = {},
   ): Promise<UnpostedInvoice> {
     return this.request({
-      path: `/finance/accounting/unpostedinvoices/${id}`,
+      path: `/finance/accounting/unpostedinvoices/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -366,7 +366,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedInvoiceTaxableLevel> = {},
   ): Promise<Array<UnpostedInvoiceTaxableLevel>> {
     return this.request({
-      path: `/finance/accounting/unpostedinvoices/${parentId}/taxableLevels`,
+      path: `/finance/accounting/unpostedinvoices/${integerPathParam('parentId', parentId)}/taxableLevels`,
       method: 'get',
       params,
     })
@@ -378,7 +378,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedInvoiceTaxableLevel> = {},
   ): Promise<UnpostedInvoiceTaxableLevel> {
     return this.request({
-      path: `/finance/accounting/unpostedinvoices/${parentId}/taxableLevels/${id}`,
+      path: `/finance/accounting/unpostedinvoices/${integerPathParam('parentId', parentId)}/taxableLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -389,7 +389,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/accounting/unpostedinvoices/${parentId}/taxableLevels/count`,
+      path: `/finance/accounting/unpostedinvoices/${integerPathParam('parentId', parentId)}/taxableLevels/count`,
       method: 'get',
       params,
     })
@@ -418,7 +418,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedPayments> = {},
   ): Promise<UnpostedPayments> {
     return this.request({
-      path: `/finance/accounting/unpostedPayments/${id}`,
+      path: `/finance/accounting/unpostedPayments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -447,7 +447,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedProcurement> = {},
   ): Promise<UnpostedProcurement> {
     return this.request({
-      path: `/finance/accounting/unpostedprocurement/${id}`,
+      path: `/finance/accounting/unpostedprocurement/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -458,7 +458,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedProcurementTaxableLevel> = {},
   ): Promise<Array<UnpostedProcurementTaxableLevel>> {
     return this.request({
-      path: `/finance/accounting/unpostedprocurement/${parentId}/taxableLevels`,
+      path: `/finance/accounting/unpostedprocurement/${integerPathParam('parentId', parentId)}/taxableLevels`,
       method: 'get',
       params,
     })
@@ -470,7 +470,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<UnpostedProcurementTaxableLevel> = {},
   ): Promise<UnpostedProcurementTaxableLevel> {
     return this.request({
-      path: `/finance/accounting/unpostedprocurement/${parentId}/taxableLevels/${id}`,
+      path: `/finance/accounting/unpostedprocurement/${integerPathParam('parentId', parentId)}/taxableLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -481,7 +481,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/accounting/unpostedprocurement/${parentId}/taxableLevels/count`,
+      path: `/finance/accounting/unpostedprocurement/${integerPathParam('parentId', parentId)}/taxableLevels/count`,
       method: 'get',
       params,
     })
@@ -512,7 +512,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AccountingPackage> = {},
   ): Promise<AccountingPackage> {
     return this.request({
-      path: `/finance/accountingPackages/${id}`,
+      path: `/finance/accountingPackages/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -541,7 +541,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AccountingPackageSetup> = {},
   ): Promise<AccountingPackageSetup> {
     return this.request({
-      path: `/finance/accountingPackageSetup/${id}`,
+      path: `/finance/accountingPackageSetup/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -552,7 +552,7 @@ export class FinanceAPI extends ManageBaseAPI {
     accountingPackageSetup: AccountingPackageSetup,
   ): Promise<AccountingPackageSetup> {
     return this.request({
-      path: `/finance/accountingPackageSetup/${id}`,
+      path: `/finance/accountingPackageSetup/${integerPathParam('id', id)}`,
       method: 'put',
       data: accountingPackageSetup,
     })
@@ -563,7 +563,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AccountingPackageSetup> {
     return this.request({
-      path: `/finance/accountingPackageSetup/${id}`,
+      path: `/finance/accountingPackageSetup/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -592,7 +592,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementRecap> = {},
   ): Promise<AgreementRecap> {
     return this.request({
-      path: `/finance/agreementrecap/${id}`,
+      path: `/finance/agreementrecap/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -619,7 +619,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Agreement> = {},
   ): Promise<Agreement> {
     return this.request({
-      path: `/finance/agreements/${id}`,
+      path: `/finance/agreements/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -627,14 +627,14 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceAgreementsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${id}`,
+      path: `/finance/agreements/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putFinanceAgreementsById(id: number, agreement: Agreement): Promise<Agreement> {
     return this.request({
-      path: `/finance/agreements/${id}`,
+      path: `/finance/agreements/${integerPathParam('id', id)}`,
       method: 'put',
       data: agreement,
     })
@@ -645,7 +645,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Agreement> {
     return this.request({
-      path: `/finance/agreements/${id}`,
+      path: `/finance/agreements/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -657,7 +657,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementApplicationParameters> = {},
   ): Promise<AgreementApplicationParameters> {
     return this.request({
-      path: `/finance/agreements/${id}/applicationParameters/${podId}`,
+      path: `/finance/agreements/${integerPathParam('id', id)}/applicationParameters/${stringPathParam('podId', podId)}`,
       method: 'get',
       params,
     })
@@ -665,7 +665,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   postFinanceAgreementsByIdInvoice(id: number): Promise<number> {
     return this.request({
-      path: `/finance/agreements/${id}/invoice`,
+      path: `/finance/agreements/${integerPathParam('id', id)}/invoice`,
       method: 'post',
     })
   }
@@ -675,7 +675,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTabsCount> = {},
   ): Promise<AgreementTabsCount> {
     return this.request({
-      path: `/finance/agreements/${id}/quickAccess/count`,
+      path: `/finance/agreements/${integerPathParam('id', id)}/quickAccess/count`,
       method: 'get',
       params,
     })
@@ -687,7 +687,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementRecurringParameters> = {},
   ): Promise<AgreementRecurringParameters> {
     return this.request({
-      path: `/finance/agreements/${id}/recurringParameters/${podId}`,
+      path: `/finance/agreements/${integerPathParam('id', id)}/recurringParameters/${stringPathParam('podId', podId)}`,
       method: 'get',
       params,
     })
@@ -698,7 +698,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Addition> = {},
   ): Promise<Array<Addition>> {
     return this.request({
-      path: `/finance/agreements/${parentId}/additions`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/additions`,
       method: 'get',
       params,
     })
@@ -709,7 +709,7 @@ export class FinanceAPI extends ManageBaseAPI {
     addition: Addition,
   ): Promise<Addition> {
     return this.request({
-      path: `/finance/agreements/${parentId}/additions`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/additions`,
       method: 'post',
       data: addition,
     })
@@ -721,7 +721,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Addition> = {},
   ): Promise<Addition> {
     return this.request({
-      path: `/finance/agreements/${parentId}/additions/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/additions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -732,7 +732,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${parentId}/additions/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/additions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -743,7 +743,7 @@ export class FinanceAPI extends ManageBaseAPI {
     addition: Addition,
   ): Promise<Addition> {
     return this.request({
-      path: `/finance/agreements/${parentId}/additions/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/additions/${integerPathParam('id', id)}`,
       method: 'put',
       data: addition,
     })
@@ -755,7 +755,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Addition> {
     return this.request({
-      path: `/finance/agreements/${parentId}/additions/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/additions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -766,7 +766,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreements/${parentId}/additions/count`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/additions/count`,
       method: 'get',
       params,
     })
@@ -777,7 +777,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementAdjustment> = {},
   ): Promise<Array<AgreementAdjustment>> {
     return this.request({
-      path: `/finance/agreements/${parentId}/adjustments`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/adjustments`,
       method: 'get',
       params,
     })
@@ -788,7 +788,7 @@ export class FinanceAPI extends ManageBaseAPI {
     adjustment: AgreementAdjustment,
   ): Promise<AgreementAdjustment> {
     return this.request({
-      path: `/finance/agreements/${parentId}/adjustments`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/adjustments`,
       method: 'post',
       data: adjustment,
     })
@@ -800,7 +800,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementAdjustment> = {},
   ): Promise<AgreementAdjustment> {
     return this.request({
-      path: `/finance/agreements/${parentId}/adjustments/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/adjustments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -811,7 +811,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${parentId}/adjustments/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/adjustments/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -822,7 +822,7 @@ export class FinanceAPI extends ManageBaseAPI {
     adjustment: AgreementAdjustment,
   ): Promise<AgreementAdjustment> {
     return this.request({
-      path: `/finance/agreements/${parentId}/adjustments/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/adjustments/${integerPathParam('id', id)}`,
       method: 'put',
       data: adjustment,
     })
@@ -834,7 +834,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AgreementAdjustment> {
     return this.request({
-      path: `/finance/agreements/${parentId}/adjustments/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/adjustments/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -845,7 +845,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreements/${parentId}/adjustments/count`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/adjustments/count`,
       method: 'get',
       params,
     })
@@ -856,7 +856,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardDefault> = {},
   ): Promise<Array<BoardDefault>> {
     return this.request({
-      path: `/finance/agreements/${parentId}/boardDefaults`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/boardDefaults`,
       method: 'get',
       params,
     })
@@ -867,7 +867,7 @@ export class FinanceAPI extends ManageBaseAPI {
     boardDefault: BoardDefault,
   ): Promise<BoardDefault> {
     return this.request({
-      path: `/finance/agreements/${parentId}/boardDefaults`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/boardDefaults`,
       method: 'post',
       data: boardDefault,
     })
@@ -879,7 +879,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardDefault> = {},
   ): Promise<BoardDefault> {
     return this.request({
-      path: `/finance/agreements/${parentId}/boardDefaults/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/boardDefaults/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -890,7 +890,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${parentId}/boardDefaults/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/boardDefaults/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -901,7 +901,7 @@ export class FinanceAPI extends ManageBaseAPI {
     boardDefault: BoardDefault,
   ): Promise<BoardDefault> {
     return this.request({
-      path: `/finance/agreements/${parentId}/boardDefaults/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/boardDefaults/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardDefault,
     })
@@ -913,7 +913,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardDefault> {
     return this.request({
-      path: `/finance/agreements/${parentId}/boardDefaults/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/boardDefaults/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -924,7 +924,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreements/${parentId}/boardDefaults/count`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/boardDefaults/count`,
       method: 'get',
       params,
     })
@@ -935,7 +935,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationReference> = {},
   ): Promise<Array<ConfigurationReference>> {
     return this.request({
-      path: `/finance/agreements/${parentId}/configurations`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/configurations`,
       method: 'get',
       params,
     })
@@ -946,7 +946,7 @@ export class FinanceAPI extends ManageBaseAPI {
     configuration: ConfigurationReference,
   ): Promise<ConfigurationReference> {
     return this.request({
-      path: `/finance/agreements/${parentId}/configurations`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/configurations`,
       method: 'post',
       data: configuration,
     })
@@ -958,7 +958,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationReference> = {},
   ): Promise<ConfigurationReference> {
     return this.request({
-      path: `/finance/agreements/${parentId}/configurations/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/configurations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -969,7 +969,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${parentId}/configurations/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/configurations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -979,7 +979,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreements/${parentId}/configurations/count`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/configurations/count`,
       method: 'get',
       params,
     })
@@ -987,7 +987,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   postFinanceAgreementsByParentIdCopy(parentId: number): Promise<Agreement> {
     return this.request({
-      path: `/finance/agreements/${parentId}/copy`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/copy`,
       method: 'post',
     })
   }
@@ -997,7 +997,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementSite> = {},
   ): Promise<Array<AgreementSite>> {
     return this.request({
-      path: `/finance/agreements/${parentId}/sites`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/sites`,
       method: 'get',
       params,
     })
@@ -1008,7 +1008,7 @@ export class FinanceAPI extends ManageBaseAPI {
     site: AgreementSite,
   ): Promise<AgreementSite> {
     return this.request({
-      path: `/finance/agreements/${parentId}/sites`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/sites`,
       method: 'post',
       data: site,
     })
@@ -1020,7 +1020,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementSite> = {},
   ): Promise<AgreementSite> {
     return this.request({
-      path: `/finance/agreements/${parentId}/sites/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1031,7 +1031,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${parentId}/sites/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1042,7 +1042,7 @@ export class FinanceAPI extends ManageBaseAPI {
     site: AgreementSite,
   ): Promise<AgreementSite> {
     return this.request({
-      path: `/finance/agreements/${parentId}/sites/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}`,
       method: 'put',
       data: site,
     })
@@ -1054,7 +1054,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AgreementSite> {
     return this.request({
-      path: `/finance/agreements/${parentId}/sites/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1065,7 +1065,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreements/${parentId}/sites/count`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/sites/count`,
       method: 'get',
       params,
     })
@@ -1076,7 +1076,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementWorkRoleExclusion> = {},
   ): Promise<Array<AgreementWorkRoleExclusion>> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workRoleExclusions`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workRoleExclusions`,
       method: 'get',
       params,
     })
@@ -1087,7 +1087,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workRoleExclusion: AgreementWorkRoleExclusion,
   ): Promise<AgreementWorkRoleExclusion> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workRoleExclusions`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workRoleExclusions`,
       method: 'post',
       data: workRoleExclusion,
     })
@@ -1098,7 +1098,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workRoleExclusions/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workRoleExclusions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1108,7 +1108,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workRoleExclusions/count`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workRoleExclusions/count`,
       method: 'get',
       params,
     })
@@ -1119,7 +1119,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementWorkRole> = {},
   ): Promise<Array<AgreementWorkRole>> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workroles`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workroles`,
       method: 'get',
       params,
     })
@@ -1130,7 +1130,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workRole: AgreementWorkRole,
   ): Promise<AgreementWorkRole> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workroles`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workroles`,
       method: 'post',
       data: workRole,
     })
@@ -1142,7 +1142,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementWorkRole> = {},
   ): Promise<AgreementWorkRole> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workroles/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workroles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1153,7 +1153,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workroles/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workroles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1164,7 +1164,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workRole: AgreementWorkRole,
   ): Promise<AgreementWorkRole> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workroles/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workroles/${integerPathParam('id', id)}`,
       method: 'put',
       data: workRole,
     })
@@ -1176,7 +1176,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AgreementWorkRole> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workroles/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workroles/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1187,7 +1187,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workroles/count`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workroles/count`,
       method: 'get',
       params,
     })
@@ -1198,7 +1198,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementWorkTypeExclusion> = {},
   ): Promise<Array<AgreementWorkTypeExclusion>> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workTypeExclusions`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workTypeExclusions`,
       method: 'get',
       params,
     })
@@ -1209,7 +1209,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workTypeExclusion: AgreementWorkTypeExclusion,
   ): Promise<AgreementWorkTypeExclusion> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workTypeExclusions`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workTypeExclusions`,
       method: 'post',
       data: workTypeExclusion,
     })
@@ -1220,7 +1220,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workTypeExclusions/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workTypeExclusions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1230,7 +1230,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreements/${parentId}/workTypeExclusions/count`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/workTypeExclusions/count`,
       method: 'get',
       params,
     })
@@ -1241,7 +1241,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementWorkType> = {},
   ): Promise<Array<AgreementWorkType>> {
     return this.request({
-      path: `/finance/agreements/${parentId}/worktypes`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/worktypes`,
       method: 'get',
       params,
     })
@@ -1252,7 +1252,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workType: AgreementWorkType,
   ): Promise<AgreementWorkType> {
     return this.request({
-      path: `/finance/agreements/${parentId}/worktypes`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/worktypes`,
       method: 'post',
       data: workType,
     })
@@ -1264,7 +1264,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementWorkType> = {},
   ): Promise<AgreementWorkType> {
     return this.request({
-      path: `/finance/agreements/${parentId}/worktypes/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/worktypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1275,7 +1275,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/${parentId}/worktypes/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/worktypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1286,7 +1286,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workType: AgreementWorkType,
   ): Promise<AgreementWorkType> {
     return this.request({
-      path: `/finance/agreements/${parentId}/worktypes/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/worktypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: workType,
     })
@@ -1298,7 +1298,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AgreementWorkType> {
     return this.request({
-      path: `/finance/agreements/${parentId}/worktypes/${id}`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/worktypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1309,7 +1309,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreements/${parentId}/worktypes/count`,
+      path: `/finance/agreements/${integerPathParam('parentId', parentId)}/worktypes/count`,
       method: 'get',
       params,
     })
@@ -1346,7 +1346,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementType> = {},
   ): Promise<AgreementType> {
     return this.request({
-      path: `/finance/agreements/types/${id}`,
+      path: `/finance/agreements/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1354,14 +1354,14 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceAgreementsTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreements/types/${id}`,
+      path: `/finance/agreements/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putFinanceAgreementsTypesById(id: number, agreementType: AgreementType): Promise<AgreementType> {
     return this.request({
-      path: `/finance/agreements/types/${id}`,
+      path: `/finance/agreements/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: agreementType,
     })
@@ -1372,7 +1372,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AgreementType> {
     return this.request({
-      path: `/finance/agreements/types/${id}`,
+      path: `/finance/agreements/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1383,7 +1383,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeInfo> = {},
   ): Promise<AgreementTypeInfo> {
     return this.request({
-      path: `/finance/agreements/types/${id}/info`,
+      path: `/finance/agreements/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1394,7 +1394,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/agreements/types/${id}/usages`,
+      path: `/finance/agreements/types/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1405,7 +1405,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/agreements/types/${id}/usages/list`,
+      path: `/finance/agreements/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1439,7 +1439,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   postFinanceAgreementsByIdCopy(id: number): Promise<AgreementType> {
     return this.request({
-      path: `/finance/agreements/types${id}/copy`,
+      path: `/finance/agreements/types${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -1449,7 +1449,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeBoardDefault> = {},
   ): Promise<Array<AgreementTypeBoardDefault>> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/boardDefaults`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/boardDefaults`,
       method: 'get',
       params,
     })
@@ -1460,7 +1460,7 @@ export class FinanceAPI extends ManageBaseAPI {
     boardDefault: AgreementTypeBoardDefault,
   ): Promise<AgreementTypeBoardDefault> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/boardDefaults`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/boardDefaults`,
       method: 'post',
       data: boardDefault,
     })
@@ -1472,7 +1472,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeBoardDefault> = {},
   ): Promise<AgreementTypeBoardDefault> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/boardDefaults/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/boardDefaults/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1483,7 +1483,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/boardDefaults/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/boardDefaults/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1494,7 +1494,7 @@ export class FinanceAPI extends ManageBaseAPI {
     boardDefault: AgreementTypeBoardDefault,
   ): Promise<AgreementTypeBoardDefault> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/boardDefaults/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/boardDefaults/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardDefault,
     })
@@ -1506,7 +1506,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AgreementTypeBoardDefault> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/boardDefaults/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/boardDefaults/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1517,7 +1517,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/boardDefaults/count`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/boardDefaults/count`,
       method: 'get',
       params,
     })
@@ -1528,7 +1528,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkRoleExclusion> = {},
   ): Promise<Array<AgreementTypeWorkRoleExclusion>> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workRoleExclusions`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workRoleExclusions`,
       method: 'get',
       params,
     })
@@ -1539,7 +1539,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workRoleExclusion: AgreementTypeWorkRoleExclusion,
   ): Promise<AgreementTypeWorkRoleExclusion> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workRoleExclusions`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workRoleExclusions`,
       method: 'post',
       data: workRoleExclusion,
     })
@@ -1551,7 +1551,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkRoleExclusion> = {},
   ): Promise<AgreementTypeWorkRoleExclusion> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workRoleExclusions/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workRoleExclusions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1562,7 +1562,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workRoleExclusions/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workRoleExclusions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1572,7 +1572,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workRoleExclusions/count`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workRoleExclusions/count`,
       method: 'get',
       params,
     })
@@ -1583,7 +1583,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkRole> = {},
   ): Promise<Array<AgreementTypeWorkRole>> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles`,
       method: 'get',
       params,
     })
@@ -1594,7 +1594,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workRole: AgreementTypeWorkRole,
   ): Promise<AgreementTypeWorkRole> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles`,
       method: 'post',
       data: workRole,
     })
@@ -1606,7 +1606,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkRole> = {},
   ): Promise<AgreementTypeWorkRole> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1617,7 +1617,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1628,7 +1628,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workRole: AgreementTypeWorkRole,
   ): Promise<AgreementTypeWorkRole> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles/${integerPathParam('id', id)}`,
       method: 'put',
       data: workRole,
     })
@@ -1640,7 +1640,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AgreementTypeWorkRole> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1651,7 +1651,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles/count`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles/count`,
       method: 'get',
       params,
     })
@@ -1662,7 +1662,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkRoleInfo> = {},
   ): Promise<Array<AgreementTypeWorkRoleInfo>> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles/info`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles/info`,
       method: 'get',
       params,
     })
@@ -1674,7 +1674,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkRoleInfo> = {},
   ): Promise<AgreementTypeWorkRoleInfo> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles/info/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles/info/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1685,7 +1685,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workroles/info/count`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workroles/info/count`,
       method: 'get',
       params,
     })
@@ -1696,7 +1696,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkTypeExclusion> = {},
   ): Promise<Array<AgreementTypeWorkTypeExclusion>> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workTypeExclusions`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workTypeExclusions`,
       method: 'get',
       params,
     })
@@ -1707,7 +1707,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workTypeExclusion: AgreementTypeWorkTypeExclusion,
   ): Promise<AgreementTypeWorkTypeExclusion> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workTypeExclusions`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workTypeExclusions`,
       method: 'post',
       data: workTypeExclusion,
     })
@@ -1719,7 +1719,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkTypeExclusion> = {},
   ): Promise<AgreementTypeWorkTypeExclusion> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workTypeExclusions/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workTypeExclusions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1730,7 +1730,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workTypeExclusions/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workTypeExclusions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1740,7 +1740,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/workTypeExclusions/count`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/workTypeExclusions/count`,
       method: 'get',
       params,
     })
@@ -1751,7 +1751,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkType> = {},
   ): Promise<Array<AgreementTypeWorkType>> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/worktypes`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/worktypes`,
       method: 'get',
       params,
     })
@@ -1762,7 +1762,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workType: AgreementTypeWorkType,
   ): Promise<AgreementTypeWorkType> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/worktypes`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/worktypes`,
       method: 'post',
       data: workType,
     })
@@ -1774,7 +1774,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementTypeWorkType> = {},
   ): Promise<AgreementTypeWorkType> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/worktypes/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/worktypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1785,7 +1785,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/worktypes/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/worktypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1796,7 +1796,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workType: AgreementTypeWorkType,
   ): Promise<AgreementTypeWorkType> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/worktypes/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/worktypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: workType,
     })
@@ -1808,7 +1808,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AgreementTypeWorkType> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/worktypes/${id}`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/worktypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1819,7 +1819,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/agreementTypes/${parentId}/worktypes/count`,
+      path: `/finance/agreementTypes/${integerPathParam('parentId', parentId)}/worktypes/count`,
       method: 'get',
       params,
     })
@@ -1840,7 +1840,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<AgreementBatchSetup> = {},
   ): Promise<AgreementBatchSetup> {
     return this.request({
-      path: `/finance/batchSetups/${id}`,
+      path: `/finance/batchSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1851,7 +1851,7 @@ export class FinanceAPI extends ManageBaseAPI {
     batchSetup: AgreementBatchSetup,
   ): Promise<AgreementBatchSetup> {
     return this.request({
-      path: `/finance/batchSetups/${id}`,
+      path: `/finance/batchSetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: batchSetup,
     })
@@ -1862,7 +1862,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AgreementBatchSetup> {
     return this.request({
-      path: `/finance/batchSetups/${id}`,
+      path: `/finance/batchSetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1899,7 +1899,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingCycle> = {},
   ): Promise<BillingCycle> {
     return this.request({
-      path: `/finance/billingCycles/${id}`,
+      path: `/finance/billingCycles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1907,14 +1907,14 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceBillingCyclesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/billingCycles/${id}`,
+      path: `/finance/billingCycles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putFinanceBillingCyclesById(id: number, billingCycle: BillingCycle): Promise<BillingCycle> {
     return this.request({
-      path: `/finance/billingCycles/${id}`,
+      path: `/finance/billingCycles/${integerPathParam('id', id)}`,
       method: 'put',
       data: billingCycle,
     })
@@ -1925,7 +1925,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BillingCycle> {
     return this.request({
-      path: `/finance/billingCycles/${id}`,
+      path: `/finance/billingCycles/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1936,7 +1936,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingCycleInfo> = {},
   ): Promise<BillingCycleInfo> {
     return this.request({
-      path: `/finance/billingCycles/${id}/info`,
+      path: `/finance/billingCycles/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1947,7 +1947,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/billingCycles/${id}/usages`,
+      path: `/finance/billingCycles/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1958,7 +1958,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/billingCycles/${id}/usages/list`,
+      path: `/finance/billingCycles/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2013,7 +2013,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingSetup> = {},
   ): Promise<BillingSetup> {
     return this.request({
-      path: `/finance/billingSetups/${id}`,
+      path: `/finance/billingSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2021,14 +2021,14 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceBillingSetupsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/billingSetups/${id}`,
+      path: `/finance/billingSetups/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putFinanceBillingSetupsById(id: number, billingSetup: BillingSetup): Promise<BillingSetup> {
     return this.request({
-      path: `/finance/billingSetups/${id}`,
+      path: `/finance/billingSetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: billingSetup,
     })
@@ -2039,7 +2039,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BillingSetup> {
     return this.request({
-      path: `/finance/billingSetups/${id}`,
+      path: `/finance/billingSetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2050,7 +2050,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingSetupInfo> = {},
   ): Promise<BillingSetupInfo> {
     return this.request({
-      path: `/finance/billingSetups/${id}/info`,
+      path: `/finance/billingSetups/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2061,7 +2061,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingSetupRouting> = {},
   ): Promise<Array<BillingSetupRouting>> {
     return this.request({
-      path: `/finance/billingSetups/${parentId}/routings`,
+      path: `/finance/billingSetups/${integerPathParam('parentId', parentId)}/routings`,
       method: 'get',
       params,
     })
@@ -2072,7 +2072,7 @@ export class FinanceAPI extends ManageBaseAPI {
     billingSetupRouting: BillingSetupRouting,
   ): Promise<BillingSetupRouting> {
     return this.request({
-      path: `/finance/billingSetups/${parentId}/routings`,
+      path: `/finance/billingSetups/${integerPathParam('parentId', parentId)}/routings`,
       method: 'post',
       data: billingSetupRouting,
     })
@@ -2084,7 +2084,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingSetupRouting> = {},
   ): Promise<BillingSetupRouting> {
     return this.request({
-      path: `/finance/billingSetups/${parentId}/routings/${id}`,
+      path: `/finance/billingSetups/${integerPathParam('parentId', parentId)}/routings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2095,7 +2095,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/billingSetups/${parentId}/routings/${id}`,
+      path: `/finance/billingSetups/${integerPathParam('parentId', parentId)}/routings/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2106,7 +2106,7 @@ export class FinanceAPI extends ManageBaseAPI {
     billingSetupRouting: BillingSetupRouting,
   ): Promise<BillingSetupRouting> {
     return this.request({
-      path: `/finance/billingSetups/${parentId}/routings/${id}`,
+      path: `/finance/billingSetups/${integerPathParam('parentId', parentId)}/routings/${integerPathParam('id', id)}`,
       method: 'put',
       data: billingSetupRouting,
     })
@@ -2118,7 +2118,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BillingSetupRouting> {
     return this.request({
-      path: `/finance/billingSetups/${parentId}/routings/${id}`,
+      path: `/finance/billingSetups/${integerPathParam('parentId', parentId)}/routings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2129,7 +2129,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/billingSetups/${parentId}/routings/count`,
+      path: `/finance/billingSetups/${integerPathParam('parentId', parentId)}/routings/count`,
       method: 'get',
       params,
     })
@@ -2184,7 +2184,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingStatus> = {},
   ): Promise<BillingStatus> {
     return this.request({
-      path: `/finance/billingStatuses/${id}`,
+      path: `/finance/billingStatuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2192,14 +2192,14 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceBillingStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/billingStatuses/${id}`,
+      path: `/finance/billingStatuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putFinanceBillingStatusesById(id: number, billingStatus: BillingStatus): Promise<BillingStatus> {
     return this.request({
-      path: `/finance/billingStatuses/${id}`,
+      path: `/finance/billingStatuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: billingStatus,
     })
@@ -2210,7 +2210,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BillingStatus> {
     return this.request({
-      path: `/finance/billingStatuses/${id}`,
+      path: `/finance/billingStatuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2221,7 +2221,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingStatusInfo> = {},
   ): Promise<BillingStatusInfo> {
     return this.request({
-      path: `/finance/billingStatuses/${id}/info`,
+      path: `/finance/billingStatuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2232,7 +2232,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/billingStatuses/${id}/usages`,
+      path: `/finance/billingStatuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2243,7 +2243,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/billingStatuses/${id}/usages/list`,
+      path: `/finance/billingStatuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2296,7 +2296,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingTerm> = {},
   ): Promise<BillingTerm> {
     return this.request({
-      path: `/finance/billingTerms/${id}`,
+      path: `/finance/billingTerms/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2304,14 +2304,14 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceBillingTermsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/billingTerms/${id}`,
+      path: `/finance/billingTerms/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putFinanceBillingTermsById(id: number, billingTerms: BillingTerm): Promise<BillingTerm> {
     return this.request({
-      path: `/finance/billingTerms/${id}`,
+      path: `/finance/billingTerms/${integerPathParam('id', id)}`,
       method: 'put',
       data: billingTerms,
     })
@@ -2322,7 +2322,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BillingTerm> {
     return this.request({
-      path: `/finance/billingTerms/${id}`,
+      path: `/finance/billingTerms/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2333,7 +2333,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<BillingTermInfo> = {},
   ): Promise<BillingTermInfo> {
     return this.request({
-      path: `/finance/billingTerms/${id}/info`,
+      path: `/finance/billingTerms/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2344,7 +2344,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/billingTerms/${id}/usages`,
+      path: `/finance/billingTerms/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2355,7 +2355,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/billingTerms/${id}/usages/list`,
+      path: `/finance/billingTerms/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2389,7 +2389,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   putFinanceClosedInvoicesById(id: number, closedInvoice: ClosedInvoice): Promise<ClosedInvoice> {
     return this.request({
-      path: `/finance/closedInvoices/${id}`,
+      path: `/finance/closedInvoices/${integerPathParam('id', id)}`,
       method: 'put',
       data: closedInvoice,
     })
@@ -2400,7 +2400,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ClosedInvoice> {
     return this.request({
-      path: `/finance/closedInvoices/${id}`,
+      path: `/finance/closedInvoices/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2421,7 +2421,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyFinance> = {},
   ): Promise<CompanyFinance> {
     return this.request({
-      path: `/finance/companyFinance/${id}`,
+      path: `/finance/companyFinance/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2432,7 +2432,7 @@ export class FinanceAPI extends ManageBaseAPI {
     CompanyFinance: CompanyFinance,
   ): Promise<CompanyFinance> {
     return this.request({
-      path: `/finance/companyFinance/${id}`,
+      path: `/finance/companyFinance/${integerPathParam('id', id)}`,
       method: 'put',
       data: CompanyFinance,
     })
@@ -2443,7 +2443,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyFinance> {
     return this.request({
-      path: `/finance/companyFinance/${id}`,
+      path: `/finance/companyFinance/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2451,10 +2451,10 @@ export class FinanceAPI extends ManageBaseAPI {
 
   getFinanceCompanyFinanceByIdStatementPdf(
     id: number,
-    params: CommonParameters<PDFResponse> = {},
+    params: CommonParameters<string> = {},
   ): Promise<PDFResponse> {
     return this.request({
-      path: `/finance/companyFinance/${id}/statement/pdf`,
+      path: `/finance/companyFinance/${integerPathParam('id', id)}/statement/pdf`,
       method: 'get',
       responseType: 'arraybuffer',
       params,
@@ -2492,7 +2492,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<FinanceCurrency> = {},
   ): Promise<FinanceCurrency> {
     return this.request({
-      path: `/finance/currencies/${id}`,
+      path: `/finance/currencies/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2500,7 +2500,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   putFinanceCurrenciesById(id: number, currency: FinanceCurrency): Promise<FinanceCurrency> {
     return this.request({
-      path: `/finance/currencies/${id}`,
+      path: `/finance/currencies/${integerPathParam('id', id)}`,
       method: 'put',
       data: currency,
     })
@@ -2511,7 +2511,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<FinanceCurrency> {
     return this.request({
-      path: `/finance/currencies/${id}`,
+      path: `/finance/currencies/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2519,7 +2519,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceCurrenciesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/currencies/${id}`,
+      path: `/finance/currencies/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2529,7 +2529,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<CurrencyInfo> = {},
   ): Promise<CurrencyInfo> {
     return this.request({
-      path: `/finance/currencies/${id}/info`,
+      path: `/finance/currencies/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2540,7 +2540,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/currencies/${id}/usages`,
+      path: `/finance/currencies/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2551,7 +2551,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/currencies/${id}/usages/list`,
+      path: `/finance/currencies/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2606,7 +2606,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<DeliveryMethod> = {},
   ): Promise<DeliveryMethod> {
     return this.request({
-      path: `/finance/deliveryMethods/${id}`,
+      path: `/finance/deliveryMethods/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2614,7 +2614,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceDeliveryMethodsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/deliveryMethods/${id}`,
+      path: `/finance/deliveryMethods/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2624,7 +2624,7 @@ export class FinanceAPI extends ManageBaseAPI {
     deliveryMethod: DeliveryMethod,
   ): Promise<DeliveryMethod> {
     return this.request({
-      path: `/finance/deliveryMethods/${id}`,
+      path: `/finance/deliveryMethods/${integerPathParam('id', id)}`,
       method: 'put',
       data: deliveryMethod,
     })
@@ -2635,7 +2635,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<DeliveryMethod> {
     return this.request({
-      path: `/finance/deliveryMethods/${id}`,
+      path: `/finance/deliveryMethods/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2670,7 +2670,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<GLAccount> = {},
   ): Promise<GLAccount> {
     return this.request({
-      path: `/finance/glAccounts/${id}`,
+      path: `/finance/glAccounts/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2678,7 +2678,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   putFinanceGlAccountsById(id: number, glAccount: GLAccount): Promise<GLAccount> {
     return this.request({
-      path: `/finance/glAccounts/${id}`,
+      path: `/finance/glAccounts/${integerPathParam('id', id)}`,
       method: 'put',
       data: glAccount,
     })
@@ -2689,7 +2689,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<GLAccount> {
     return this.request({
-      path: `/finance/glAccounts/${id}`,
+      path: `/finance/glAccounts/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2697,7 +2697,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceGlAccountsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/glAccounts/${id}`,
+      path: `/finance/glAccounts/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2741,7 +2741,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<GLCaption> = {},
   ): Promise<GLCaption> {
     return this.request({
-      path: `/finance/glCaptions/${id}`,
+      path: `/finance/glCaptions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2749,7 +2749,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   putFinanceGlCaptionsById(id: number, glCaption: GLCaption): Promise<GLCaption> {
     return this.request({
-      path: `/finance/glCaptions/${id}`,
+      path: `/finance/glCaptions/${integerPathParam('id', id)}`,
       method: 'put',
       data: glCaption,
     })
@@ -2760,7 +2760,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<GLCaption> {
     return this.request({
-      path: `/finance/glCaptions/${id}`,
+      path: `/finance/glCaptions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2792,7 +2792,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   getFinanceGlpathsById(id: number, params: CommonParameters<GLPath> = {}): Promise<GLPath> {
     return this.request({
-      path: `/finance/glpaths/${id}`,
+      path: `/finance/glpaths/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2800,14 +2800,14 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceGlpathsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/glpaths/${id}`,
+      path: `/finance/glpaths/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putFinanceGlpathsById(id: number, gLPath: GLPath): Promise<GLPath> {
     return this.request({
-      path: `/finance/glpaths/${id}`,
+      path: `/finance/glpaths/${integerPathParam('id', id)}`,
       method: 'put',
       data: gLPath,
     })
@@ -2815,7 +2815,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   patchFinanceGlpathsById(id: number, patchOperations: Array<PatchOperation>): Promise<GLPath> {
     return this.request({
-      path: `/finance/glpaths/${id}`,
+      path: `/finance/glpaths/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2844,7 +2844,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<CurrencyCode> = {},
   ): Promise<CurrencyCode> {
     return this.request({
-      path: `/finance/info/currencyCodes/${id}`,
+      path: `/finance/info/currencyCodes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2863,7 +2863,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceInfo> = {},
   ): Promise<InvoiceInfo> {
     return this.request({
-      path: `/finance/info/invoice/${id}`,
+      path: `/finance/info/invoice/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2884,7 +2884,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxIntegrationInfo> = {},
   ): Promise<TaxIntegrationInfo> {
     return this.request({
-      path: `/finance/info/taxIntegrations/${id}`,
+      path: `/finance/info/taxIntegrations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2923,7 +2923,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceEmailTemplate> = {},
   ): Promise<InvoiceEmailTemplate> {
     return this.request({
-      path: `/finance/invoiceEmailTemplates/${id}`,
+      path: `/finance/invoiceEmailTemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2931,7 +2931,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceInvoiceEmailTemplatesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/invoiceEmailTemplates/${id}`,
+      path: `/finance/invoiceEmailTemplates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2941,7 +2941,7 @@ export class FinanceAPI extends ManageBaseAPI {
     invoiceEmailTemplate: InvoiceEmailTemplate,
   ): Promise<InvoiceEmailTemplate> {
     return this.request({
-      path: `/finance/invoiceEmailTemplates/${id}`,
+      path: `/finance/invoiceEmailTemplates/${integerPathParam('id', id)}`,
       method: 'put',
       data: invoiceEmailTemplate,
     })
@@ -2952,7 +2952,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<InvoiceEmailTemplate> {
     return this.request({
-      path: `/finance/invoiceEmailTemplates/${id}`,
+      path: `/finance/invoiceEmailTemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2963,7 +2963,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceEmailTemplateInfo> = {},
   ): Promise<InvoiceEmailTemplateInfo> {
     return this.request({
-      path: `/finance/invoiceEmailTemplates/${id}/info`,
+      path: `/finance/invoiceEmailTemplates/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2974,7 +2974,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/invoiceEmailTemplates/${id}/usages`,
+      path: `/finance/invoiceEmailTemplates/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2985,7 +2985,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/invoiceEmailTemplates/${id}/usages/list`,
+      path: `/finance/invoiceEmailTemplates/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -3035,7 +3035,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   getFinanceInvoicesById(id: number, params: CommonParameters<Invoice> = {}): Promise<Invoice> {
     return this.request({
-      path: `/finance/invoices/${id}`,
+      path: `/finance/invoices/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3043,14 +3043,14 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceInvoicesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/invoices/${id}`,
+      path: `/finance/invoices/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putFinanceInvoicesById(id: number, invoice: Invoice): Promise<Invoice> {
     return this.request({
-      path: `/finance/invoices/${id}`,
+      path: `/finance/invoices/${integerPathParam('id', id)}`,
       method: 'put',
       data: invoice,
     })
@@ -3058,7 +3058,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   patchFinanceInvoicesById(id: number, patchOperations: Array<PatchOperation>): Promise<Invoice> {
     return this.request({
-      path: `/finance/invoices/${id}`,
+      path: `/finance/invoices/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3069,7 +3069,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<string> = {},
   ): Promise<PDFResponse> {
     return this.request({
-      path: `/finance/invoices/${id}/pdf`,
+      path: `/finance/invoices/${integerPathParam('id', id)}/pdf`,
       method: 'get',
       responseType: 'arraybuffer',
       params,
@@ -3081,7 +3081,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceCommission> = {},
   ): Promise<Array<InvoiceCommission>> {
     return this.request({
-      path: `/finance/invoices/${parentId}/commissions`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/commissions`,
       method: 'get',
       params,
     })
@@ -3093,7 +3093,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceCommission> = {},
   ): Promise<InvoiceCommission> {
     return this.request({
-      path: `/finance/invoices/${parentId}/commissions/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/commissions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3105,7 +3105,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<InvoiceCommission> {
     return this.request({
-      path: `/finance/invoices/${parentId}/commissions/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/commissions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3113,7 +3113,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   postFinanceInvoicesByParentIdCommissionsRecalculate(parentId: number): Promise<any> {
     return this.request({
-      path: `/finance/invoices/${parentId}/commissions/recalculate`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/commissions/recalculate`,
       method: 'post',
     })
   }
@@ -3123,7 +3123,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<GLEntry> = {},
   ): Promise<Array<GLEntry>> {
     return this.request({
-      path: `/finance/invoices/${parentId}/glEntries/`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/glEntries/`,
       method: 'get',
       params,
     })
@@ -3135,7 +3135,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<GLEntry> = {},
   ): Promise<GLEntry> {
     return this.request({
-      path: `/finance/invoices/${parentId}/glEntries/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/glEntries/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3147,7 +3147,7 @@ export class FinanceAPI extends ManageBaseAPI {
     gLEntry: GLEntry,
   ): Promise<GLEntry> {
     return this.request({
-      path: `/finance/invoices/${parentId}/glEntries/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/glEntries/${integerPathParam('id', id)}`,
       method: 'put',
       data: gLEntry,
     })
@@ -3159,7 +3159,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<GLEntry> {
     return this.request({
-      path: `/finance/invoices/${parentId}/glEntries/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/glEntries/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3170,7 +3170,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoicePayment> = {},
   ): Promise<Array<InvoicePayment>> {
     return this.request({
-      path: `/finance/invoices/${parentId}/payments`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/payments`,
       method: 'get',
       params,
     })
@@ -3181,7 +3181,7 @@ export class FinanceAPI extends ManageBaseAPI {
     payment: InvoicePayment,
   ): Promise<InvoicePayment> {
     return this.request({
-      path: `/finance/invoices/${parentId}/payments`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/payments`,
       method: 'post',
       data: payment,
     })
@@ -3193,7 +3193,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoicePayment> = {},
   ): Promise<InvoicePayment> {
     return this.request({
-      path: `/finance/invoices/${parentId}/payments/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/payments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3205,7 +3205,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<InvoicePayment> {
     return this.request({
-      path: `/finance/invoices/${parentId}/payments/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/payments/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3217,7 +3217,7 @@ export class FinanceAPI extends ManageBaseAPI {
     payment: InvoicePayment,
   ): Promise<InvoicePayment> {
     return this.request({
-      path: `/finance/invoices/${parentId}/payments/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/payments/${integerPathParam('id', id)}`,
       method: 'put',
       data: payment,
     })
@@ -3228,7 +3228,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/invoices/${parentId}/payments/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/payments/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3238,7 +3238,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceRouting> = {},
   ): Promise<Array<InvoiceRouting>> {
     return this.request({
-      path: `/finance/invoices/${parentId}/routings`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/routings`,
       method: 'get',
       params,
     })
@@ -3249,7 +3249,7 @@ export class FinanceAPI extends ManageBaseAPI {
     InvoiceRouting: InvoiceRouting,
   ): Promise<InvoiceRouting> {
     return this.request({
-      path: `/finance/invoices/${parentId}/routings`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/routings`,
       method: 'post',
       data: InvoiceRouting,
     })
@@ -3261,7 +3261,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceRouting> = {},
   ): Promise<InvoiceRouting> {
     return this.request({
-      path: `/finance/invoices/${parentId}/routings/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/routings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3272,7 +3272,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/invoices/${parentId}/routings/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/routings/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3283,7 +3283,7 @@ export class FinanceAPI extends ManageBaseAPI {
     companyTypeAssociation: InvoiceRouting,
   ): Promise<InvoiceRouting> {
     return this.request({
-      path: `/finance/invoices/${parentId}/routings/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/routings/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTypeAssociation,
     })
@@ -3295,7 +3295,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<InvoiceRouting> {
     return this.request({
-      path: `/finance/invoices/${parentId}/routings/${id}`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/routings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3306,7 +3306,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/invoices/${parentId}/routings/count`,
+      path: `/finance/invoices/${integerPathParam('parentId', parentId)}/routings/count`,
       method: 'get',
       params,
     })
@@ -3351,7 +3351,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceTemplate> = {},
   ): Promise<InvoiceTemplate> {
     return this.request({
-      path: `/finance/invoiceTemplates/${id}`,
+      path: `/finance/invoiceTemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3362,7 +3362,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<InvoiceTemplate> {
     return this.request({
-      path: `/finance/invoiceTemplates/${id}`,
+      path: `/finance/invoiceTemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3373,7 +3373,7 @@ export class FinanceAPI extends ManageBaseAPI {
     invoiceTemplate: InvoiceTemplate,
   ): Promise<InvoiceTemplate> {
     return this.request({
-      path: `/finance/invoiceTemplates/${id}`,
+      path: `/finance/invoiceTemplates/${integerPathParam('id', id)}`,
       method: 'put',
       data: invoiceTemplate,
     })
@@ -3381,7 +3381,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceInvoiceTemplatesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/invoiceTemplates/${id}`,
+      path: `/finance/invoiceTemplates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3391,7 +3391,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/invoiceTemplates/${id}/usages`,
+      path: `/finance/invoiceTemplates/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -3402,7 +3402,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/invoiceTemplates/${id}/usages/list`,
+      path: `/finance/invoiceTemplates/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -3431,7 +3431,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceTemplateSetup> = {},
   ): Promise<InvoiceTemplateSetup> {
     return this.request({
-      path: `/finance/invoiceTemplateSetups/${id}`,
+      path: `/finance/invoiceTemplateSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3467,7 +3467,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxableExpenseTypeLevel> = {},
   ): Promise<Array<TaxableExpenseTypeLevel>> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/expenseTypeExemptions/${parentId}/taxableExpenseTypeLevels`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/expenseTypeExemptions/${integerPathParam('parentId', parentId)}/taxableExpenseTypeLevels`,
       method: 'get',
       params,
     })
@@ -3479,7 +3479,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxableExpenseTypeLevel: TaxableExpenseTypeLevel,
   ): Promise<TaxableExpenseTypeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/expenseTypeExemptions/${parentId}/taxableExpenseTypeLevels`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/expenseTypeExemptions/${integerPathParam('parentId', parentId)}/taxableExpenseTypeLevels`,
       method: 'post',
       data: taxableExpenseTypeLevel,
     })
@@ -3492,7 +3492,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxableExpenseTypeLevel> = {},
   ): Promise<TaxableExpenseTypeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/expenseTypeExemptions/${parentId}/taxableExpenseTypeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/expenseTypeExemptions/${integerPathParam('parentId', parentId)}/taxableExpenseTypeLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3504,7 +3504,7 @@ export class FinanceAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/expenseTypeExemptions/${parentId}/taxableExpenseTypeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/expenseTypeExemptions/${integerPathParam('parentId', parentId)}/taxableExpenseTypeLevels/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3516,7 +3516,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxableExpenseTypeLevel: TaxableExpenseTypeLevel,
   ): Promise<TaxableExpenseTypeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/expenseTypeExemptions/${parentId}/taxableExpenseTypeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/expenseTypeExemptions/${integerPathParam('parentId', parentId)}/taxableExpenseTypeLevels/${integerPathParam('id', id)}`,
       method: 'put',
       data: taxableExpenseTypeLevel,
     })
@@ -3529,7 +3529,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TaxableExpenseTypeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/expenseTypeExemptions/${parentId}/taxableExpenseTypeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/expenseTypeExemptions/${integerPathParam('parentId', parentId)}/taxableExpenseTypeLevels/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3541,7 +3541,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/expenseTypeExemptions/${parentId}/taxableExpenseTypeLevels/count`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/expenseTypeExemptions/${integerPathParam('parentId', parentId)}/taxableExpenseTypeLevels/count`,
       method: 'get',
       params,
     })
@@ -3553,7 +3553,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxableProductTypeLevel> = {},
   ): Promise<Array<TaxableProductTypeLevel>> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/productTypeExemptions/${parentId}/taxableProductTypeLevels`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/productTypeExemptions/${integerPathParam('parentId', parentId)}/taxableProductTypeLevels`,
       method: 'get',
       params,
     })
@@ -3565,7 +3565,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxableProductTypeLevel: TaxableProductTypeLevel,
   ): Promise<TaxableProductTypeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/productTypeExemptions/${parentId}/taxableProductTypeLevels`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/productTypeExemptions/${integerPathParam('parentId', parentId)}/taxableProductTypeLevels`,
       method: 'post',
       data: taxableProductTypeLevel,
     })
@@ -3578,7 +3578,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxableProductTypeLevel> = {},
   ): Promise<TaxableProductTypeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/productTypeExemptions/${parentId}/taxableProductTypeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/productTypeExemptions/${integerPathParam('parentId', parentId)}/taxableProductTypeLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3590,7 +3590,7 @@ export class FinanceAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/productTypeExemptions/${parentId}/taxableProductTypeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/productTypeExemptions/${integerPathParam('parentId', parentId)}/taxableProductTypeLevels/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3602,7 +3602,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxableProductTypeLevel: TaxableProductTypeLevel,
   ): Promise<TaxableProductTypeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/productTypeExemptions/${parentId}/taxableProductTypeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/productTypeExemptions/${integerPathParam('parentId', parentId)}/taxableProductTypeLevels/${integerPathParam('id', id)}`,
       method: 'put',
       data: taxableProductTypeLevel,
     })
@@ -3615,7 +3615,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TaxableProductTypeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/productTypeExemptions/${parentId}/taxableProductTypeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/productTypeExemptions/${integerPathParam('parentId', parentId)}/taxableProductTypeLevels/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3627,7 +3627,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/productTypeExemptions/${parentId}/taxableProductTypeLevels/count`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/productTypeExemptions/${integerPathParam('parentId', parentId)}/taxableProductTypeLevels/count`,
       method: 'get',
       params,
     })
@@ -3639,7 +3639,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxableXRefLevel> = {},
   ): Promise<Array<TaxableXRefLevel>> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/taxCodeXRefs/${parentId}/taxableXRefLevels`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/taxCodeXRefs/${integerPathParam('parentId', parentId)}/taxableXRefLevels`,
       method: 'get',
       params,
     })
@@ -3651,7 +3651,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxableXRefLevel: TaxableXRefLevel,
   ): Promise<TaxableXRefLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/taxCodeXRefs/${parentId}/taxableXRefLevels`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/taxCodeXRefs/${integerPathParam('parentId', parentId)}/taxableXRefLevels`,
       method: 'post',
       data: taxableXRefLevel,
     })
@@ -3664,7 +3664,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxableXRefLevel> = {},
   ): Promise<TaxableXRefLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/taxCodeXRefs/${parentId}/taxableXRefLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/taxCodeXRefs/${integerPathParam('parentId', parentId)}/taxableXRefLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3676,7 +3676,7 @@ export class FinanceAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/taxCodeXRefs/${parentId}/taxableXRefLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/taxCodeXRefs/${integerPathParam('parentId', parentId)}/taxableXRefLevels/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3688,7 +3688,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxableXRefLevel: TaxableXRefLevel,
   ): Promise<TaxableXRefLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/taxCodeXRefs/${parentId}/taxableXRefLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/taxCodeXRefs/${integerPathParam('parentId', parentId)}/taxableXRefLevels/${integerPathParam('id', id)}`,
       method: 'put',
       data: taxableXRefLevel,
     })
@@ -3701,7 +3701,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TaxableXRefLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/taxCodeXRefs/${parentId}/taxableXRefLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/taxCodeXRefs/${integerPathParam('parentId', parentId)}/taxableXRefLevels/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3713,7 +3713,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/taxCodeXRefs/${parentId}/taxableXRefLevels/count`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/taxCodeXRefs/${integerPathParam('parentId', parentId)}/taxableXRefLevels/count`,
       method: 'get',
       params,
     })
@@ -3725,7 +3725,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxableWorkRoleLevel> = {},
   ): Promise<Array<TaxableWorkRoleLevel>> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/workRoleExemptions/${parentId}/taxableWorkRoleLevels`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/workRoleExemptions/${integerPathParam('parentId', parentId)}/taxableWorkRoleLevels`,
       method: 'get',
       params,
     })
@@ -3737,7 +3737,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxableWorkRoleLevel: TaxableWorkRoleLevel,
   ): Promise<TaxableWorkRoleLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/workRoleExemptions/${parentId}/taxableWorkRoleLevels`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/workRoleExemptions/${integerPathParam('parentId', parentId)}/taxableWorkRoleLevels`,
       method: 'post',
       data: taxableWorkRoleLevel,
     })
@@ -3750,7 +3750,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxableWorkRoleLevel> = {},
   ): Promise<TaxableWorkRoleLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/workRoleExemptions/${parentId}/taxableWorkRoleLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/workRoleExemptions/${integerPathParam('parentId', parentId)}/taxableWorkRoleLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3762,7 +3762,7 @@ export class FinanceAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/workRoleExemptions/${parentId}/taxableWorkRoleLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/workRoleExemptions/${integerPathParam('parentId', parentId)}/taxableWorkRoleLevels/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3774,7 +3774,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxableWorkRoleLevel: TaxableWorkRoleLevel,
   ): Promise<TaxableWorkRoleLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/workRoleExemptions/${parentId}/taxableWorkRoleLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/workRoleExemptions/${integerPathParam('parentId', parentId)}/taxableWorkRoleLevels/${integerPathParam('id', id)}`,
       method: 'put',
       data: taxableWorkRoleLevel,
     })
@@ -3787,7 +3787,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TaxableWorkRoleLevel> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/workRoleExemptions/${parentId}/taxableWorkRoleLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/workRoleExemptions/${integerPathParam('parentId', parentId)}/taxableWorkRoleLevels/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3799,7 +3799,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/taxCodes/${grandparentId}/workRoleExemptions/${parentId}/taxableWorkRoleLevels/count`,
+      path: `/finance/taxCodes/${integerPathParam('grandparentId', grandparentId)}/workRoleExemptions/${integerPathParam('parentId', parentId)}/taxableWorkRoleLevels/count`,
       method: 'get',
       params,
     })
@@ -3807,7 +3807,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   getFinanceTaxCodesById(id: number, params: CommonParameters<TaxCode> = {}): Promise<TaxCode> {
     return this.request({
-      path: `/finance/taxCodes/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3815,14 +3815,14 @@ export class FinanceAPI extends ManageBaseAPI {
 
   deleteFinanceTaxCodesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putFinanceTaxCodesById(id: number, taxCode: TaxCode): Promise<TaxCode> {
     return this.request({
-      path: `/finance/taxCodes/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('id', id)}`,
       method: 'put',
       data: taxCode,
     })
@@ -3830,7 +3830,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   patchFinanceTaxCodesById(id: number, patchOperations: Array<PatchOperation>): Promise<TaxCode> {
     return this.request({
-      path: `/finance/taxCodes/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3838,7 +3838,7 @@ export class FinanceAPI extends ManageBaseAPI {
 
   postFinanceTaxCodesByIdCopy(id: number): Promise<TaxCode> {
     return this.request({
-      path: `/finance/taxCodes/${id}/copy`,
+      path: `/finance/taxCodes/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -3848,7 +3848,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxCodeInfo> = {},
   ): Promise<TaxCodeInfo> {
     return this.request({
-      path: `/finance/taxCodes/${id}/info`,
+      path: `/finance/taxCodes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3859,7 +3859,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/taxCodes/${id}/usages`,
+      path: `/finance/taxCodes/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -3870,7 +3870,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/finance/taxCodes/${id}/usages/list`,
+      path: `/finance/taxCodes/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -3881,7 +3881,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseTypeExemption> = {},
   ): Promise<Array<ExpenseTypeExemption>> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/expenseTypeExemptions`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/expenseTypeExemptions`,
       method: 'get',
       params,
     })
@@ -3892,7 +3892,7 @@ export class FinanceAPI extends ManageBaseAPI {
     expenseTypeExemption: ExpenseTypeExemption,
   ): Promise<ExpenseTypeExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/expenseTypeExemptions`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/expenseTypeExemptions`,
       method: 'post',
       data: expenseTypeExemption,
     })
@@ -3904,7 +3904,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseTypeExemption> = {},
   ): Promise<ExpenseTypeExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/expenseTypeExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/expenseTypeExemptions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3915,7 +3915,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/expenseTypeExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/expenseTypeExemptions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3926,7 +3926,7 @@ export class FinanceAPI extends ManageBaseAPI {
     expenseTypeExemption: ExpenseTypeExemption,
   ): Promise<ExpenseTypeExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/expenseTypeExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/expenseTypeExemptions/${integerPathParam('id', id)}`,
       method: 'put',
       data: expenseTypeExemption,
     })
@@ -3938,7 +3938,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ExpenseTypeExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/expenseTypeExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/expenseTypeExemptions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3949,7 +3949,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/expenseTypeExemptions/count`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/expenseTypeExemptions/count`,
       method: 'get',
       params,
     })
@@ -3960,7 +3960,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<ProductTypeExemption> = {},
   ): Promise<Array<ProductTypeExemption>> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/productTypeExemptions`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/productTypeExemptions`,
       method: 'get',
       params,
     })
@@ -3971,7 +3971,7 @@ export class FinanceAPI extends ManageBaseAPI {
     productTypeExemption: ProductTypeExemption,
   ): Promise<ProductTypeExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/productTypeExemptions`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/productTypeExemptions`,
       method: 'post',
       data: productTypeExemption,
     })
@@ -3983,7 +3983,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<ProductTypeExemption> = {},
   ): Promise<ProductTypeExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/productTypeExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/productTypeExemptions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3994,7 +3994,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/productTypeExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/productTypeExemptions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4005,7 +4005,7 @@ export class FinanceAPI extends ManageBaseAPI {
     productTypeExemption: ProductTypeExemption,
   ): Promise<ProductTypeExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/productTypeExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/productTypeExemptions/${integerPathParam('id', id)}`,
       method: 'put',
       data: productTypeExemption,
     })
@@ -4017,7 +4017,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProductTypeExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/productTypeExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/productTypeExemptions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4028,7 +4028,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/productTypeExemptions/count`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/productTypeExemptions/count`,
       method: 'get',
       params,
     })
@@ -4039,7 +4039,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxCodeLevel> = {},
   ): Promise<Array<TaxCodeLevel>> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeLevels`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeLevels`,
       method: 'get',
       params,
     })
@@ -4050,7 +4050,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxCodeLevel: TaxCodeLevel,
   ): Promise<TaxCodeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeLevels`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeLevels`,
       method: 'post',
       data: taxCodeLevel,
     })
@@ -4062,7 +4062,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxCodeLevel> = {},
   ): Promise<TaxCodeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4073,7 +4073,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeLevels/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4084,7 +4084,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxCodeLevel: TaxCodeLevel,
   ): Promise<TaxCodeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeLevels/${integerPathParam('id', id)}`,
       method: 'put',
       data: taxCodeLevel,
     })
@@ -4096,7 +4096,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TaxCodeLevel> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeLevels/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeLevels/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4107,7 +4107,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeLevels/count`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeLevels/count`,
       method: 'get',
       params,
     })
@@ -4118,7 +4118,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxCodeXRef> = {},
   ): Promise<Array<TaxCodeXRef>> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeXRefs`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeXRefs`,
       method: 'get',
       params,
     })
@@ -4129,7 +4129,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxCodeXRef: TaxCodeXRef,
   ): Promise<TaxCodeXRef> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeXRefs`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeXRefs`,
       method: 'post',
       data: taxCodeXRef,
     })
@@ -4141,7 +4141,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxCodeXRef> = {},
   ): Promise<TaxCodeXRef> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeXRefs/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeXRefs/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4152,7 +4152,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeXRefs/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeXRefs/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4163,7 +4163,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxCodeXRef: TaxCodeXRef,
   ): Promise<TaxCodeXRef> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeXRefs/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeXRefs/${integerPathParam('id', id)}`,
       method: 'put',
       data: taxCodeXRef,
     })
@@ -4175,7 +4175,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TaxCodeXRef> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeXRefs/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeXRefs/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4186,7 +4186,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/taxCodeXRefs/count`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/taxCodeXRefs/count`,
       method: 'get',
       params,
     })
@@ -4197,7 +4197,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<WorkRoleExemption> = {},
   ): Promise<Array<WorkRoleExemption>> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/workRoleExemptions`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/workRoleExemptions`,
       method: 'get',
       params,
     })
@@ -4208,7 +4208,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workRoleExemption: WorkRoleExemption,
   ): Promise<WorkRoleExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/workRoleExemptions`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/workRoleExemptions`,
       method: 'post',
       data: workRoleExemption,
     })
@@ -4220,7 +4220,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<WorkRoleExemption> = {},
   ): Promise<WorkRoleExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/workRoleExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/workRoleExemptions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4231,7 +4231,7 @@ export class FinanceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/workRoleExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/workRoleExemptions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4242,7 +4242,7 @@ export class FinanceAPI extends ManageBaseAPI {
     workRoleExemption: WorkRoleExemption,
   ): Promise<WorkRoleExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/workRoleExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/workRoleExemptions/${integerPathParam('id', id)}`,
       method: 'put',
       data: workRoleExemption,
     })
@@ -4254,7 +4254,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<WorkRoleExemption> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/workRoleExemptions/${id}`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/workRoleExemptions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4265,7 +4265,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/finance/taxCodes/${parentId}/workRoleExemptions/count`,
+      path: `/finance/taxCodes/${integerPathParam('parentId', parentId)}/workRoleExemptions/count`,
       method: 'get',
       params,
     })
@@ -4310,7 +4310,7 @@ export class FinanceAPI extends ManageBaseAPI {
     params: CommonParameters<TaxIntegration> = {},
   ): Promise<TaxIntegration> {
     return this.request({
-      path: `/finance/taxIntegrations/${id}`,
+      path: `/finance/taxIntegrations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4321,7 +4321,7 @@ export class FinanceAPI extends ManageBaseAPI {
     taxIntegration: TaxIntegration,
   ): Promise<TaxIntegration> {
     return this.request({
-      path: `/finance/taxIntegrations/${id}`,
+      path: `/finance/taxIntegrations/${integerPathParam('id', id)}`,
       method: 'put',
       data: taxIntegration,
     })
@@ -4332,7 +4332,7 @@ export class FinanceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TaxIntegration> {
     return this.request({
-      path: `/finance/taxIntegrations/${id}`,
+      path: `/finance/taxIntegrations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })

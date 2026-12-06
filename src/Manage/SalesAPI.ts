@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse } from '../types'
@@ -120,7 +120,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   getSalesActivitiesById(id: number, params: CommonParameters<Activity> = {}): Promise<Activity> {
     return this.request({
-      path: `/sales/activities/${id}`,
+      path: `/sales/activities/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -128,14 +128,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesActivitiesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/activities/${id}`,
+      path: `/sales/activities/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesActivitiesById(id: number, activity: Activity): Promise<Activity> {
     return this.request({
-      path: `/sales/activities/${id}`,
+      path: `/sales/activities/${integerPathParam('id', id)}`,
       method: 'put',
       data: activity,
     })
@@ -143,7 +143,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   patchSalesActivitiesById(id: number, patchOperations: Array<PatchOperation>): Promise<Activity> {
     return this.request({
-      path: `/sales/activities/${id}`,
+      path: `/sales/activities/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -180,7 +180,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<ActivityStatus> = {},
   ): Promise<ActivityStatus> {
     return this.request({
-      path: `/sales/activities/statuses/${id}`,
+      path: `/sales/activities/statuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -188,7 +188,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesActivitiesStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/activities/statuses/${id}`,
+      path: `/sales/activities/statuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -198,7 +198,7 @@ export class SalesAPI extends ManageBaseAPI {
     activityStatus: ActivityStatus,
   ): Promise<ActivityStatus> {
     return this.request({
-      path: `/sales/activities/statuses/${id}`,
+      path: `/sales/activities/statuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: activityStatus,
     })
@@ -209,7 +209,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ActivityStatus> {
     return this.request({
-      path: `/sales/activities/statuses/${id}`,
+      path: `/sales/activities/statuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -220,7 +220,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<ActivityStatusInfo> = {},
   ): Promise<ActivityStatusInfo> {
     return this.request({
-      path: `/sales/activities/statuses/${id}/info`,
+      path: `/sales/activities/statuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -275,7 +275,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<ActivityType> = {},
   ): Promise<ActivityType> {
     return this.request({
-      path: `/sales/activities/types/${id}`,
+      path: `/sales/activities/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -283,14 +283,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesActivitiesTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/activities/types/${id}`,
+      path: `/sales/activities/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesActivitiesTypesById(id: number, activityType: ActivityType): Promise<ActivityType> {
     return this.request({
-      path: `/sales/activities/types/${id}`,
+      path: `/sales/activities/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: activityType,
     })
@@ -301,7 +301,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ActivityType> {
     return this.request({
-      path: `/sales/activities/types/${id}`,
+      path: `/sales/activities/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -312,7 +312,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/activities/types/${id}/usages`,
+      path: `/sales/activities/types/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -323,7 +323,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/activities/types/${id}/usages/list`,
+      path: `/sales/activities/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -358,7 +358,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Commission> = {},
   ): Promise<Commission> {
     return this.request({
-      path: `/sales/commissions/${id}`,
+      path: `/sales/commissions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -366,14 +366,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesCommissionsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/commissions/${id}`,
+      path: `/sales/commissions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesCommissionsById(id: number, commission: Commission): Promise<Commission> {
     return this.request({
-      path: `/sales/commissions/${id}`,
+      path: `/sales/commissions/${integerPathParam('id', id)}`,
       method: 'put',
       data: commission,
     })
@@ -384,7 +384,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Commission> {
     return this.request({
-      path: `/sales/commissions/${id}`,
+      path: `/sales/commissions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -395,7 +395,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/commissions/${id}/usages`,
+      path: `/sales/commissions/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -406,7 +406,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/commissions/${id}/usages/list`,
+      path: `/sales/commissions/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -441,7 +441,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Opportunity> = {},
   ): Promise<Opportunity> {
     return this.request({
-      path: `/sales/opportunities/${id}`,
+      path: `/sales/opportunities/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -449,14 +449,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesOpportunitiesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/opportunities/${id}`,
+      path: `/sales/opportunities/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesOpportunitiesById(id: number, opportunity: Opportunity): Promise<Opportunity> {
     return this.request({
-      path: `/sales/opportunities/${id}`,
+      path: `/sales/opportunities/${integerPathParam('id', id)}`,
       method: 'put',
       data: opportunity,
     })
@@ -467,7 +467,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Opportunity> {
     return this.request({
-      path: `/sales/opportunities/${id}`,
+      path: `/sales/opportunities/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -478,7 +478,7 @@ export class SalesAPI extends ManageBaseAPI {
     conversion: OpportunityToAgreementConversion,
   ): Promise<Agreement> {
     return this.request({
-      path: `/sales/opportunities/${id}/convertToAgreement`,
+      path: `/sales/opportunities/${integerPathParam('id', id)}/convertToAgreement`,
       method: 'post',
       data: conversion,
     })
@@ -489,7 +489,7 @@ export class SalesAPI extends ManageBaseAPI {
     conversion: OpportunityToProjectConversion,
   ): Promise<Project> {
     return this.request({
-      path: `/sales/opportunities/${id}/convertToProject`,
+      path: `/sales/opportunities/${integerPathParam('id', id)}/convertToProject`,
       method: 'post',
       data: conversion,
     })
@@ -500,7 +500,7 @@ export class SalesAPI extends ManageBaseAPI {
     conversion: OpportunityToSalesOrderConversion,
   ): Promise<Order> {
     return this.request({
-      path: `/sales/opportunities/${id}/convertToSalesOrder`,
+      path: `/sales/opportunities/${integerPathParam('id', id)}/convertToSalesOrder`,
       method: 'post',
       data: conversion,
     })
@@ -511,7 +511,7 @@ export class SalesAPI extends ManageBaseAPI {
     conversion: OpportunityToServiceTicketConversion,
   ): Promise<Ticket> {
     return this.request({
-      path: `/sales/opportunities/${id}/convertToServiceTicket`,
+      path: `/sales/opportunities/${integerPathParam('id', id)}/convertToServiceTicket`,
       method: 'post',
       data: conversion,
     })
@@ -522,7 +522,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityContact> = {},
   ): Promise<Array<OpportunityContact>> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/contacts`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/contacts`,
       method: 'get',
       params,
     })
@@ -533,7 +533,7 @@ export class SalesAPI extends ManageBaseAPI {
     opportunityContact: OpportunityContact,
   ): Promise<OpportunityContact> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/contacts`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/contacts`,
       method: 'post',
       data: opportunityContact,
     })
@@ -545,7 +545,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityContact> = {},
   ): Promise<OpportunityContact> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/contacts/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -556,7 +556,7 @@ export class SalesAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/contacts/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -567,7 +567,7 @@ export class SalesAPI extends ManageBaseAPI {
     opportunityContact: OpportunityContact,
   ): Promise<OpportunityContact> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/contacts/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'put',
       data: opportunityContact,
     })
@@ -579,7 +579,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OpportunityContact> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/contacts/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/contacts/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -590,7 +590,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/contacts/count`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/contacts/count`,
       method: 'get',
       params,
     })
@@ -601,7 +601,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Forecast> = {},
   ): Promise<Array<Forecast>> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast`,
       method: 'get',
       params,
     })
@@ -612,7 +612,7 @@ export class SalesAPI extends ManageBaseAPI {
     forecast: Forecast,
   ): Promise<Forecast> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast`,
       method: 'post',
       data: forecast,
     })
@@ -620,14 +620,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesOpportunitiesByParentIdForecast(parentId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/`,
       method: 'delete',
     })
   }
 
   putSalesOpportunitiesByParentIdForecast(parentId: number, forecast: Forecast): Promise<Forecast> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/`,
       method: 'put',
       data: forecast,
     })
@@ -638,7 +638,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Forecast> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/`,
       method: 'patch',
       data: patchOperations,
     })
@@ -650,7 +650,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<ForecastItem> = {},
   ): Promise<ForecastItem> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -662,7 +662,7 @@ export class SalesAPI extends ManageBaseAPI {
     forecast: ForecastItem,
   ): Promise<ForecastItem> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/${integerPathParam('id', id)}`,
       method: 'post',
       data: forecast,
     })
@@ -673,7 +673,7 @@ export class SalesAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -684,7 +684,7 @@ export class SalesAPI extends ManageBaseAPI {
     forecast: ForecastItem,
   ): Promise<ForecastItem> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/${integerPathParam('id', id)}`,
       method: 'put',
       data: forecast,
     })
@@ -696,7 +696,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ForecastItem> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -707,7 +707,7 @@ export class SalesAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<SuccessResponse> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/copy/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/copy/${integerPathParam('id', id)}`,
       method: 'post',
     })
   }
@@ -717,7 +717,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/forecast/count`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/forecast/count`,
       method: 'get',
       params,
     })
@@ -728,7 +728,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityNote> = {},
   ): Promise<Array<OpportunityNote>> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/notes`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/notes`,
       method: 'get',
       params,
     })
@@ -739,7 +739,7 @@ export class SalesAPI extends ManageBaseAPI {
     note: OpportunityNote,
   ): Promise<OpportunityNote> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/notes`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/notes`,
       method: 'post',
       data: note,
     })
@@ -751,7 +751,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityNote> = {},
   ): Promise<OpportunityNote> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/notes/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -762,7 +762,7 @@ export class SalesAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/notes/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -773,7 +773,7 @@ export class SalesAPI extends ManageBaseAPI {
     note: OpportunityNote,
   ): Promise<OpportunityNote> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/notes/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'put',
       data: note,
     })
@@ -785,7 +785,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OpportunityNote> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/notes/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -796,7 +796,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityNote> = {},
   ): Promise<Array<OpportunityNote>> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/notes/count`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/notes/count`,
       method: 'get',
       params,
     })
@@ -807,7 +807,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Team> = {},
   ): Promise<Array<Team>> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/team`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/team`,
       method: 'get',
       params,
     })
@@ -815,7 +815,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   postSalesOpportunitiesByParentIdTeam(parentId: number, team: Team): Promise<Team> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/team`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/team`,
       method: 'post',
       data: team,
     })
@@ -827,7 +827,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Team> = {},
   ): Promise<Team> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/team/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/team/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -838,14 +838,14 @@ export class SalesAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/team/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/team/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesOpportunitiesByParentIdTeamById(id: number, parentId: number, team: Team): Promise<Team> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/team/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/team/${integerPathParam('id', id)}`,
       method: 'put',
       data: team,
     })
@@ -857,7 +857,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Team> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/team/${id}`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/team/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -868,7 +868,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/sales/opportunities/${parentId}/team/count`,
+      path: `/sales/opportunities/${integerPathParam('parentId', parentId)}/team/count`,
       method: 'get',
       params,
     })
@@ -879,7 +879,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<SalesConversion> = {},
   ): Promise<Array<SalesConversion>> {
     return this.request({
-      path: `/sales/opportunities/conversions/${id}`,
+      path: `/sales/opportunities/conversions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -924,7 +924,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityRating> = {},
   ): Promise<OpportunityRating> {
     return this.request({
-      path: `/sales/opportunities/ratings/${id}`,
+      path: `/sales/opportunities/ratings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -932,7 +932,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesOpportunitiesRatingsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/opportunities/ratings/${id}`,
+      path: `/sales/opportunities/ratings/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -942,7 +942,7 @@ export class SalesAPI extends ManageBaseAPI {
     opportunityRating: OpportunityRating,
   ): Promise<OpportunityRating> {
     return this.request({
-      path: `/sales/opportunities/ratings/${id}`,
+      path: `/sales/opportunities/ratings/${integerPathParam('id', id)}`,
       method: 'put',
       data: opportunityRating,
     })
@@ -953,7 +953,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OpportunityRating> {
     return this.request({
-      path: `/sales/opportunities/ratings/${id}`,
+      path: `/sales/opportunities/ratings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -964,7 +964,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityRatingInfo> = {},
   ): Promise<OpportunityRatingInfo> {
     return this.request({
-      path: `/sales/opportunities/ratings/${id}/info`,
+      path: `/sales/opportunities/ratings/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1019,7 +1019,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityStatus> = {},
   ): Promise<OpportunityStatus> {
     return this.request({
-      path: `/sales/opportunities/statuses/${id}`,
+      path: `/sales/opportunities/statuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1027,7 +1027,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesOpportunitiesStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/opportunities/statuses/${id}`,
+      path: `/sales/opportunities/statuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1037,7 +1037,7 @@ export class SalesAPI extends ManageBaseAPI {
     status: OpportunityStatus,
   ): Promise<OpportunityStatus> {
     return this.request({
-      path: `/sales/opportunities/statuses/${id}`,
+      path: `/sales/opportunities/statuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: status,
     })
@@ -1048,7 +1048,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OpportunityStatus> {
     return this.request({
-      path: `/sales/opportunities/statuses/${id}`,
+      path: `/sales/opportunities/statuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1059,7 +1059,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityStatusInfo> = {},
   ): Promise<OpportunityStatusInfo> {
     return this.request({
-      path: `/sales/opportunities/statuses/${id}/info`,
+      path: `/sales/opportunities/statuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1070,7 +1070,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/opportunities/statuses/${id}/usages`,
+      path: `/sales/opportunities/statuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1081,7 +1081,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/opportunities/statuses/${id}/usages/list`,
+      path: `/sales/opportunities/statuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1136,7 +1136,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityType> = {},
   ): Promise<OpportunityType> {
     return this.request({
-      path: `/sales/opportunities/types/${id}`,
+      path: `/sales/opportunities/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1144,7 +1144,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesOpportunitiesTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/opportunities/types/${id}`,
+      path: `/sales/opportunities/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1154,7 +1154,7 @@ export class SalesAPI extends ManageBaseAPI {
     opportunityType: OpportunityType,
   ): Promise<OpportunityType> {
     return this.request({
-      path: `/sales/opportunities/types/${id}`,
+      path: `/sales/opportunities/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: opportunityType,
     })
@@ -1165,7 +1165,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OpportunityType> {
     return this.request({
-      path: `/sales/opportunities/types/${id}`,
+      path: `/sales/opportunities/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1176,7 +1176,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityTypeInfo> = {},
   ): Promise<OpportunityTypeInfo> {
     return this.request({
-      path: `/sales/opportunities/types/${id}/info`,
+      path: `/sales/opportunities/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1187,7 +1187,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/opportunities/types/${id}/usages`,
+      path: `/sales/opportunities/types/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1198,7 +1198,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/opportunities/types/${id}/usages/list`,
+      path: `/sales/opportunities/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1248,7 +1248,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   getSalesOrdersById(id: number, params: CommonParameters<Order> = {}): Promise<Order> {
     return this.request({
-      path: `/sales/orders/${id}`,
+      path: `/sales/orders/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1256,14 +1256,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesOrdersById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/orders/${id}`,
+      path: `/sales/orders/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesOrdersById(id: number, order: Order): Promise<Order> {
     return this.request({
-      path: `/sales/orders/${id}`,
+      path: `/sales/orders/${integerPathParam('id', id)}`,
       method: 'put',
       data: order,
     })
@@ -1271,7 +1271,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   patchSalesOrdersById(id: number, patchOperations: Array<PatchOperation>): Promise<Order> {
     return this.request({
-      path: `/sales/orders/${id}`,
+      path: `/sales/orders/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1282,7 +1282,7 @@ export class SalesAPI extends ManageBaseAPI {
     conversion: OrderToAgreementConversion,
   ): Promise<Agreement> {
     return this.request({
-      path: `/sales/orders/${id}/convertToAgreement`,
+      path: `/sales/orders/${integerPathParam('id', id)}/convertToAgreement`,
       method: 'post',
       data: conversion,
     })
@@ -1293,7 +1293,7 @@ export class SalesAPI extends ManageBaseAPI {
     conversion: OrderToProjectConversion,
   ): Promise<Project> {
     return this.request({
-      path: `/sales/orders/${id}/convertToProject`,
+      path: `/sales/orders/${integerPathParam('id', id)}/convertToProject`,
       method: 'post',
       data: conversion,
     })
@@ -1301,7 +1301,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   postSalesOrdersByIdConvertToServiceTicket(id: number): Promise<Ticket> {
     return this.request({
-      path: `/sales/orders/${id}/convertToServiceTicket`,
+      path: `/sales/orders/${integerPathParam('id', id)}/convertToServiceTicket`,
       method: 'post',
     })
   }
@@ -1311,7 +1311,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<SalesOrderRecap> = {},
   ): Promise<Array<SalesOrderRecap>> {
     return this.request({
-      path: `/sales/orders/${id}/financialrecap`,
+      path: `/sales/orders/${integerPathParam('id', id)}/financialrecap`,
       method: 'get',
       params,
     })
@@ -1322,7 +1322,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<SalesOrdersLineItem> = {},
   ): Promise<Array<SalesOrdersLineItem>> {
     return this.request({
-      path: `/sales/orders/${parentId}/lineitems/`,
+      path: `/sales/orders/${integerPathParam('parentId', parentId)}/lineitems/`,
       method: 'get',
       params,
     })
@@ -1333,7 +1333,7 @@ export class SalesAPI extends ManageBaseAPI {
     salesOrdersLineItem: SalesOrdersLineItem,
   ): Promise<SalesOrdersLineItem> {
     return this.request({
-      path: `/sales/orders/${parentId}/lineitems/`,
+      path: `/sales/orders/${integerPathParam('parentId', parentId)}/lineitems/`,
       method: 'post',
       data: salesOrdersLineItem,
     })
@@ -1345,7 +1345,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<SalesOrdersLineItem> = {},
   ): Promise<SalesOrdersLineItem> {
     return this.request({
-      path: `/sales/orders/${parentId}/lineitems/${id}`,
+      path: `/sales/orders/${integerPathParam('parentId', parentId)}/lineitems/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1356,7 +1356,7 @@ export class SalesAPI extends ManageBaseAPI {
     id: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/orders/${parentId}/lineitems/${id}`,
+      path: `/sales/orders/${integerPathParam('parentId', parentId)}/lineitems/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1367,7 +1367,7 @@ export class SalesAPI extends ManageBaseAPI {
     salesOrdersLineItem: SalesOrdersLineItem,
   ): Promise<SalesOrdersLineItem> {
     return this.request({
-      path: `/sales/orders/${parentId}/lineitems/${id}`,
+      path: `/sales/orders/${integerPathParam('parentId', parentId)}/lineitems/${integerPathParam('id', id)}`,
       method: 'put',
       data: salesOrdersLineItem,
     })
@@ -1379,7 +1379,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SalesOrdersLineItem> {
     return this.request({
-      path: `/sales/orders/${parentId}/lineitems/${id}`,
+      path: `/sales/orders/${integerPathParam('parentId', parentId)}/lineitems/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1390,7 +1390,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/sales/orders/${parentId}/lineitems/count`,
+      path: `/sales/orders/${integerPathParam('parentId', parentId)}/lineitems/count`,
       method: 'get',
       params,
     })
@@ -1401,7 +1401,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<SalesConversion> = {},
   ): Promise<Array<SalesConversion>> {
     return this.request({
-      path: `/sales/orders/conversions/${id}`,
+      path: `/sales/orders/conversions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1436,7 +1436,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OrderStatus> = {},
   ): Promise<OrderStatus> {
     return this.request({
-      path: `/sales/orders/statuses/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1444,14 +1444,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesOrdersStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/orders/statuses/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesOrdersStatusesById(id: number, status: OrderStatus): Promise<OrderStatus> {
     return this.request({
-      path: `/sales/orders/statuses/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: status,
     })
@@ -1462,7 +1462,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OrderStatus> {
     return this.request({
-      path: `/sales/orders/statuses/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1473,7 +1473,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OrderStatusInfo> = {},
   ): Promise<OrderStatusInfo> {
     return this.request({
-      path: `/sales/orders/statuses/${id}/info`,
+      path: `/sales/orders/statuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1484,7 +1484,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/orders/statuses/${id}/usages`,
+      path: `/sales/orders/statuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1495,7 +1495,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/orders/statuses/${id}/usages/list`,
+      path: `/sales/orders/statuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1506,7 +1506,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OrderStatusEmailTemplate> = {},
   ): Promise<Array<OrderStatusEmailTemplate>> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/emailtemplates/`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/emailtemplates/`,
       method: 'get',
       params,
     })
@@ -1517,7 +1517,7 @@ export class SalesAPI extends ManageBaseAPI {
     orderStatusEmailTemplate: OrderStatusEmailTemplate,
   ): Promise<OrderStatusEmailTemplate> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/emailtemplates/`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/emailtemplates/`,
       method: 'post',
       data: orderStatusEmailTemplate,
     })
@@ -1529,7 +1529,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OrderStatusEmailTemplate> = {},
   ): Promise<OrderStatusEmailTemplate> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/emailtemplates/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1540,7 +1540,7 @@ export class SalesAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/emailtemplates/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1551,7 +1551,7 @@ export class SalesAPI extends ManageBaseAPI {
     orderStatusEmailTemplate: OrderStatusEmailTemplate,
   ): Promise<OrderStatusEmailTemplate> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/emailtemplates/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'put',
       data: orderStatusEmailTemplate,
     })
@@ -1563,7 +1563,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OrderStatusEmailTemplate> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/emailtemplates/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1574,7 +1574,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/emailtemplates/count`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/emailtemplates/count`,
       method: 'get',
       params,
     })
@@ -1585,7 +1585,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OrderStatusNotification> = {},
   ): Promise<Array<OrderStatusNotification>> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/notifications`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'get',
       params,
     })
@@ -1596,7 +1596,7 @@ export class SalesAPI extends ManageBaseAPI {
     orderStatusNotification: OrderStatusNotification,
   ): Promise<OrderStatusNotification> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/notifications`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'post',
       data: orderStatusNotification,
     })
@@ -1608,7 +1608,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OrderStatusNotification> = {},
   ): Promise<OrderStatusNotification> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/notifications/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1619,7 +1619,7 @@ export class SalesAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/notifications/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1630,7 +1630,7 @@ export class SalesAPI extends ManageBaseAPI {
     orderStatusNotification: OrderStatusNotification,
   ): Promise<OrderStatusNotification> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/notifications/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: orderStatusNotification,
     })
@@ -1642,7 +1642,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OrderStatusNotification> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/notifications/${id}`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1653,7 +1653,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/sales/orders/statuses/${parentId}/notifications/count`,
+      path: `/sales/orders/statuses/${integerPathParam('parentId', parentId)}/notifications/count`,
       method: 'get',
       params,
     })
@@ -1708,7 +1708,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<SalesProbability> = {},
   ): Promise<SalesProbability> {
     return this.request({
-      path: `/sales/probabilities/${id}`,
+      path: `/sales/probabilities/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1716,14 +1716,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesProbabilitiesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/probabilities/${id}`,
+      path: `/sales/probabilities/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesProbabilitiesById(id: number, probability: SalesProbability): Promise<SalesProbability> {
     return this.request({
-      path: `/sales/probabilities/${id}`,
+      path: `/sales/probabilities/${integerPathParam('id', id)}`,
       method: 'put',
       data: probability,
     })
@@ -1734,7 +1734,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SalesProbability> {
     return this.request({
-      path: `/sales/probabilities/${id}`,
+      path: `/sales/probabilities/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1745,7 +1745,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<SalesProbabilityInfo> = {},
   ): Promise<SalesProbabilityInfo> {
     return this.request({
-      path: `/sales/probabilities/${id}/info`,
+      path: `/sales/probabilities/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1795,7 +1795,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   getSalesQuotasById(id: number, params: CommonParameters<SalesQuota> = {}): Promise<SalesQuota> {
     return this.request({
-      path: `/sales/quotas/${id}`,
+      path: `/sales/quotas/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1803,14 +1803,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesQuotasById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/quotas/${id}`,
+      path: `/sales/quotas/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesQuotasById(id: number, salesQuota: SalesQuota): Promise<SalesQuota> {
     return this.request({
-      path: `/sales/quotas/${id}`,
+      path: `/sales/quotas/${integerPathParam('id', id)}`,
       method: 'put',
       data: salesQuota,
     })
@@ -1818,7 +1818,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   patchSalesQuotasById(id: number, patchOperations: Array<PatchOperation>): Promise<SalesQuota> {
     return this.request({
-      path: `/sales/quotas/${id}`,
+      path: `/sales/quotas/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1850,7 +1850,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   getSalesRolesById(id: number, params: CommonParameters<Role> = {}): Promise<Role> {
     return this.request({
-      path: `/sales/roles/${id}`,
+      path: `/sales/roles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1858,14 +1858,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesRolesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/roles/${id}`,
+      path: `/sales/roles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesRolesById(id: number, role: Role): Promise<Role> {
     return this.request({
-      path: `/sales/roles/${id}`,
+      path: `/sales/roles/${integerPathParam('id', id)}`,
       method: 'put',
       data: role,
     })
@@ -1873,7 +1873,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   patchSalesRolesById(id: number, patchOperations: Array<PatchOperation>): Promise<Role> {
     return this.request({
-      path: `/sales/roles/${id}`,
+      path: `/sales/roles/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1905,7 +1905,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   getSalesSalesTeamsById(id: number, params: CommonParameters<SalesTeam> = {}): Promise<SalesTeam> {
     return this.request({
-      path: `/sales/salesTeams/${id}`,
+      path: `/sales/salesTeams/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1913,14 +1913,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesSalesTeamsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/salesTeams/${id}`,
+      path: `/sales/salesTeams/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesSalesTeamsById(id: number, salesTeam: SalesTeam): Promise<SalesTeam> {
     return this.request({
-      path: `/sales/salesTeams/${id}`,
+      path: `/sales/salesTeams/${integerPathParam('id', id)}`,
       method: 'put',
       data: salesTeam,
     })
@@ -1928,7 +1928,7 @@ export class SalesAPI extends ManageBaseAPI {
 
   patchSalesSalesTeamsById(id: number, patchOperations: Array<PatchOperation>): Promise<SalesTeam> {
     return this.request({
-      path: `/sales/salesTeams/${id}`,
+      path: `/sales/salesTeams/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1939,7 +1939,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<SalesTeamMember> = {},
   ): Promise<Array<SalesTeamMember>> {
     return this.request({
-      path: `/sales/salesTeams/${parentId}/members`,
+      path: `/sales/salesTeams/${integerPathParam('parentId', parentId)}/members`,
       method: 'get',
       params,
     })
@@ -1950,7 +1950,7 @@ export class SalesAPI extends ManageBaseAPI {
     salesTeamMember: SalesTeamMember,
   ): Promise<SalesTeamMember> {
     return this.request({
-      path: `/sales/salesTeams/${parentId}/members`,
+      path: `/sales/salesTeams/${integerPathParam('parentId', parentId)}/members`,
       method: 'post',
       data: salesTeamMember,
     })
@@ -1962,7 +1962,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<SalesTeamMember> = {},
   ): Promise<SalesTeamMember> {
     return this.request({
-      path: `/sales/salesTeams/${parentId}/members/${id}`,
+      path: `/sales/salesTeams/${integerPathParam('parentId', parentId)}/members/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1973,7 +1973,7 @@ export class SalesAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/salesTeams/${parentId}/members/${id}`,
+      path: `/sales/salesTeams/${integerPathParam('parentId', parentId)}/members/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1984,7 +1984,7 @@ export class SalesAPI extends ManageBaseAPI {
     salesTeamMember: SalesTeamMember,
   ): Promise<SalesTeamMember> {
     return this.request({
-      path: `/sales/salesTeams/${parentId}/members/${id}`,
+      path: `/sales/salesTeams/${integerPathParam('parentId', parentId)}/members/${integerPathParam('id', id)}`,
       method: 'put',
       data: salesTeamMember,
     })
@@ -1996,7 +1996,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SalesTeamMember> {
     return this.request({
-      path: `/sales/salesTeams/${parentId}/members/${id}`,
+      path: `/sales/salesTeams/${integerPathParam('parentId', parentId)}/members/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2007,7 +2007,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/sales/salesTeams/${parentId}/members/count`,
+      path: `/sales/salesTeams/${integerPathParam('parentId', parentId)}/members/count`,
       method: 'get',
       params,
     })
@@ -2026,7 +2026,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/sales/schedule/holidaylists/${parentId}/holidays/info/count`,
+      path: `/sales/schedule/holidaylists/${integerPathParam('parentId', parentId)}/holidays/info/count`,
       method: 'get',
       params,
     })
@@ -2071,7 +2071,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityStage> = {},
   ): Promise<OpportunityStage> {
     return this.request({
-      path: `/sales/stages/${id}`,
+      path: `/sales/stages/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2079,14 +2079,14 @@ export class SalesAPI extends ManageBaseAPI {
 
   deleteSalesStagesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/sales/stages/${id}`,
+      path: `/sales/stages/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSalesStagesById(id: number, stage: OpportunityStage): Promise<OpportunityStage> {
     return this.request({
-      path: `/sales/stages/${id}`,
+      path: `/sales/stages/${integerPathParam('id', id)}`,
       method: 'put',
       data: stage,
     })
@@ -2097,7 +2097,7 @@ export class SalesAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OpportunityStage> {
     return this.request({
-      path: `/sales/stages/${id}`,
+      path: `/sales/stages/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2108,7 +2108,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<OpportunityStageInfo> = {},
   ): Promise<OpportunityStageInfo> {
     return this.request({
-      path: `/sales/stages/${id}/info`,
+      path: `/sales/stages/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2119,7 +2119,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/stages/${id}/usages`,
+      path: `/sales/stages/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2130,7 +2130,7 @@ export class SalesAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/sales/stages/${id}/usages/list`,
+      path: `/sales/stages/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })

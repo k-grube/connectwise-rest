@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 import { NoContentResponse } from '../types'
@@ -119,7 +119,7 @@ export class SystemAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsExternalSystemCredentials>> {
     return this.request({
-      path: `/api/v1/ExternalSystemCredentials/Clients/${clientId}`,
+      path: `/api/v1/ExternalSystemCredentials/Clients/${integerPathParam('clientId', clientId)}`,
       method: 'get',
       params,
     })
@@ -167,7 +167,7 @@ export class SystemAPI extends AutomateBaseAPI {
 
   getClientPermissionList(clientId: number): Promise<Array<string>> {
     return this.request({
-      path: `/api/v1/Permissions/Clients/${clientId}`,
+      path: `/api/v1/Permissions/Clients/${integerPathParam('clientId', clientId)}`,
       method: 'get',
     })
   }
@@ -226,7 +226,7 @@ export class SystemAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<AutomateApiDomainContractsUsersUserClass> {
     return this.request({
-      path: `/api/v1/UserClasses/${userClassId}`,
+      path: `/api/v1/UserClasses/${integerPathParam('userClassId', userClassId)}`,
       method: 'get',
       params,
     })
@@ -238,7 +238,7 @@ export class SystemAPI extends AutomateBaseAPI {
     Array<AutomateApiDomainContractsPresentationLayerWebExtensionsUserClassWebExtensionViewModel>
   > {
     return this.request({
-      path: `/api/v1/UserClasses/${userClassId}/WebExtensions`,
+      path: `/api/v1/UserClasses/${integerPathParam('userClassId', userClassId)}/WebExtensions`,
       method: 'get',
     })
   }
@@ -250,7 +250,7 @@ export class SystemAPI extends AutomateBaseAPI {
     Array<AutomateApiDomainContractsPresentationLayerWebExtensionsUserClassWebExtensionViewModel>
   > {
     return this.request({
-      path: `/api/v1/UserClasses/${userClassId}/WebExtensions`,
+      path: `/api/v1/UserClasses/${integerPathParam('userClassId', userClassId)}/WebExtensions`,
       method: 'put',
       data: UserClassWebExtensionRequest,
     })
@@ -277,7 +277,7 @@ export class SystemAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<AutomateApiDomainContractsUsersUser> {
     return this.request({
-      path: `/api/v1/Users/${userId}`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}`,
       method: 'get',
       params,
     })
@@ -285,7 +285,7 @@ export class SystemAPI extends AutomateBaseAPI {
 
   deleteUser(userId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Users/${userId}`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}`,
       method: 'delete',
     })
   }
@@ -295,7 +295,7 @@ export class SystemAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<AutomateApiDomainContractsUsersUser> {
     return this.request({
-      path: `/api/v1/Users/${userId}`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -306,7 +306,7 @@ export class SystemAPI extends AutomateBaseAPI {
     AuthServiceCredentials: LabTechRESTApiSecurityAuthServiceCredentials,
   ): Promise<LabTechRESTApiSecurityAuthServiceCredentials> {
     return this.request({
-      path: `/api/v1/Users/${userId}/AuthLink`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}/AuthLink`,
       method: 'post',
       data: AuthServiceCredentials,
     })
@@ -317,7 +317,7 @@ export class SystemAPI extends AutomateBaseAPI {
     ChangePasswordRequest: AutomateApiDomainContractsUsersChangePasswordRequest,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Users/${userId}/ChangePassword`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}/ChangePassword`,
       method: 'post',
       data: ChangePasswordRequest,
     })
@@ -325,7 +325,7 @@ export class SystemAPI extends AutomateBaseAPI {
 
   getUserFavoriteList(userId: number, params: CommonParameters = {}): Promise<object> {
     return this.request({
-      path: `/api/v1/Users/${userId}/Favorites`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}/Favorites`,
       method: 'get',
       params,
     })
@@ -336,7 +336,7 @@ export class SystemAPI extends AutomateBaseAPI {
     UserFavorite: LabTechModelsUserFavorite,
   ): Promise<LabTechModelsUserFavorite> {
     return this.request({
-      path: `/api/v1/Users/${userId}/Favorites`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}/Favorites`,
       method: 'post',
       data: UserFavorite,
     })
@@ -344,14 +344,14 @@ export class SystemAPI extends AutomateBaseAPI {
 
   getUserPermissionsAsync(userId: number): Promise<AutomateApiDomainContractsUsersUserAccess> {
     return this.request({
-      path: `/api/v1/Users/${userId}/UserAccess`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}/UserAccess`,
       method: 'get',
     })
   }
 
   getUserSettingList(userId: number, params: CommonParameters = {}): Promise<object> {
     return this.request({
-      path: `/api/v1/Users/${userId}/Settings`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}/Settings`,
       method: 'get',
       params,
     })
@@ -362,7 +362,7 @@ export class SystemAPI extends AutomateBaseAPI {
     UserSetting: LabTechModelsUserSetting,
   ): Promise<LabTechModelsUserSetting> {
     return this.request({
-      path: `/api/v1/Users/${userId}/Settings`,
+      path: `/api/v1/Users/${integerPathParam('userId', userId)}/Settings`,
       method: 'post',
       data: UserSetting,
     })
@@ -391,7 +391,7 @@ export class SystemAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<AutomateApiDomainContractsUsersUserFolder> {
     return this.request({
-      path: `/api/v1/Users/Folders/${userFolderId}`,
+      path: `/api/v1/Users/Folders/${integerPathParam('userFolderId', userFolderId)}`,
       method: 'get',
       params,
     })
@@ -399,7 +399,7 @@ export class SystemAPI extends AutomateBaseAPI {
 
   deleteUserFolder(userFolderId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Users/Folders/${userFolderId}`,
+      path: `/api/v1/Users/Folders/${integerPathParam('userFolderId', userFolderId)}`,
       method: 'delete',
     })
   }
@@ -409,7 +409,7 @@ export class SystemAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<AutomateApiDomainContractsUsersUserFolder> {
     return this.request({
-      path: `/api/v1/Users/Folders/${userFolderId}`,
+      path: `/api/v1/Users/Folders/${integerPathParam('userFolderId', userFolderId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })

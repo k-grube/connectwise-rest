@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse, OctetStreamResponse } from '../types'
@@ -227,7 +227,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<AddressFormat> = {},
   ): Promise<AddressFormat> {
     return this.request({
-      path: `/company/addressFormats/${id}`,
+      path: `/company/addressFormats/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -235,14 +235,14 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyAddressFormatsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/addressFormats/${id}`,
+      path: `/company/addressFormats/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putCompanyAddressFormatsById(id: number, addressFormat: AddressFormat): Promise<AddressFormat> {
     return this.request({
-      path: `/company/addressFormats/${id}`,
+      path: `/company/addressFormats/${integerPathParam('id', id)}`,
       method: 'put',
       data: addressFormat,
     })
@@ -253,7 +253,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AddressFormat> {
     return this.request({
-      path: `/company/addressFormats/${id}`,
+      path: `/company/addressFormats/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -264,7 +264,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<AddressFormatInfo> = {},
   ): Promise<AddressFormatInfo> {
     return this.request({
-      path: `/company/addressFormats/${id}/info`,
+      path: `/company/addressFormats/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -319,7 +319,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CommunicationType> = {},
   ): Promise<CommunicationType> {
     return this.request({
-      path: `/company/communicationTypes/${id}`,
+      path: `/company/communicationTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -327,7 +327,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyCommunicationTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/communicationTypes/${id}`,
+      path: `/company/communicationTypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -337,7 +337,7 @@ export class CompanyAPI extends ManageBaseAPI {
     communicationType: CommunicationType,
   ): Promise<CommunicationType> {
     return this.request({
-      path: `/company/communicationTypes/${id}`,
+      path: `/company/communicationTypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: communicationType,
     })
@@ -348,7 +348,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CommunicationType> {
     return this.request({
-      path: `/company/communicationTypes/${id}`,
+      path: `/company/communicationTypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -359,7 +359,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CommunicationTypeInfo> = {},
   ): Promise<CommunicationTypeInfo> {
     return this.request({
-      path: `/company/communicationTypes/${id}/info`,
+      path: `/company/communicationTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -370,7 +370,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/communicationTypes/${id}/usages`,
+      path: `/company/communicationTypes/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -381,7 +381,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/communicationTypes/${id}/usages/list`,
+      path: `/company/communicationTypes/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -431,7 +431,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   getCompanyCompaniesById(id: number, params: CommonParameters<Company> = {}): Promise<Company> {
     return this.request({
-      path: `/company/companies/${id}`,
+      path: `/company/companies/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -439,14 +439,14 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyCompaniesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${id}`,
+      path: `/company/companies/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putCompanyCompaniesById(id: number, company: Company): Promise<Company> {
     return this.request({
-      path: `/company/companies/${id}`,
+      path: `/company/companies/${integerPathParam('id', id)}`,
       method: 'put',
       data: company,
     })
@@ -454,7 +454,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   patchCompanyCompaniesById(id: number, patchOperations: Array<PatchOperation>): Promise<Company> {
     return this.request({
-      path: `/company/companies/${id}`,
+      path: `/company/companies/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -462,7 +462,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   postCompanyCompaniesByIdMerge(id: number, merge: CompanyMerge): Promise<SuccessResponse> {
     return this.request({
-      path: `/company/companies/${id}/merge`,
+      path: `/company/companies/${integerPathParam('id', id)}/merge`,
       method: 'post',
       data: merge,
     })
@@ -473,7 +473,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/companies/${id}/usages`,
+      path: `/company/companies/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -484,7 +484,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/companies/${id}/usages/list`,
+      path: `/company/companies/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -495,7 +495,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyCustomNote> = {},
   ): Promise<Array<CompanyCustomNote>> {
     return this.request({
-      path: `/company/companies/${parentId}/customStatusNotes`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/customStatusNotes`,
       method: 'get',
       params,
     })
@@ -506,7 +506,7 @@ export class CompanyAPI extends ManageBaseAPI {
     customNote: CompanyCustomNote,
   ): Promise<CompanyCustomNote> {
     return this.request({
-      path: `/company/companies/${parentId}/customStatusNotes`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/customStatusNotes`,
       method: 'post',
       data: customNote,
     })
@@ -518,7 +518,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyCustomNote> = {},
   ): Promise<CompanyCustomNote> {
     return this.request({
-      path: `/company/companies/${parentId}/customStatusNotes/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/customStatusNotes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -529,7 +529,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/customStatusNotes/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/customStatusNotes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -540,7 +540,7 @@ export class CompanyAPI extends ManageBaseAPI {
     customNote: CompanyCustomNote,
   ): Promise<CompanyCustomNote> {
     return this.request({
-      path: `/company/companies/${parentId}/customStatusNotes/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/customStatusNotes/${integerPathParam('id', id)}`,
       method: 'put',
       data: customNote,
     })
@@ -552,7 +552,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyCustomNote> {
     return this.request({
-      path: `/company/companies/${parentId}/customStatusNotes/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/customStatusNotes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -563,7 +563,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/customStatusNotes/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/customStatusNotes/count`,
       method: 'get',
       params,
     })
@@ -574,7 +574,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyGroup> = {},
   ): Promise<Array<CompanyGroup>> {
     return this.request({
-      path: `/company/companies/${parentId}/groups`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/groups`,
       method: 'get',
       params,
     })
@@ -585,7 +585,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyGroup: CompanyGroup,
   ): Promise<CompanyGroup> {
     return this.request({
-      path: `/company/companies/${parentId}/groups`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/groups`,
       method: 'post',
       data: companyGroup,
     })
@@ -597,7 +597,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyGroup> = {},
   ): Promise<CompanyGroup> {
     return this.request({
-      path: `/company/companies/${parentId}/groups/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/groups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -608,7 +608,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/groups/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/groups/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -619,7 +619,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyGroup: CompanyGroup,
   ): Promise<CompanyGroup> {
     return this.request({
-      path: `/company/companies/${parentId}/groups/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/groups/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyGroup,
     })
@@ -631,7 +631,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyGroup> {
     return this.request({
-      path: `/company/companies/${parentId}/groups/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/groups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -642,7 +642,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/groups/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/groups/count`,
       method: 'get',
       params,
     })
@@ -653,7 +653,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementReportNotification> = {},
   ): Promise<Array<ManagementReportNotification>> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportNotifications`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportNotifications`,
       method: 'get',
       params,
     })
@@ -664,7 +664,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementReportNotification: ManagementReportNotification,
   ): Promise<ManagementReportNotification> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportNotifications`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportNotifications`,
       method: 'post',
       data: managementReportNotification,
     })
@@ -676,7 +676,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementReportNotification> = {},
   ): Promise<ManagementReportNotification> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportNotifications/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportNotifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -687,7 +687,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportNotifications/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportNotifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -698,7 +698,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementReportNotification: ManagementReportNotification,
   ): Promise<ManagementReportNotification> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportNotifications/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportNotifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: managementReportNotification,
     })
@@ -710,7 +710,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagementReportNotification> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportNotifications/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportNotifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -721,7 +721,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportNotifications/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportNotifications/count`,
       method: 'get',
       params,
     })
@@ -732,7 +732,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementReportSetup> = {},
   ): Promise<Array<ManagementReportSetup>> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportSetup`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportSetup`,
       method: 'get',
       params,
     })
@@ -743,7 +743,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementReportSetup: ManagementReportSetup,
   ): Promise<ManagementReportSetup> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportSetup`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportSetup`,
       method: 'post',
       data: managementReportSetup,
     })
@@ -755,7 +755,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementReportSetup: ManagementReportSetup,
   ): Promise<ManagementReportSetup> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportSetup/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportSetup/${integerPathParam('id', id)}`,
       method: 'put',
       data: managementReportSetup,
     })
@@ -767,7 +767,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagementReportSetup> {
     return this.request({
-      path: `/company/companies/${parentId}/managementReportSetup/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementReportSetup/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -778,7 +778,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyManagementSummary> = {},
   ): Promise<Array<CompanyManagementSummary>> {
     return this.request({
-      path: `/company/companies/${parentId}/managementSummaryReports`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementSummaryReports`,
       method: 'get',
       params,
     })
@@ -789,7 +789,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementSummary: CompanyManagementSummary,
   ): Promise<CompanyManagementSummary> {
     return this.request({
-      path: `/company/companies/${parentId}/managementSummaryReports`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementSummaryReports`,
       method: 'post',
       data: managementSummary,
     })
@@ -801,7 +801,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyManagementSummary> = {},
   ): Promise<CompanyManagementSummary> {
     return this.request({
-      path: `/company/companies/${parentId}/managementSummaryReports/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementSummaryReports/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -812,7 +812,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/managementSummaryReports/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementSummaryReports/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -823,7 +823,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementSummary: CompanyManagementSummary,
   ): Promise<CompanyManagementSummary> {
     return this.request({
-      path: `/company/companies/${parentId}/managementSummaryReports/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementSummaryReports/${integerPathParam('id', id)}`,
       method: 'put',
       data: managementSummary,
     })
@@ -835,7 +835,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyManagementSummary> {
     return this.request({
-      path: `/company/companies/${parentId}/managementSummaryReports/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementSummaryReports/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -846,7 +846,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/managementSummaryReports/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/managementSummaryReports/count`,
       method: 'get',
       params,
     })
@@ -857,7 +857,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyNote> = {},
   ): Promise<Array<CompanyNote>> {
     return this.request({
-      path: `/company/companies/${parentId}/notes`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/notes`,
       method: 'get',
       params,
     })
@@ -868,7 +868,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyNote: CompanyNote,
   ): Promise<CompanyNote> {
     return this.request({
-      path: `/company/companies/${parentId}/notes`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/notes`,
       method: 'post',
       data: companyNote,
     })
@@ -880,7 +880,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyNote> = {},
   ): Promise<CompanyNote> {
     return this.request({
-      path: `/company/companies/${parentId}/notes/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -891,7 +891,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/notes/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -902,7 +902,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyNote: CompanyNote,
   ): Promise<CompanyNote> {
     return this.request({
-      path: `/company/companies/${parentId}/notes/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyNote,
     })
@@ -914,7 +914,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyNote> {
     return this.request({
-      path: `/company/companies/${parentId}/notes/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -925,7 +925,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/notes/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/notes/count`,
       method: 'get',
       params,
     })
@@ -936,7 +936,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyServiceTemplate> = {},
   ): Promise<Array<CompanyServiceTemplate>> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates`,
       method: 'get',
       params,
     })
@@ -947,7 +947,7 @@ export class CompanyAPI extends ManageBaseAPI {
     serviceTemplate: ServiceTemplate,
   ): Promise<ServiceTemplate> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates`,
       method: 'post',
       data: serviceTemplate,
     })
@@ -959,7 +959,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTemplate> = {},
   ): Promise<ServiceTemplate> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -971,7 +971,7 @@ export class CompanyAPI extends ManageBaseAPI {
     ServiceTemplate: ServiceTemplate,
   ): Promise<ServiceTemplate> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates/${integerPathParam('id', id)}`,
       method: 'put',
       data: ServiceTemplate,
     })
@@ -983,7 +983,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceTemplate> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -994,7 +994,7 @@ export class CompanyAPI extends ManageBaseAPI {
     id: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1004,7 +1004,7 @@ export class CompanyAPI extends ManageBaseAPI {
     id: number,
   ): Promise<ServiceTemplate> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates/${id}/copy`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -1015,7 +1015,7 @@ export class CompanyAPI extends ManageBaseAPI {
     templateGenerate: TemplateGenerate,
   ): Promise<TemplateGeneratedCountsModel> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates/${id}/generate`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates/${integerPathParam('id', id)}/generate`,
       method: 'post',
       data: templateGenerate,
     })
@@ -1026,7 +1026,7 @@ export class CompanyAPI extends ManageBaseAPI {
     id: number,
   ): Promise<ServiceTemplate> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates/${id}/link`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates/${integerPathParam('id', id)}/link`,
       method: 'post',
     })
   }
@@ -1036,7 +1036,7 @@ export class CompanyAPI extends ManageBaseAPI {
     id: number,
   ): Promise<ServiceTemplate> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates/${id}/unlink`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates/${integerPathParam('id', id)}/unlink`,
       method: 'post',
     })
   }
@@ -1046,7 +1046,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/serviceTemplates/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/serviceTemplates/count`,
       method: 'get',
       params,
     })
@@ -1057,7 +1057,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanySite> = {},
   ): Promise<Array<CompanySite>> {
     return this.request({
-      path: `/company/companies/${parentId}/sites`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites`,
       method: 'get',
       params,
     })
@@ -1065,7 +1065,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   postCompanyCompaniesByParentIdSites(parentId: number, site: CompanySite): Promise<CompanySite> {
     return this.request({
-      path: `/company/companies/${parentId}/sites`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites`,
       method: 'post',
       data: site,
     })
@@ -1077,7 +1077,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanySite> = {},
   ): Promise<CompanySite> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1088,7 +1088,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1099,7 +1099,7 @@ export class CompanyAPI extends ManageBaseAPI {
     site: CompanySite,
   ): Promise<CompanySite> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}`,
       method: 'put',
       data: site,
     })
@@ -1111,7 +1111,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanySite> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1123,7 +1123,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanySiteInfo> = {},
   ): Promise<CompanySiteInfo> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/${id}/info`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1135,7 +1135,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/${id}/usages`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1147,7 +1147,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/${id}/usages/list`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1158,7 +1158,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/count`,
       method: 'get',
       params,
     })
@@ -1169,7 +1169,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanySiteInfo> = {},
   ): Promise<Array<CompanySiteInfo>> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/info`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/info`,
       method: 'get',
       params,
     })
@@ -1180,7 +1180,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/sites/info/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/sites/info/count`,
       method: 'get',
       params,
     })
@@ -1191,7 +1191,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/surveys/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/surveys/count`,
       method: 'get',
       params,
     })
@@ -1202,7 +1202,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyTeam> = {},
   ): Promise<Array<CompanyTeam>> {
     return this.request({
-      path: `/company/companies/${parentId}/teams`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/teams`,
       method: 'get',
       params,
     })
@@ -1213,7 +1213,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyTeam: CompanyTeam,
   ): Promise<CompanyTeam> {
     return this.request({
-      path: `/company/companies/${parentId}/teams`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/teams`,
       method: 'post',
       data: companyTeam,
     })
@@ -1225,7 +1225,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyTeam> = {},
   ): Promise<CompanyTeam> {
     return this.request({
-      path: `/company/companies/${parentId}/teams/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1236,7 +1236,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/teams/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1247,7 +1247,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyTeam: CompanyTeam,
   ): Promise<CompanyTeam> {
     return this.request({
-      path: `/company/companies/${parentId}/teams/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTeam,
     })
@@ -1259,7 +1259,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyTeam> {
     return this.request({
-      path: `/company/companies/${parentId}/teams/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1270,7 +1270,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/teams/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/teams/count`,
       method: 'get',
       params,
     })
@@ -1281,7 +1281,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactTrack> = {},
   ): Promise<Array<ContactTrack>> {
     return this.request({
-      path: `/company/companies/${parentId}/tracks`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/tracks`,
       method: 'get',
       params,
     })
@@ -1292,7 +1292,7 @@ export class CompanyAPI extends ManageBaseAPI {
     track: ContactTrack,
   ): Promise<ContactTrack> {
     return this.request({
-      path: `/company/companies/${parentId}/tracks`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/tracks`,
       method: 'post',
       data: track,
     })
@@ -1304,7 +1304,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactTrack> = {},
   ): Promise<ContactTrack> {
     return this.request({
-      path: `/company/companies/${parentId}/tracks/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/tracks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1315,7 +1315,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/tracks/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/tracks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1325,7 +1325,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/tracks/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/tracks/count`,
       method: 'get',
       params,
     })
@@ -1336,7 +1336,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyCompanyTypeAssociationCompanyTypeAssociation> = {},
   ): Promise<Array<CompanyCompanyTypeAssociationCompanyTypeAssociation>> {
     return this.request({
-      path: `/company/companies/${parentId}/typeAssociations`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/typeAssociations`,
       method: 'get',
       params,
     })
@@ -1347,7 +1347,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyTypeAssociation: CompanyCompanyTypeAssociationCompanyTypeAssociation,
   ): Promise<CompanyCompanyTypeAssociationCompanyTypeAssociation> {
     return this.request({
-      path: `/company/companies/${parentId}/typeAssociations`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/typeAssociations`,
       method: 'post',
       data: companyTypeAssociation,
     })
@@ -1359,7 +1359,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyCompanyTypeAssociationCompanyTypeAssociation> = {},
   ): Promise<CompanyCompanyTypeAssociationCompanyTypeAssociation> {
     return this.request({
-      path: `/company/companies/${parentId}/typeAssociations/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/typeAssociations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1370,7 +1370,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/${parentId}/typeAssociations/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/typeAssociations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1381,7 +1381,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyTypeAssociation: CompanyCompanyTypeAssociationCompanyTypeAssociation,
   ): Promise<CompanyCompanyTypeAssociationCompanyTypeAssociation> {
     return this.request({
-      path: `/company/companies/${parentId}/typeAssociations/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/typeAssociations/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTypeAssociation,
     })
@@ -1393,7 +1393,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyCompanyTypeAssociationCompanyTypeAssociation> {
     return this.request({
-      path: `/company/companies/${parentId}/typeAssociations/${id}`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/typeAssociations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1404,7 +1404,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/companies/${parentId}/typeAssociations/count`,
+      path: `/company/companies/${integerPathParam('parentId', parentId)}/typeAssociations/count`,
       method: 'get',
       params,
     })
@@ -1457,7 +1457,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyTypeInfo> = {},
   ): Promise<CompanyTypeInfo> {
     return this.request({
-      path: `/company/companies/info/types/${id}`,
+      path: `/company/companies/info/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1504,7 +1504,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyStatus> = {},
   ): Promise<CompanyStatus> {
     return this.request({
-      path: `/company/companies/statuses/${id}`,
+      path: `/company/companies/statuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1512,7 +1512,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyCompaniesStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/statuses/${id}`,
+      path: `/company/companies/statuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1522,7 +1522,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyStatus: CompanyStatus,
   ): Promise<CompanyStatus> {
     return this.request({
-      path: `/company/companies/statuses/${id}`,
+      path: `/company/companies/statuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyStatus,
     })
@@ -1533,7 +1533,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyStatus> {
     return this.request({
-      path: `/company/companies/statuses/${id}`,
+      path: `/company/companies/statuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1544,7 +1544,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/companies/statuses/${id}/usages`,
+      path: `/company/companies/statuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1555,7 +1555,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/companies/statuses/${id}/usages/list`,
+      path: `/company/companies/statuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1592,7 +1592,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyType> = {},
   ): Promise<CompanyType> {
     return this.request({
-      path: `/company/companies/types/${id}`,
+      path: `/company/companies/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1600,14 +1600,14 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyCompaniesTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companies/types/${id}`,
+      path: `/company/companies/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putCompanyCompaniesTypesById(id: number, companyType: CompanyType): Promise<CompanyType> {
     return this.request({
-      path: `/company/companies/types/${id}`,
+      path: `/company/companies/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyType,
     })
@@ -1618,7 +1618,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyType> {
     return this.request({
-      path: `/company/companies/types/${id}`,
+      path: `/company/companies/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1629,7 +1629,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/companies/types/${id}/usages`,
+      path: `/company/companies/types/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1640,7 +1640,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/companies/types/${id}/usages/list`,
+      path: `/company/companies/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1677,7 +1677,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyPickerItem> = {},
   ): Promise<CompanyPickerItem> {
     return this.request({
-      path: `/company/companyPickerItems/${id}`,
+      path: `/company/companyPickerItems/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1685,7 +1685,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyCompanyPickerItemsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companyPickerItems/${id}`,
+      path: `/company/companyPickerItems/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1730,7 +1730,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyCompanyTypeAssociation> = {},
   ): Promise<CompanyCompanyTypeAssociation> {
     return this.request({
-      path: `/company/companyTypeAssociations/${id}`,
+      path: `/company/companyTypeAssociations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1738,7 +1738,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyCompanyTypeAssociationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/companyTypeAssociations/${id}`,
+      path: `/company/companyTypeAssociations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1748,7 +1748,7 @@ export class CompanyAPI extends ManageBaseAPI {
     companyTypeAssociation: CompanyCompanyTypeAssociation,
   ): Promise<CompanyCompanyTypeAssociation> {
     return this.request({
-      path: `/company/companyTypeAssociations/${id}`,
+      path: `/company/companyTypeAssociations/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTypeAssociation,
     })
@@ -1759,7 +1759,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyCompanyTypeAssociation> {
     return this.request({
-      path: `/company/companyTypeAssociations/${id}`,
+      path: `/company/companyTypeAssociations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1800,7 +1800,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyConfiguration> = {},
   ): Promise<CompanyConfiguration> {
     return this.request({
-      path: `/company/configurations/${id}`,
+      path: `/company/configurations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1808,7 +1808,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyConfigurationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/configurations/${id}`,
+      path: `/company/configurations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1819,7 +1819,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyConfiguration> = {},
   ): Promise<CompanyConfiguration> {
     return this.request({
-      path: `/company/configurations/${id}`,
+      path: `/company/configurations/${integerPathParam('id', id)}`,
       method: 'put',
       data: configuration,
       params,
@@ -1832,7 +1832,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyConfiguration> = {},
   ): Promise<CompanyConfiguration> {
     return this.request({
-      path: `/company/configurations/${id}`,
+      path: `/company/configurations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
       params,
@@ -1844,7 +1844,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyConfiguration> {
     return this.request({
-      path: `/company/configurations/${id}/changeType`,
+      path: `/company/configurations/${integerPathParam('id', id)}/changeType`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1855,7 +1855,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTabsCount> = {},
   ): Promise<ConfigurationTabsCount> {
     return this.request({
-      path: `/company/configurations/${id}/quickAccess/count`,
+      path: `/company/configurations/${integerPathParam('id', id)}/quickAccess/count`,
       method: 'get',
       params,
     })
@@ -1925,7 +1925,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationStatus> = {},
   ): Promise<ConfigurationStatus> {
     return this.request({
-      path: `/company/configurations/statuses/${id}`,
+      path: `/company/configurations/statuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1933,7 +1933,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyConfigurationsStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/configurations/statuses/${id}`,
+      path: `/company/configurations/statuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1943,7 +1943,7 @@ export class CompanyAPI extends ManageBaseAPI {
     configurationStatus: ConfigurationStatus,
   ): Promise<ConfigurationStatus> {
     return this.request({
-      path: `/company/configurations/statuses/${id}`,
+      path: `/company/configurations/statuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: configurationStatus,
     })
@@ -1954,7 +1954,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ConfigurationStatus> {
     return this.request({
-      path: `/company/configurations/statuses/${id}`,
+      path: `/company/configurations/statuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1965,7 +1965,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationStatusInfo> = {},
   ): Promise<ConfigurationStatusInfo> {
     return this.request({
-      path: `/company/configurations/statuses/${id}/info`,
+      path: `/company/configurations/statuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1976,7 +1976,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/configurations/statuses/${id}/usages`,
+      path: `/company/configurations/statuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1987,7 +1987,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/configurations/statuses/${id}/usages/list`,
+      path: `/company/configurations/statuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2043,7 +2043,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTypeQuestionValue> = {},
   ): Promise<Array<ConfigurationTypeQuestionValue>> {
     return this.request({
-      path: `/company/configurations/types/${grandparentId}/questions/${parentId}/values`,
+      path: `/company/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values`,
       method: 'get',
       params,
     })
@@ -2055,7 +2055,7 @@ export class CompanyAPI extends ManageBaseAPI {
     configurationTypeQuestionValue: ConfigurationTypeQuestionValue,
   ): Promise<ConfigurationTypeQuestionValue> {
     return this.request({
-      path: `/company/configurations/types/${grandparentId}/questions/${parentId}/values`,
+      path: `/company/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values`,
       method: 'post',
       data: configurationTypeQuestionValue,
     })
@@ -2068,7 +2068,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTypeQuestionValue> = {},
   ): Promise<ConfigurationTypeQuestionValue> {
     return this.request({
-      path: `/company/configurations/types/${grandparentId}/questions/${parentId}/values/${id}`,
+      path: `/company/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2080,7 +2080,7 @@ export class CompanyAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/configurations/types/${grandparentId}/questions/${parentId}/values/${id}`,
+      path: `/company/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2092,7 +2092,7 @@ export class CompanyAPI extends ManageBaseAPI {
     configurationTypeQuestionValue: ConfigurationTypeQuestionValue,
   ): Promise<ConfigurationTypeQuestionValue> {
     return this.request({
-      path: `/company/configurations/types/${grandparentId}/questions/${parentId}/values/${id}`,
+      path: `/company/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}`,
       method: 'put',
       data: configurationTypeQuestionValue,
     })
@@ -2105,7 +2105,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ConfigurationTypeQuestionValue> {
     return this.request({
-      path: `/company/configurations/types/${grandparentId}/questions/${parentId}/values/${id}`,
+      path: `/company/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2118,7 +2118,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/configurations/types/${grandparentId}/questions/${parentId}/values/${id}/usages`,
+      path: `/company/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2131,7 +2131,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/configurations/types/${grandparentId}/questions/${parentId}/values/${id}/usages/list`,
+      path: `/company/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2143,7 +2143,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/configurations/types/${grandparentId}/questions/${parentId}/values/count`,
+      path: `/company/configurations/types/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/count`,
       method: 'get',
       params,
     })
@@ -2154,7 +2154,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationType> = {},
   ): Promise<ConfigurationType> {
     return this.request({
-      path: `/company/configurations/types/${id}`,
+      path: `/company/configurations/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2162,7 +2162,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyConfigurationsTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/configurations/types/${id}`,
+      path: `/company/configurations/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2172,7 +2172,7 @@ export class CompanyAPI extends ManageBaseAPI {
     configurationType: ConfigurationType,
   ): Promise<ConfigurationType> {
     return this.request({
-      path: `/company/configurations/types/${id}`,
+      path: `/company/configurations/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: configurationType,
     })
@@ -2183,7 +2183,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ConfigurationType> {
     return this.request({
-      path: `/company/configurations/types/${id}`,
+      path: `/company/configurations/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2194,7 +2194,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTypeInfo> = {},
   ): Promise<ConfigurationTypeInfo> {
     return this.request({
-      path: `/company/configurations/types/${id}/info`,
+      path: `/company/configurations/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2205,7 +2205,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/configurations/types/${id}/usages`,
+      path: `/company/configurations/types/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2216,7 +2216,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/configurations/types/${id}/usages/list`,
+      path: `/company/configurations/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2227,7 +2227,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTypeQuestion> = {},
   ): Promise<Array<ConfigurationTypeQuestion>> {
     return this.request({
-      path: `/company/configurations/types/${parentId}/questions`,
+      path: `/company/configurations/types/${integerPathParam('parentId', parentId)}/questions`,
       method: 'get',
       params,
     })
@@ -2238,7 +2238,7 @@ export class CompanyAPI extends ManageBaseAPI {
     configurationTypeQuestion: ConfigurationTypeQuestion,
   ): Promise<ConfigurationTypeQuestion> {
     return this.request({
-      path: `/company/configurations/types/${parentId}/questions`,
+      path: `/company/configurations/types/${integerPathParam('parentId', parentId)}/questions`,
       method: 'post',
       data: configurationTypeQuestion,
     })
@@ -2250,7 +2250,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationTypeQuestion> = {},
   ): Promise<ConfigurationTypeQuestion> {
     return this.request({
-      path: `/company/configurations/types/${parentId}/questions/${id}`,
+      path: `/company/configurations/types/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2261,7 +2261,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/configurations/types/${parentId}/questions/${id}`,
+      path: `/company/configurations/types/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2272,7 +2272,7 @@ export class CompanyAPI extends ManageBaseAPI {
     configurationTypeQuestion: ConfigurationTypeQuestion,
   ): Promise<ConfigurationTypeQuestion> {
     return this.request({
-      path: `/company/configurations/types/${parentId}/questions/${id}`,
+      path: `/company/configurations/types/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'put',
       data: configurationTypeQuestion,
     })
@@ -2284,7 +2284,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ConfigurationTypeQuestion> {
     return this.request({
-      path: `/company/configurations/types/${parentId}/questions/${id}`,
+      path: `/company/configurations/types/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2296,7 +2296,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/configurations/types/${parentId}/questions/${id}/usages`,
+      path: `/company/configurations/types/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2308,7 +2308,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/configurations/types/${parentId}/questions/${id}/usages/list`,
+      path: `/company/configurations/types/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2319,7 +2319,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/configurations/types/${parentId}/questions/count`,
+      path: `/company/configurations/types/${integerPathParam('parentId', parentId)}/questions/count`,
       method: 'get',
       params,
     })
@@ -2346,7 +2346,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/contact/types/${id}/usages/list`,
+      path: `/company/contact/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2370,7 +2370,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   getCompanyContactsById(id: number, params: CommonParameters<Contact> = {}): Promise<Contact> {
     return this.request({
-      path: `/company/contacts/${id}`,
+      path: `/company/contacts/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2381,7 +2381,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<NoContentResponse> = {},
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contacts/${id}`,
+      path: `/company/contacts/${integerPathParam('id', id)}`,
       method: 'delete',
       params,
     })
@@ -2389,7 +2389,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   putCompanyContactsById(id: number, contact: Contact): Promise<Contact> {
     return this.request({
-      path: `/company/contacts/${id}`,
+      path: `/company/contacts/${integerPathParam('id', id)}`,
       method: 'put',
       data: contact,
     })
@@ -2397,7 +2397,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   patchCompanyContactsById(id: number, patchOperations: Array<PatchOperation>): Promise<Contact> {
     return this.request({
-      path: `/company/contacts/${id}`,
+      path: `/company/contacts/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2405,11 +2405,12 @@ export class CompanyAPI extends ManageBaseAPI {
 
   getCompanyContactsByIdImage(
     id: number,
-    params: CommonParameters<OctetStreamResponse> = {},
+    params: CommonParameters<string> = {},
   ): Promise<OctetStreamResponse> {
     return this.request({
-      path: `/company/contacts/${id}/image`,
+      path: `/company/contacts/${integerPathParam('id', id)}/image`,
       method: 'get',
+      responseType: 'arraybuffer',
       params,
     })
   }
@@ -2419,7 +2420,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactInfo> = {},
   ): Promise<ContactInfo> {
     return this.request({
-      path: `/company/contacts/${id}/info`,
+      path: `/company/contacts/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2430,7 +2431,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalSecurity> = {},
   ): Promise<Array<PortalSecurity>> {
     return this.request({
-      path: `/company/contacts/${id}/portalSecurity`,
+      path: `/company/contacts/${integerPathParam('id', id)}/portalSecurity`,
       method: 'get',
       params,
     })
@@ -2441,7 +2442,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/contacts/${id}/usages`,
+      path: `/company/contacts/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2452,7 +2453,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/contacts/${id}/usages/list`,
+      path: `/company/contacts/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2463,7 +2464,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactCommunication> = {},
   ): Promise<Array<ContactCommunication>> {
     return this.request({
-      path: `/company/contacts/${parentId}/communications`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/communications`,
       method: 'get',
       params,
     })
@@ -2474,7 +2475,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactCommunication: ContactCommunication,
   ): Promise<ContactCommunication> {
     return this.request({
-      path: `/company/contacts/${parentId}/communications`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/communications`,
       method: 'post',
       data: contactCommunication,
     })
@@ -2486,7 +2487,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactCommunication> = {},
   ): Promise<ContactCommunication> {
     return this.request({
-      path: `/company/contacts/${parentId}/communications/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/communications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2497,7 +2498,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contacts/${parentId}/communications/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/communications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2508,7 +2509,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactCommunication: ContactCommunication,
   ): Promise<ContactCommunication> {
     return this.request({
-      path: `/company/contacts/${parentId}/communications/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/communications/${integerPathParam('id', id)}`,
       method: 'put',
       data: contactCommunication,
     })
@@ -2520,7 +2521,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ContactCommunication> {
     return this.request({
-      path: `/company/contacts/${parentId}/communications/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/communications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2531,7 +2532,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/contacts/${parentId}/communications/count`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/communications/count`,
       method: 'get',
       params,
     })
@@ -2542,7 +2543,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactGroup> = {},
   ): Promise<Array<ContactGroup>> {
     return this.request({
-      path: `/company/contacts/${parentId}/groups`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/groups`,
       method: 'get',
       params,
     })
@@ -2553,7 +2554,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactGroup: ContactGroup,
   ): Promise<ContactGroup> {
     return this.request({
-      path: `/company/contacts/${parentId}/groups`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/groups`,
       method: 'post',
       data: contactGroup,
     })
@@ -2565,7 +2566,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactGroup> = {},
   ): Promise<ContactGroup> {
     return this.request({
-      path: `/company/contacts/${parentId}/groups/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/groups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2576,7 +2577,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contacts/${parentId}/groups/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/groups/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2587,7 +2588,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactGroup: ContactGroup,
   ): Promise<ContactGroup> {
     return this.request({
-      path: `/company/contacts/${parentId}/groups/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/groups/${integerPathParam('id', id)}`,
       method: 'put',
       data: contactGroup,
     })
@@ -2599,7 +2600,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ContactGroup> {
     return this.request({
-      path: `/company/contacts/${parentId}/groups/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/groups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2610,7 +2611,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/contacts/${parentId}/groups/count`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/groups/count`,
       method: 'get',
       params,
     })
@@ -2621,7 +2622,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactNote> = {},
   ): Promise<Array<ContactNote>> {
     return this.request({
-      path: `/company/contacts/${parentId}/notes`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/notes`,
       method: 'get',
       params,
     })
@@ -2632,7 +2633,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactNote: ContactNote,
   ): Promise<ContactNote> {
     return this.request({
-      path: `/company/contacts/${parentId}/notes`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/notes`,
       method: 'post',
       data: contactNote,
     })
@@ -2644,7 +2645,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactNote> = {},
   ): Promise<ContactNote> {
     return this.request({
-      path: `/company/contacts/${parentId}/notes/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2655,7 +2656,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contacts/${parentId}/notes/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2666,7 +2667,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactNote: ContactNote,
   ): Promise<ContactNote> {
     return this.request({
-      path: `/company/contacts/${parentId}/notes/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'put',
       data: contactNote,
     })
@@ -2678,7 +2679,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ContactNote> {
     return this.request({
-      path: `/company/contacts/${parentId}/notes/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2689,7 +2690,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/contacts/${parentId}/notes/count`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/notes/count`,
       method: 'get',
       params,
     })
@@ -2700,7 +2701,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactTrack> = {},
   ): Promise<Array<ContactTrack>> {
     return this.request({
-      path: `/company/contacts/${parentId}/tracks`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/tracks`,
       method: 'get',
       params,
     })
@@ -2711,7 +2712,7 @@ export class CompanyAPI extends ManageBaseAPI {
     track: ContactTrack,
   ): Promise<ContactTrack> {
     return this.request({
-      path: `/company/contacts/${parentId}/tracks`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/tracks`,
       method: 'post',
       data: track,
     })
@@ -2723,7 +2724,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactTrack> = {},
   ): Promise<ContactTrack> {
     return this.request({
-      path: `/company/contacts/${parentId}/tracks/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/tracks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2734,7 +2735,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contacts/${parentId}/tracks/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/tracks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2744,7 +2745,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/contacts/${parentId}/tracks/count`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/tracks/count`,
       method: 'get',
       params,
     })
@@ -2755,7 +2756,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactContactTypeAssociationContactTypeAssociation> = {},
   ): Promise<Array<ContactContactTypeAssociationContactTypeAssociation>> {
     return this.request({
-      path: `/company/contacts/${parentId}/typeAssociations`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/typeAssociations`,
       method: 'get',
       params,
     })
@@ -2766,7 +2767,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactTypeAssociation: ContactContactTypeAssociationContactTypeAssociation,
   ): Promise<ContactContactTypeAssociationContactTypeAssociation> {
     return this.request({
-      path: `/company/contacts/${parentId}/typeAssociations`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/typeAssociations`,
       method: 'post',
       data: contactTypeAssociation,
     })
@@ -2778,7 +2779,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactContactTypeAssociationContactTypeAssociation> = {},
   ): Promise<ContactContactTypeAssociationContactTypeAssociation> {
     return this.request({
-      path: `/company/contacts/${parentId}/typeAssociations/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/typeAssociations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2789,7 +2790,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contacts/${parentId}/typeAssociations/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/typeAssociations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2800,7 +2801,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactTypeAssociation: ContactContactTypeAssociationContactTypeAssociation,
   ): Promise<ContactContactTypeAssociationContactTypeAssociation> {
     return this.request({
-      path: `/company/contacts/${parentId}/typeAssociations/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/typeAssociations/${integerPathParam('id', id)}`,
       method: 'put',
       data: contactTypeAssociation,
     })
@@ -2812,7 +2813,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ContactContactTypeAssociationContactTypeAssociation> {
     return this.request({
-      path: `/company/contacts/${parentId}/typeAssociations/${id}`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/typeAssociations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2823,7 +2824,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/contacts/${parentId}/typeAssociations/count`,
+      path: `/company/contacts/${integerPathParam('parentId', parentId)}/typeAssociations/count`,
       method: 'get',
       params,
     })
@@ -2868,7 +2869,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactDepartment> = {},
   ): Promise<ContactDepartment> {
     return this.request({
-      path: `/company/contacts/departments/${id}`,
+      path: `/company/contacts/departments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2876,7 +2877,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyContactsDepartmentsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contacts/departments/${id}`,
+      path: `/company/contacts/departments/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2886,7 +2887,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactDepartment: ContactDepartment,
   ): Promise<ContactDepartment> {
     return this.request({
-      path: `/company/contacts/departments/${id}`,
+      path: `/company/contacts/departments/${integerPathParam('id', id)}`,
       method: 'put',
       data: contactDepartment,
     })
@@ -2897,7 +2898,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ContactDepartment> {
     return this.request({
-      path: `/company/contacts/departments/${id}`,
+      path: `/company/contacts/departments/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2908,7 +2909,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactDepartmentInfo> = {},
   ): Promise<ContactDepartmentInfo> {
     return this.request({
-      path: `/company/contacts/departments/${id}/info`,
+      path: `/company/contacts/departments/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2919,7 +2920,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/contacts/departments/${id}/usages`,
+      path: `/company/contacts/departments/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2930,7 +2931,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/contacts/departments/${id}/usages/list`,
+      path: `/company/contacts/departments/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -3003,7 +3004,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactRelationship> = {},
   ): Promise<ContactRelationship> {
     return this.request({
-      path: `/company/contacts/relationships/${id}`,
+      path: `/company/contacts/relationships/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3011,7 +3012,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyContactsRelationshipsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contacts/relationships/${id}`,
+      path: `/company/contacts/relationships/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3021,7 +3022,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactRelationship: ContactRelationship,
   ): Promise<ContactRelationship> {
     return this.request({
-      path: `/company/contacts/relationships/${id}`,
+      path: `/company/contacts/relationships/${integerPathParam('id', id)}`,
       method: 'put',
       data: contactRelationship,
     })
@@ -3032,7 +3033,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ContactRelationship> {
     return this.request({
-      path: `/company/contacts/relationships/${id}`,
+      path: `/company/contacts/relationships/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3075,7 +3076,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactType> = {},
   ): Promise<ContactType> {
     return this.request({
-      path: `/company/contacts/types/${id}`,
+      path: `/company/contacts/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3083,14 +3084,14 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyContactsTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contacts/types/${id}`,
+      path: `/company/contacts/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putCompanyContactsTypesById(id: number, contactType: ContactType): Promise<ContactType> {
     return this.request({
-      path: `/company/contacts/types/${id}`,
+      path: `/company/contacts/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: contactType,
     })
@@ -3101,7 +3102,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ContactType> {
     return this.request({
-      path: `/company/contacts/types/${id}`,
+      path: `/company/contacts/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3112,7 +3113,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ContactTypeInfo> = {},
   ): Promise<ContactTypeInfo> {
     return this.request({
-      path: `/company/contacts/types/${id}/info`,
+      path: `/company/contacts/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3179,7 +3180,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyContactTypeAssociation> = {},
   ): Promise<CompanyContactTypeAssociation> {
     return this.request({
-      path: `/company/contactTypeAssociations/${id}`,
+      path: `/company/contactTypeAssociations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3187,7 +3188,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyContactTypeAssociationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/contactTypeAssociations/${id}`,
+      path: `/company/contactTypeAssociations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3197,7 +3198,7 @@ export class CompanyAPI extends ManageBaseAPI {
     contactTypeAssociation: CompanyContactTypeAssociation,
   ): Promise<CompanyContactTypeAssociation> {
     return this.request({
-      path: `/company/contactTypeAssociations/${id}`,
+      path: `/company/contactTypeAssociations/${integerPathParam('id', id)}`,
       method: 'put',
       data: contactTypeAssociation,
     })
@@ -3208,7 +3209,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyContactTypeAssociation> {
     return this.request({
-      path: `/company/contactTypeAssociations/${id}`,
+      path: `/company/contactTypeAssociations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3240,7 +3241,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   getCompanyCountriesById(id: number, params: CommonParameters<Country> = {}): Promise<Country> {
     return this.request({
-      path: `/company/countries/${id}`,
+      path: `/company/countries/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3248,14 +3249,14 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyCountriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/countries/${id}`,
+      path: `/company/countries/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putCompanyCountriesById(id: number, country: Country): Promise<Country> {
     return this.request({
-      path: `/company/countries/${id}`,
+      path: `/company/countries/${integerPathParam('id', id)}`,
       method: 'put',
       data: country,
     })
@@ -3263,7 +3264,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   patchCompanyCountriesById(id: number, patchOperations: Array<PatchOperation>): Promise<Country> {
     return this.request({
-      path: `/company/countries/${id}`,
+      path: `/company/countries/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3274,7 +3275,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CountryInfo> = {},
   ): Promise<CountryInfo> {
     return this.request({
-      path: `/company/countries/${id}/info`,
+      path: `/company/countries/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3317,7 +3318,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<EntityType> = {},
   ): Promise<EntityType> {
     return this.request({
-      path: `/company/entityTypes/${id}`,
+      path: `/company/entityTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3328,7 +3329,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<EntityTypeInfo> = {},
   ): Promise<EntityTypeInfo> {
     return this.request({
-      path: `/company/entitytypes/${id}/info`,
+      path: `/company/entitytypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3381,7 +3382,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<M365Contact> = {},
   ): Promise<M365Contact> {
     return this.request({
-      path: `/company/m365contact/${id}`,
+      path: `/company/m365contact/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3400,7 +3401,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<M365ContactSyncProperty> = {},
   ): Promise<M365ContactSyncProperty> {
     return this.request({
-      path: `/company/m365contactsync/${id}/property`,
+      path: `/company/m365contactsync/${integerPathParam('id', id)}/property`,
       method: 'get',
       params,
     })
@@ -3476,7 +3477,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagedDevicesIntegration> = {},
   ): Promise<ManagedDevicesIntegration> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3484,7 +3485,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyManagedDevicesIntegrationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3494,7 +3495,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managedDevicesIntegration: ManagedDevicesIntegration,
   ): Promise<ManagedDevicesIntegration> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('id', id)}`,
       method: 'put',
       data: managedDevicesIntegration,
     })
@@ -3505,7 +3506,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagedDevicesIntegration> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3516,7 +3517,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagedDevicesIntegrationInfo> = {},
   ): Promise<ManagedDevicesIntegrationInfo> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${id}/info`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3527,7 +3528,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${id}/usages`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -3538,7 +3539,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${id}/usages/list`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -3549,7 +3550,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagedDevicesIntegrationCrossReference> = {},
   ): Promise<Array<ManagedDevicesIntegrationCrossReference>> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/crossReferences`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/crossReferences`,
       method: 'get',
       params,
     })
@@ -3560,7 +3561,7 @@ export class CompanyAPI extends ManageBaseAPI {
     crossReference: ManagedDevicesIntegrationCrossReference,
   ): Promise<ManagedDevicesIntegrationCrossReference> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/crossReferences`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/crossReferences`,
       method: 'post',
       data: crossReference,
     })
@@ -3572,7 +3573,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagedDevicesIntegrationCrossReference> = {},
   ): Promise<ManagedDevicesIntegrationCrossReference> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/crossReferences/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/crossReferences/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3584,7 +3585,7 @@ export class CompanyAPI extends ManageBaseAPI {
     crossReference: ManagedDevicesIntegrationCrossReference,
   ): Promise<ManagedDevicesIntegrationCrossReference> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/crossReferences/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/crossReferences/${integerPathParam('id', id)}`,
       method: 'put',
       data: crossReference,
     })
@@ -3596,7 +3597,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagedDevicesIntegrationCrossReference> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/crossReferences/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/crossReferences/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3607,7 +3608,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<ManagedDevicesIntegrationCrossReference> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/crossReferences/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/crossReferences/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3617,7 +3618,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/crossReferences/count`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/crossReferences/count`,
       method: 'get',
       params,
     })
@@ -3628,7 +3629,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagedDevicesIntegrationLogin> = {},
   ): Promise<Array<ManagedDevicesIntegrationLogin>> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/logins`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/logins`,
       method: 'get',
       params,
     })
@@ -3639,7 +3640,7 @@ export class CompanyAPI extends ManageBaseAPI {
     login: ManagedDevicesIntegrationLogin,
   ): Promise<ManagedDevicesIntegrationLogin> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/logins`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/logins`,
       method: 'post',
       data: login,
     })
@@ -3651,7 +3652,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagedDevicesIntegrationLogin> = {},
   ): Promise<ManagedDevicesIntegrationLogin> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/logins/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/logins/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3663,7 +3664,7 @@ export class CompanyAPI extends ManageBaseAPI {
     login: ManagedDevicesIntegrationLogin,
   ): Promise<ManagedDevicesIntegrationLogin> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/logins/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/logins/${integerPathParam('id', id)}`,
       method: 'put',
       data: login,
     })
@@ -3675,7 +3676,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagedDevicesIntegrationLogin> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/logins/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/logins/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3686,7 +3687,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<ManagedDevicesIntegrationLogin> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/logins/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/logins/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3696,7 +3697,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/logins/count`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/logins/count`,
       method: 'get',
       params,
     })
@@ -3707,7 +3708,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagedDevicesIntegrationNotification> = {},
   ): Promise<Array<ManagedDevicesIntegrationNotification>> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/notifications`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'get',
       params,
     })
@@ -3718,7 +3719,7 @@ export class CompanyAPI extends ManageBaseAPI {
     notification: ManagedDevicesIntegrationNotification,
   ): Promise<ManagedDevicesIntegrationNotification> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/notifications`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'post',
       data: notification,
     })
@@ -3730,7 +3731,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagedDevicesIntegrationNotification> = {},
   ): Promise<ManagedDevicesIntegrationNotification> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/notifications/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3742,7 +3743,7 @@ export class CompanyAPI extends ManageBaseAPI {
     notification: ManagedDevicesIntegrationNotification,
   ): Promise<ManagedDevicesIntegrationNotification> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/notifications/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: notification,
     })
@@ -3754,7 +3755,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagedDevicesIntegrationNotification> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/notifications/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3765,7 +3766,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<ManagedDevicesIntegrationNotification> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/notifications/${id}`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3775,7 +3776,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/managedDevicesIntegrations/${parentId}/notifications/count`,
+      path: `/company/managedDevicesIntegrations/${integerPathParam('parentId', parentId)}/notifications/count`,
       method: 'get',
       params,
     })
@@ -3822,7 +3823,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Management> = {},
   ): Promise<Management> {
     return this.request({
-      path: `/company/management/${id}`,
+      path: `/company/management/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3830,7 +3831,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   putCompanyManagementById(id: number, management: Management): Promise<Management> {
     return this.request({
-      path: `/company/management/${id}`,
+      path: `/company/management/${integerPathParam('id', id)}`,
       method: 'put',
       data: management,
     })
@@ -3841,7 +3842,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Management> {
     return this.request({
-      path: `/company/management/${id}`,
+      path: `/company/management/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3849,18 +3850,19 @@ export class CompanyAPI extends ManageBaseAPI {
 
   postCompanyManagementByIdExecuteManagedItSync(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/company/management/${id}/executeManagedItSync`,
+      path: `/company/management/${integerPathParam('id', id)}/executeManagedItSync`,
       method: 'post',
     })
   }
 
   getCompanyManagementByIdLogDownload(
     id: number,
-    params: CommonParameters<OctetStreamResponse> = {},
+    params: CommonParameters<string> = {},
   ): Promise<OctetStreamResponse> {
     return this.request({
-      path: `/company/management/${id}/log/download`,
+      path: `/company/management/${integerPathParam('id', id)}/log/download`,
       method: 'get',
+      responseType: 'arraybuffer',
       params,
     })
   }
@@ -3870,7 +3872,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementLogDocumentInfo> = {},
   ): Promise<Array<ManagementLogDocumentInfo>> {
     return this.request({
-      path: `/company/management/${id}/logs`,
+      path: `/company/management/${integerPathParam('id', id)}/logs`,
       method: 'get',
       params,
     })
@@ -3881,7 +3883,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementReportNotification> = {},
   ): Promise<Array<ManagementReportNotification>> {
     return this.request({
-      path: `/company/management/${parentId}/managementReportNotifications`,
+      path: `/company/management/${integerPathParam('parentId', parentId)}/managementReportNotifications`,
       method: 'get',
       params,
     })
@@ -3892,7 +3894,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementReportNotification: ManagementReportNotification,
   ): Promise<ManagementReportNotification> {
     return this.request({
-      path: `/company/management/${parentId}/managementReportNotifications`,
+      path: `/company/management/${integerPathParam('parentId', parentId)}/managementReportNotifications`,
       method: 'post',
       data: managementReportNotification,
     })
@@ -3904,7 +3906,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementReportNotification> = {},
   ): Promise<ManagementReportNotification> {
     return this.request({
-      path: `/company/management/${parentId}/managementReportNotifications/${id}`,
+      path: `/company/management/${integerPathParam('parentId', parentId)}/managementReportNotifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3915,7 +3917,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/management/${parentId}/managementReportNotifications/${id}`,
+      path: `/company/management/${integerPathParam('parentId', parentId)}/managementReportNotifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3926,7 +3928,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementReportNotification: ManagementReportNotification,
   ): Promise<ManagementReportNotification> {
     return this.request({
-      path: `/company/management/${parentId}/managementReportNotifications/${id}`,
+      path: `/company/management/${integerPathParam('parentId', parentId)}/managementReportNotifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: managementReportNotification,
     })
@@ -3938,7 +3940,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagementReportNotification> {
     return this.request({
-      path: `/company/management/${parentId}/managementReportNotifications/${id}`,
+      path: `/company/management/${integerPathParam('parentId', parentId)}/managementReportNotifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3949,7 +3951,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/management/${parentId}/managementReportNotifications/count`,
+      path: `/company/management/${integerPathParam('parentId', parentId)}/managementReportNotifications/count`,
       method: 'get',
       params,
     })
@@ -3986,7 +3988,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementBackup> = {},
   ): Promise<ManagementBackup> {
     return this.request({
-      path: `/company/managementBackups/${id}`,
+      path: `/company/managementBackups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3994,7 +3996,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyManagementBackupsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/managementBackups/${id}`,
+      path: `/company/managementBackups/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4004,7 +4006,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementBackup: ManagementBackup,
   ): Promise<ManagementBackup> {
     return this.request({
-      path: `/company/managementBackups/${id}`,
+      path: `/company/managementBackups/${integerPathParam('id', id)}`,
       method: 'put',
       data: managementBackup,
     })
@@ -4015,7 +4017,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagementBackup> {
     return this.request({
-      path: `/company/managementBackups/${id}`,
+      path: `/company/managementBackups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4054,7 +4056,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementItSolution> = {},
   ): Promise<ManagementItSolution> {
     return this.request({
-      path: `/company/managementItSolutions/${id}`,
+      path: `/company/managementItSolutions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4062,7 +4064,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyManagementItSolutionsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/managementItSolutions/${id}`,
+      path: `/company/managementItSolutions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4072,7 +4074,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementItSolution: ManagementItSolution,
   ): Promise<ManagementItSolution> {
     return this.request({
-      path: `/company/managementItSolutions/${id}`,
+      path: `/company/managementItSolutions/${integerPathParam('id', id)}`,
       method: 'put',
       data: managementItSolution,
     })
@@ -4083,7 +4085,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagementItSolution> {
     return this.request({
-      path: `/company/managementItSolutions/${id}`,
+      path: `/company/managementItSolutions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4094,7 +4096,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/managementItSolutions/${id}/usages`,
+      path: `/company/managementItSolutions/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -4105,7 +4107,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/managementItSolutions/${id}/usages/list`,
+      path: `/company/managementItSolutions/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -4116,7 +4118,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementItSolutionAgreementInterfaceParameter> = {},
   ): Promise<Array<ManagementItSolutionAgreementInterfaceParameter>> {
     return this.request({
-      path: `/company/managementItSolutions/${parentId}/managementProducts`,
+      path: `/company/managementItSolutions/${integerPathParam('parentId', parentId)}/managementProducts`,
       method: 'get',
       params,
     })
@@ -4127,7 +4129,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementProduct: ManagementItSolutionAgreementInterfaceParameter,
   ): Promise<ManagementItSolutionAgreementInterfaceParameter> {
     return this.request({
-      path: `/company/managementItSolutions/${parentId}/managementProducts`,
+      path: `/company/managementItSolutions/${integerPathParam('parentId', parentId)}/managementProducts`,
       method: 'post',
       data: managementProduct,
     })
@@ -4139,7 +4141,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementItSolutionAgreementInterfaceParameter> = {},
   ): Promise<ManagementItSolutionAgreementInterfaceParameter> {
     return this.request({
-      path: `/company/managementItSolutions/${parentId}/managementProducts/${id}`,
+      path: `/company/managementItSolutions/${integerPathParam('parentId', parentId)}/managementProducts/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4151,7 +4153,7 @@ export class CompanyAPI extends ManageBaseAPI {
     managementProduct: ManagementItSolutionAgreementInterfaceParameter,
   ): Promise<ManagementItSolutionAgreementInterfaceParameter> {
     return this.request({
-      path: `/company/managementItSolutions/${parentId}/managementProducts/${id}`,
+      path: `/company/managementItSolutions/${integerPathParam('parentId', parentId)}/managementProducts/${integerPathParam('id', id)}`,
       method: 'put',
       data: managementProduct,
     })
@@ -4163,7 +4165,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagementItSolutionAgreementInterfaceParameter> {
     return this.request({
-      path: `/company/managementItSolutions/${parentId}/managementProducts/${id}`,
+      path: `/company/managementItSolutions/${integerPathParam('parentId', parentId)}/managementProducts/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4174,7 +4176,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<ManagementItSolutionAgreementInterfaceParameter> {
     return this.request({
-      path: `/company/managementItSolutions/${parentId}/managementProducts/${id}`,
+      path: `/company/managementItSolutions/${integerPathParam('parentId', parentId)}/managementProducts/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4184,7 +4186,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/managementItSolutions/${parentId}/managementProducts/count`,
+      path: `/company/managementItSolutions/${integerPathParam('parentId', parentId)}/managementProducts/count`,
       method: 'get',
       params,
     })
@@ -4221,7 +4223,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<MarketDescription> = {},
   ): Promise<MarketDescription> {
     return this.request({
-      path: `/company/marketDescriptions/${id}`,
+      path: `/company/marketDescriptions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4229,7 +4231,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyMarketDescriptionsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/marketDescriptions/${id}`,
+      path: `/company/marketDescriptions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4239,7 +4241,7 @@ export class CompanyAPI extends ManageBaseAPI {
     marketDescription: MarketDescription,
   ): Promise<MarketDescription> {
     return this.request({
-      path: `/company/marketDescriptions/${id}`,
+      path: `/company/marketDescriptions/${integerPathParam('id', id)}`,
       method: 'put',
       data: marketDescription,
     })
@@ -4250,7 +4252,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MarketDescription> {
     return this.request({
-      path: `/company/marketDescriptions/${id}`,
+      path: `/company/marketDescriptions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4261,7 +4263,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<MarketDescriptionInfo> = {},
   ): Promise<MarketDescriptionInfo> {
     return this.request({
-      path: `/company/marketDescriptions/${id}/info`,
+      path: `/company/marketDescriptions/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -4272,7 +4274,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/marketDescriptions/${id}/usages`,
+      path: `/company/marketDescriptions/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -4283,7 +4285,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/marketDescriptions/${id}/usages/list`,
+      path: `/company/marketDescriptions/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -4338,7 +4340,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyNoteType> = {},
   ): Promise<CompanyNoteType> {
     return this.request({
-      path: `/company/noteTypes/${id}`,
+      path: `/company/noteTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4346,14 +4348,14 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyNoteTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/noteTypes/${id}`,
+      path: `/company/noteTypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putCompanyNoteTypesById(id: number, noteType: CompanyNoteType): Promise<CompanyNoteType> {
     return this.request({
-      path: `/company/noteTypes/${id}`,
+      path: `/company/noteTypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: noteType,
     })
@@ -4364,7 +4366,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CompanyNoteType> {
     return this.request({
-      path: `/company/noteTypes/${id}`,
+      path: `/company/noteTypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4375,7 +4377,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<CompanyNoteTypeInfo> = {},
   ): Promise<CompanyNoteTypeInfo> {
     return this.request({
-      path: `/company/noteTypes/${id}/info`,
+      path: `/company/noteTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -4430,7 +4432,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<OwnershipType> = {},
   ): Promise<OwnershipType> {
     return this.request({
-      path: `/company/ownershipTypes/${id}`,
+      path: `/company/ownershipTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4438,14 +4440,14 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyOwnershipTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/ownershipTypes/${id}`,
+      path: `/company/ownershipTypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putCompanyOwnershipTypesById(id: number, ownershipType: OwnershipType): Promise<OwnershipType> {
     return this.request({
-      path: `/company/ownershipTypes/${id}`,
+      path: `/company/ownershipTypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: ownershipType,
     })
@@ -4456,7 +4458,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OwnershipType> {
     return this.request({
-      path: `/company/ownershipTypes/${id}`,
+      path: `/company/ownershipTypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4467,7 +4469,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<OwnershipTypeInfo> = {},
   ): Promise<OwnershipTypeInfo> {
     return this.request({
-      path: `/company/ownershipTypes/${id}/info`,
+      path: `/company/ownershipTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -4532,7 +4534,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfiguration> = {},
   ): Promise<PortalConfiguration> {
     return this.request({
-      path: `/company/portalConfigurations/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4540,7 +4542,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyPortalConfigurationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/portalConfigurations/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4550,7 +4552,7 @@ export class CompanyAPI extends ManageBaseAPI {
     portalConfiguration: PortalConfiguration,
   ): Promise<PortalConfiguration> {
     return this.request({
-      path: `/company/portalConfigurations/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('id', id)}`,
       method: 'put',
       data: portalConfiguration,
     })
@@ -4561,7 +4563,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalConfiguration> {
     return this.request({
-      path: `/company/portalConfigurations/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4572,7 +4574,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationInvoiceSetup> = {},
   ): Promise<Array<PortalConfigurationInvoiceSetup>> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/invoiceSetups`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/invoiceSetups`,
       method: 'get',
       params,
     })
@@ -4584,7 +4586,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationInvoiceSetup> = {},
   ): Promise<PortalConfigurationInvoiceSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/invoiceSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/invoiceSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4596,7 +4598,7 @@ export class CompanyAPI extends ManageBaseAPI {
     portalConfigurationInvoiceSetup: PortalConfigurationInvoiceSetup,
   ): Promise<PortalConfigurationInvoiceSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/invoiceSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/invoiceSetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: portalConfigurationInvoiceSetup,
     })
@@ -4608,7 +4610,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalConfigurationInvoiceSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/invoiceSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/invoiceSetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4620,7 +4622,7 @@ export class CompanyAPI extends ManageBaseAPI {
     portalConfigurationInvoiceSetup: PortalConfigurationInvoiceSetup,
   ): Promise<SuccessResponse> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/invoiceSetups/${id}/testTransaction`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/invoiceSetups/${integerPathParam('id', id)}/testTransaction`,
       method: 'post',
       data: portalConfigurationInvoiceSetup,
     })
@@ -4631,7 +4633,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/invoiceSetups/count`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/invoiceSetups/count`,
       method: 'get',
       params,
     })
@@ -4642,7 +4644,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationOpportunitySetup> = {},
   ): Promise<Array<PortalConfigurationOpportunitySetup>> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/opportunitySetups`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/opportunitySetups`,
       method: 'get',
       params,
     })
@@ -4653,7 +4655,7 @@ export class CompanyAPI extends ManageBaseAPI {
     opportunitySetup: PortalConfigurationOpportunitySetup,
   ): Promise<PortalConfigurationOpportunitySetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/opportunitySetups`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/opportunitySetups`,
       method: 'put',
       data: opportunitySetup,
     })
@@ -4664,7 +4666,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalConfigurationOpportunitySetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/opportunitySetups`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/opportunitySetups`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4676,7 +4678,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationOpportunitySetup> = {},
   ): Promise<PortalConfigurationOpportunitySetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/opportunitySetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/opportunitySetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4688,7 +4690,7 @@ export class CompanyAPI extends ManageBaseAPI {
     opportunitySetup: PortalConfigurationOpportunitySetup,
   ): Promise<PortalConfigurationOpportunitySetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/opportunitySetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/opportunitySetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: opportunitySetup,
     })
@@ -4700,7 +4702,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalConfigurationOpportunitySetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/opportunitySetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/opportunitySetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4711,7 +4713,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationPasswordEmailSetup> = {},
   ): Promise<Array<PortalConfigurationPasswordEmailSetup>> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/passwordEmailSetups`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/passwordEmailSetups`,
       method: 'get',
       params,
     })
@@ -4723,7 +4725,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationPasswordEmailSetup> = {},
   ): Promise<PortalConfigurationPasswordEmailSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/passwordEmailSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/passwordEmailSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4735,7 +4737,7 @@ export class CompanyAPI extends ManageBaseAPI {
     passwordEmailSetup: PortalConfigurationPasswordEmailSetup,
   ): Promise<PortalConfigurationPasswordEmailSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/passwordEmailSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/passwordEmailSetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: passwordEmailSetup,
     })
@@ -4747,7 +4749,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalConfigurationPasswordEmailSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/passwordEmailSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/passwordEmailSetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4758,7 +4760,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationProjectSetup> = {},
   ): Promise<Array<PortalConfigurationProjectSetup>> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/projectSetups`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/projectSetups`,
       method: 'get',
       params,
     })
@@ -4770,7 +4772,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationProjectSetup> = {},
   ): Promise<PortalConfigurationProjectSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/projectSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/projectSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4782,7 +4784,7 @@ export class CompanyAPI extends ManageBaseAPI {
     portalConfigurationProjectSetup: PortalConfigurationProjectSetup,
   ): Promise<PortalConfigurationProjectSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/projectSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/projectSetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: portalConfigurationProjectSetup,
     })
@@ -4794,7 +4796,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalConfigurationProjectSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/projectSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/projectSetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4805,7 +4807,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/projectSetups/count`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/projectSetups/count`,
       method: 'get',
       params,
     })
@@ -4816,7 +4818,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationServiceSetup> = {},
   ): Promise<Array<PortalConfigurationServiceSetup>> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/serviceSetups`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/serviceSetups`,
       method: 'get',
       params,
     })
@@ -4828,7 +4830,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationServiceSetup> = {},
   ): Promise<PortalConfigurationServiceSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/serviceSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/serviceSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4840,7 +4842,7 @@ export class CompanyAPI extends ManageBaseAPI {
     portalConfigurationServiceSetup: PortalConfigurationServiceSetup,
   ): Promise<PortalConfigurationServiceSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/serviceSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/serviceSetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: portalConfigurationServiceSetup,
     })
@@ -4852,7 +4854,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalConfigurationServiceSetup> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/serviceSetups/${id}`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/serviceSetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4863,7 +4865,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/portalConfigurations/${parentId}/serviceSetups/count`,
+      path: `/company/portalConfigurations/${integerPathParam('parentId', parentId)}/serviceSetups/count`,
       method: 'get',
       params,
     })
@@ -4900,7 +4902,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalConfigurationPaymentProcessor> = {},
   ): Promise<PortalConfigurationPaymentProcessor> {
     return this.request({
-      path: `/company/portalConfigurations/invoiceSetup/paymentProcessors/${id}`,
+      path: `/company/portalConfigurations/invoiceSetup/paymentProcessors/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4931,7 +4933,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalSecurityLevel> = {},
   ): Promise<PortalSecurityLevel> {
     return this.request({
-      path: `/company/portalSecurityLevels/${id}`,
+      path: `/company/portalSecurityLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4942,7 +4944,7 @@ export class CompanyAPI extends ManageBaseAPI {
     _portalSecurityLevel: PortalSecurityLevel,
   ): Promise<PortalSecurityLevel> {
     return this.request({
-      path: `/company/portalSecurityLevels/${id}`,
+      path: `/company/portalSecurityLevels/${integerPathParam('id', id)}`,
       method: 'put',
       data: _portalSecurityLevel,
     })
@@ -4953,7 +4955,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalSecurityLevel> {
     return this.request({
-      path: `/company/portalSecurityLevels/${id}`,
+      path: `/company/portalSecurityLevels/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4982,7 +4984,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<PortalSecuritySetting> = {},
   ): Promise<PortalSecuritySetting> {
     return this.request({
-      path: `/company/portalSecuritySettings/${id}`,
+      path: `/company/portalSecuritySettings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4993,7 +4995,7 @@ export class CompanyAPI extends ManageBaseAPI {
     portalSecurity: PortalSecuritySetting,
   ): Promise<PortalSecuritySetting> {
     return this.request({
-      path: `/company/portalSecuritySettings/${id}`,
+      path: `/company/portalSecuritySettings/${integerPathParam('id', id)}`,
       method: 'put',
       data: portalSecurity,
     })
@@ -5004,7 +5006,7 @@ export class CompanyAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalSecuritySetting> {
     return this.request({
-      path: `/company/portalSecuritySettings/${id}`,
+      path: `/company/portalSecuritySettings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5036,7 +5038,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   getCompanyStatesById(id: number, params: CommonParameters<State> = {}): Promise<State> {
     return this.request({
-      path: `/company/states/${id}`,
+      path: `/company/states/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5044,7 +5046,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   putCompanyStatesById(id: number, state: State): Promise<State> {
     return this.request({
-      path: `/company/states/${id}`,
+      path: `/company/states/${integerPathParam('id', id)}`,
       method: 'put',
       data: state,
     })
@@ -5052,7 +5054,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   patchCompanyStatesById(id: number, patchOperations: Array<PatchOperation>): Promise<State> {
     return this.request({
-      path: `/company/states/${id}`,
+      path: `/company/states/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5060,7 +5062,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyStatesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/states/${id}`,
+      path: `/company/states/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -5070,7 +5072,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<StateInfo> = {},
   ): Promise<StateInfo> {
     return this.request({
-      path: `/company/states/${id}/info`,
+      path: `/company/states/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -5081,7 +5083,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/states/${id}/usages`,
+      path: `/company/states/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -5092,7 +5094,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/states/${id}/usages/list`,
+      path: `/company/states/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -5140,7 +5142,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   getCompanyTeamRolesById(id: number, params: CommonParameters<TeamRole> = {}): Promise<TeamRole> {
     return this.request({
-      path: `/company/teamRoles/${id}`,
+      path: `/company/teamRoles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5148,14 +5150,14 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyTeamRolesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/teamRoles/${id}`,
+      path: `/company/teamRoles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putCompanyTeamRolesById(id: number, teamRole: TeamRole): Promise<TeamRole> {
     return this.request({
-      path: `/company/teamRoles/${id}`,
+      path: `/company/teamRoles/${integerPathParam('id', id)}`,
       method: 'put',
       data: teamRole,
     })
@@ -5163,7 +5165,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   patchCompanyTeamRolesById(id: number, patchOperations: Array<PatchOperation>): Promise<TeamRole> {
     return this.request({
-      path: `/company/teamRoles/${id}`,
+      path: `/company/teamRoles/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5174,7 +5176,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<TeamRoleInfo> = {},
   ): Promise<TeamRoleInfo> {
     return this.request({
-      path: `/company/teamRoles/${id}/info`,
+      path: `/company/teamRoles/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -5185,7 +5187,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/teamRoles/${id}/usages`,
+      path: `/company/teamRoles/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -5196,7 +5198,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/company/teamRoles/${id}/usages/list`,
+      path: `/company/teamRoles/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -5246,7 +5248,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   getCompanyTracksById(id: number, params: CommonParameters<Track> = {}): Promise<Track> {
     return this.request({
-      path: `/company/tracks/${id}`,
+      path: `/company/tracks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5254,14 +5256,14 @@ export class CompanyAPI extends ManageBaseAPI {
 
   deleteCompanyTracksById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/tracks/${id}`,
+      path: `/company/tracks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putCompanyTracksById(id: number, track: Track): Promise<Track> {
     return this.request({
-      path: `/company/tracks/${id}`,
+      path: `/company/tracks/${integerPathParam('id', id)}`,
       method: 'put',
       data: track,
     })
@@ -5269,7 +5271,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   patchCompanyTracksById(id: number, patchOperations: Array<PatchOperation>): Promise<Track> {
     return this.request({
-      path: `/company/tracks/${id}`,
+      path: `/company/tracks/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5280,7 +5282,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<TrackAction> = {},
   ): Promise<Array<TrackAction>> {
     return this.request({
-      path: `/company/tracks/${parentId}/actions`,
+      path: `/company/tracks/${integerPathParam('parentId', parentId)}/actions`,
       method: 'get',
       params,
     })
@@ -5291,7 +5293,7 @@ export class CompanyAPI extends ManageBaseAPI {
     trackAction: TrackAction,
   ): Promise<TrackAction> {
     return this.request({
-      path: `/company/tracks/${parentId}/actions`,
+      path: `/company/tracks/${integerPathParam('parentId', parentId)}/actions`,
       method: 'post',
       data: trackAction,
     })
@@ -5303,7 +5305,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<TrackAction> = {},
   ): Promise<TrackAction> {
     return this.request({
-      path: `/company/tracks/${parentId}/actions/${id}`,
+      path: `/company/tracks/${integerPathParam('parentId', parentId)}/actions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5315,7 +5317,7 @@ export class CompanyAPI extends ManageBaseAPI {
     trackAction: TrackAction,
   ): Promise<TrackAction> {
     return this.request({
-      path: `/company/tracks/${parentId}/actions/${id}`,
+      path: `/company/tracks/${integerPathParam('parentId', parentId)}/actions/${integerPathParam('id', id)}`,
       method: 'put',
       data: trackAction,
     })
@@ -5323,7 +5325,7 @@ export class CompanyAPI extends ManageBaseAPI {
 
   patchCompanyTracksByParentIdActionsById(id: number, parentId: number): Promise<TrackAction> {
     return this.request({
-      path: `/company/tracks/${parentId}/actions/${id}`,
+      path: `/company/tracks/${integerPathParam('parentId', parentId)}/actions/${integerPathParam('id', id)}`,
       method: 'patch',
     })
   }
@@ -5333,7 +5335,7 @@ export class CompanyAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/company/tracks/${parentId}/actions/${id}`,
+      path: `/company/tracks/${integerPathParam('parentId', parentId)}/actions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -5343,7 +5345,7 @@ export class CompanyAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/company/tracks/${parentId}/actions/count`,
+      path: `/company/tracks/${integerPathParam('parentId', parentId)}/actions/count`,
       method: 'get',
       params,
     })
