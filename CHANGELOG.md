@@ -1,5 +1,30 @@
 # Changelog
 
+## 2.1.0
+
+### Security
+
+- Generated Manage and Automate methods check path arguments at runtime before
+  building the request URL (GHSA-682x-w3mg-mc42). An unvalidated value such as
+  `1/../../system/members` or `123#` could route an authenticated request to another
+  endpoint on the configured ConnectWise host. Integer path params accept a safe integer,
+  a bigint, or a string of decimal digits. String path params are percent-encoded, and
+  values containing `/`, `\`, `%` or control characters, or made only of dots,
+  whitespace and `+`, throw a `TypeError`. Pass string identifiers unencoded.
+
+### Features
+
+- `ServiceAPI.postServiceTicketsSearch` and `ProjectAPI.postProjectTicketsSearch` take
+  an optional `params` argument for `fields`, `page` and `pageSize` (#102).
+
+### Fixes
+
+- `getSystemMembersByIdImage`, `getCompanyContactsByIdImage`,
+  `getCompanyManagementByIdLogDownload`, `getServicePrioritiesByIdImage`,
+  and `getSystemMenuentriesByIdImage` request `arraybuffer`, and
+  `getSystemDocumentsUploadsample` requests `text` (#98). Binary endpoints take
+  `params: CommonParameters<string>`.
+
 ## 2.0.1
 
 - Regenerated Manage types and API clients from spec 2026.11 (previously 2025.16).
