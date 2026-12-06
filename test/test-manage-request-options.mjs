@@ -1,6 +1,7 @@
 import assert from 'node:assert'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import axios from 'axios'
 import dotenv from 'dotenv'
 import { beforeEach, describe, it } from 'mocha'
 import pkg from '../dist/index.js'
@@ -56,6 +57,37 @@ describe('Manage request options', () => {
       it(`${method} substitutes the member identifier`, async () => {
         await cwm.SystemAPI[method]('test.member')
         assert.strictEqual(requestArgs.url, `${prefix}test.member`)
+      })
+    }
+  })
+
+  describe('ticket search', () => {
+    const filter = Object.freeze({ conditions: 'closedFlag = false', orderBy: 'id asc' })
+    const searches = [
+      ['ServiceAPI', 'postServiceTicketsSearch', '/service/tickets/search'],
+      ['ProjectAPI', 'postProjectTicketsSearch', '/project/tickets/search'],
+    ]
+
+    for (const [api, method, route] of searches) {
+      it(`${method} sends projection and paging in the query`, async () => {
+        await cwm[api][method](filter, { fields: ['id', 'summary'], page: 2, pageSize: 25 })
+
+        const url = new URL(axios.getUri(requestArgs), 'https://example.com')
+        assert.strictEqual(url.pathname, route)
+        assert.strictEqual(requestArgs.method, 'post')
+        assert.deepStrictEqual(Object.fromEntries(url.searchParams), {
+          fields: 'id,summary',
+          page: '2',
+          pageSize: '25',
+        })
+        assert.deepStrictEqual(requestArgs.data, filter)
+      })
+
+      it(`${method} still accepts only a filter body`, async () => {
+        await cwm[api][method](filter)
+
+        assert.strictEqual(axios.getUri(requestArgs), route)
+        assert.deepStrictEqual(requestArgs.data, filter)
       })
     }
   })
