@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 import { NoContentResponse } from '../types'
@@ -49,7 +49,7 @@ export class ProbeAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechRepositoriesMySQLDomainModelsNetworkProbeProbeConfiguration> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}/ProbeConfiguration`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}/ProbeConfiguration`,
       method: 'get',
       params,
     })
@@ -60,7 +60,7 @@ export class ProbeAPI extends AutomateBaseAPI {
     NewProbeConfiguration: LabTechRESTApiRpcContractsNewProbeConfiguration,
   ): Promise<LabTechRepositoriesMySQLDomainModelsNetworkProbeProbeConfiguration> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}/ProbeConfiguration`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}/ProbeConfiguration`,
       method: 'post',
       data: NewProbeConfiguration,
     })
@@ -68,7 +68,7 @@ export class ProbeAPI extends AutomateBaseAPI {
 
   deleteProbeConfiguration(locationId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}/ProbeConfiguration`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}/ProbeConfiguration`,
       method: 'delete',
     })
   }
@@ -78,7 +78,7 @@ export class ProbeAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<LabTechRepositoriesMySQLDomainModelsNetworkProbeProbeConfiguration> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}/ProbeConfiguration`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}/ProbeConfiguration`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -86,7 +86,7 @@ export class ProbeAPI extends AutomateBaseAPI {
 
   upgradeProbe(locationId: number, params: CommonParameters = {}): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}/UpgradeProbe`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}/UpgradeProbe`,
       method: 'post',
       params,
     })
@@ -147,7 +147,7 @@ export class ProbeAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsNetworkProbeProbeConfigurationCredentials>> {
     return this.request({
-      path: `/api/v1/ProbeConfiguration/${probeConfigurationId}/AgentPushCredentials`,
+      path: `/api/v1/ProbeConfiguration/${integerPathParam('probeConfigurationId', probeConfigurationId)}/AgentPushCredentials`,
       method: 'get',
       params,
     })
@@ -158,7 +158,7 @@ export class ProbeAPI extends AutomateBaseAPI {
     labTechRepositoriesMySQLDomainModelsNetworkProbeProbeConfigurationCredentialss: Array<LabTechRepositoriesMySQLDomainModelsNetworkProbeProbeConfigurationCredentials>,
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsNetworkProbeProbeConfigurationCredentials>> {
     return this.request({
-      path: `/api/v1/ProbeConfiguration/${probeConfigurationId}/AgentPushCredentials`,
+      path: `/api/v1/ProbeConfiguration/${integerPathParam('probeConfigurationId', probeConfigurationId)}/AgentPushCredentials`,
       method: 'put',
       data: labTechRepositoriesMySQLDomainModelsNetworkProbeProbeConfigurationCredentialss,
     })
@@ -166,7 +166,7 @@ export class ProbeAPI extends AutomateBaseAPI {
 
   deleteAgentPushCredentials(probeConfigurationId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/ProbeConfiguration/${probeConfigurationId}/AgentPushCredentials`,
+      path: `/api/v1/ProbeConfiguration/${integerPathParam('probeConfigurationId', probeConfigurationId)}/AgentPushCredentials`,
       method: 'delete',
     })
   }
@@ -176,7 +176,7 @@ export class ProbeAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechRepositoriesMySQLDomainModelsNetworkProbeProbeSnmpConfiguration> {
     return this.request({
-      path: `/api/v1/ProbeConfiguration/${probeConfigurationId}/SnmpConfiguration`,
+      path: `/api/v1/ProbeConfiguration/${integerPathParam('probeConfigurationId', probeConfigurationId)}/SnmpConfiguration`,
       method: 'get',
       params,
     })
@@ -187,7 +187,7 @@ export class ProbeAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<LabTechRepositoriesMySQLDomainModelsNetworkProbeProbeSnmpConfiguration> {
     return this.request({
-      path: `/api/v1/ProbeConfiguration/${probeConfigurationId}/SnmpConfiguration`,
+      path: `/api/v1/ProbeConfiguration/${integerPathParam('probeConfigurationId', probeConfigurationId)}/SnmpConfiguration`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -197,7 +197,7 @@ export class ProbeAPI extends AutomateBaseAPI {
     computerId: number,
   ): Promise<LabTechRepositoriesMySQLDomainModelsNetworkProbeProbeConfiguration> {
     return this.request({
-      path: `/api/v1/ProbeConfiguration/EnableProbe/${computerId}`,
+      path: `/api/v1/ProbeConfiguration/EnableProbe/${integerPathParam('computerId', computerId)}`,
       method: 'post',
     })
   }

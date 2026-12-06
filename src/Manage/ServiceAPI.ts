@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse, OctetStreamResponse } from '../types'
@@ -188,7 +188,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardItemAssociation> = {},
   ): Promise<Array<BoardItemAssociation>> {
     return this.request({
-      path: `/service/boards/${grandparentId}/items/${parentId}/associations`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/items/${integerPathParam('parentId', parentId)}/associations`,
       method: 'get',
       params,
     })
@@ -201,7 +201,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardItemAssociation> = {},
   ): Promise<BoardItemAssociation> {
     return this.request({
-      path: `/service/boards/${grandparentId}/items/${parentId}/associations/${id}`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/items/${integerPathParam('parentId', parentId)}/associations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -214,7 +214,7 @@ export class ServiceAPI extends ManageBaseAPI {
     itemAssociation: BoardItemAssociation,
   ): Promise<BoardItemAssociation> {
     return this.request({
-      path: `/service/boards/${grandparentId}/items/${parentId}/associations/${id}`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/items/${integerPathParam('parentId', parentId)}/associations/${integerPathParam('id', id)}`,
       method: 'put',
       data: itemAssociation,
     })
@@ -227,7 +227,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardItemAssociation> {
     return this.request({
-      path: `/service/boards/${grandparentId}/items/${parentId}/associations/${id}`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/items/${integerPathParam('parentId', parentId)}/associations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -239,7 +239,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${grandparentId}/items/${parentId}/associations/count`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/items/${integerPathParam('parentId', parentId)}/associations/count`,
       method: 'get',
       params,
     })
@@ -251,7 +251,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardStatusNotification> = {},
   ): Promise<Array<BoardStatusNotification>> {
     return this.request({
-      path: `/service/boards/${grandparentId}/statuses/${parentId}/notifications`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/statuses/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'get',
       params,
     })
@@ -263,7 +263,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardStatusNotification: BoardStatusNotification,
   ): Promise<BoardStatusNotification> {
     return this.request({
-      path: `/service/boards/${grandparentId}/statuses/${parentId}/notifications`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/statuses/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'post',
       data: boardStatusNotification,
     })
@@ -276,7 +276,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardStatusNotification> = {},
   ): Promise<BoardStatusNotification> {
     return this.request({
-      path: `/service/boards/${grandparentId}/statuses/${parentId}/notifications/${id}`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/statuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -288,7 +288,7 @@ export class ServiceAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${grandparentId}/statuses/${parentId}/notifications/${id}`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/statuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -300,7 +300,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardStatusNotification: BoardStatusNotification,
   ): Promise<BoardStatusNotification> {
     return this.request({
-      path: `/service/boards/${grandparentId}/statuses/${parentId}/notifications/${id}`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/statuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardStatusNotification,
     })
@@ -313,7 +313,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardStatusNotification> {
     return this.request({
-      path: `/service/boards/${grandparentId}/statuses/${parentId}/notifications/${id}`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/statuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -325,7 +325,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${grandparentId}/statuses/${parentId}/notifications/count`,
+      path: `/service/boards/${integerPathParam('grandparentId', grandparentId)}/statuses/${integerPathParam('parentId', parentId)}/notifications/count`,
       method: 'get',
       params,
     })
@@ -333,7 +333,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   getServiceBoardsById(id: number, params: CommonParameters<Board> = {}): Promise<Board> {
     return this.request({
-      path: `/service/boards/${id}`,
+      path: `/service/boards/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -341,14 +341,14 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceBoardsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${id}`,
+      path: `/service/boards/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putServiceBoardsById(id: number, board: Board): Promise<Board> {
     return this.request({
-      path: `/service/boards/${id}`,
+      path: `/service/boards/${integerPathParam('id', id)}`,
       method: 'put',
       data: board,
     })
@@ -356,7 +356,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   patchServiceBoardsById(id: number, patchOperations: Array<PatchOperation>): Promise<Board> {
     return this.request({
-      path: `/service/boards/${id}`,
+      path: `/service/boards/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -367,7 +367,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${id}/usages`,
+      path: `/service/boards/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -378,7 +378,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${id}/usages/list`,
+      path: `/service/boards/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -389,7 +389,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardAutoAssignResource> = {},
   ): Promise<Array<BoardAutoAssignResource>> {
     return this.request({
-      path: `/service/boards/${parentId}/autoAssignResources`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoAssignResources`,
       method: 'get',
       params,
     })
@@ -400,7 +400,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardAutoAssignResource: BoardAutoAssignResource,
   ): Promise<BoardAutoAssignResource> {
     return this.request({
-      path: `/service/boards/${parentId}/autoAssignResources`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoAssignResources`,
       method: 'post',
       data: boardAutoAssignResource,
     })
@@ -412,7 +412,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardAutoAssignResource> = {},
   ): Promise<BoardAutoAssignResource> {
     return this.request({
-      path: `/service/boards/${parentId}/autoAssignResources/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoAssignResources/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -423,7 +423,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/autoAssignResources/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoAssignResources/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -434,7 +434,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardAutoAssignResource: BoardAutoAssignResource,
   ): Promise<BoardAutoAssignResource> {
     return this.request({
-      path: `/service/boards/${parentId}/autoAssignResources/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoAssignResources/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardAutoAssignResource,
     })
@@ -446,7 +446,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardAutoAssignResource> {
     return this.request({
-      path: `/service/boards/${parentId}/autoAssignResources/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoAssignResources/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -457,7 +457,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/autoAssignResources/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoAssignResources/count`,
       method: 'get',
       params,
     })
@@ -468,7 +468,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardAutoTemplate> = {},
   ): Promise<Array<BoardAutoTemplate>> {
     return this.request({
-      path: `/service/boards/${parentId}/autoTemplates`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoTemplates`,
       method: 'get',
       params,
     })
@@ -479,7 +479,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardAutoTemplate: BoardAutoTemplate,
   ): Promise<BoardAutoTemplate> {
     return this.request({
-      path: `/service/boards/${parentId}/autoTemplates`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoTemplates`,
       method: 'post',
       data: boardAutoTemplate,
     })
@@ -491,7 +491,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardAutoTemplate> = {},
   ): Promise<BoardAutoTemplate> {
     return this.request({
-      path: `/service/boards/${parentId}/autoTemplates/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoTemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -502,7 +502,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/autoTemplates/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoTemplates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -513,7 +513,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardAutoTemplate: BoardAutoTemplate,
   ): Promise<BoardAutoTemplate> {
     return this.request({
-      path: `/service/boards/${parentId}/autoTemplates/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoTemplates/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardAutoTemplate,
     })
@@ -525,7 +525,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardAutoTemplate> {
     return this.request({
-      path: `/service/boards/${parentId}/autoTemplates/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoTemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -536,7 +536,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/autoTemplates/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/autoTemplates/count`,
       method: 'get',
       params,
     })
@@ -547,7 +547,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardExcludedMember> = {},
   ): Promise<Array<BoardExcludedMember>> {
     return this.request({
-      path: `/service/boards/${parentId}/excludedMembers`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/excludedMembers`,
       method: 'get',
       params,
     })
@@ -558,7 +558,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardExcludedMember: BoardExcludedMember,
   ): Promise<BoardExcludedMember> {
     return this.request({
-      path: `/service/boards/${parentId}/excludedMembers`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/excludedMembers`,
       method: 'post',
       data: boardExcludedMember,
     })
@@ -570,7 +570,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardExcludedMember> = {},
   ): Promise<BoardExcludedMember> {
     return this.request({
-      path: `/service/boards/${parentId}/excludedMembers/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/excludedMembers/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -581,7 +581,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/excludedMembers/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/excludedMembers/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -591,7 +591,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/excludedMembers/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/excludedMembers/count`,
       method: 'get',
       params,
     })
@@ -602,7 +602,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardItem> = {},
   ): Promise<Array<BoardItem>> {
     return this.request({
-      path: `/service/boards/${parentId}/items`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/items`,
       method: 'get',
       params,
     })
@@ -610,7 +610,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   postServiceBoardsByParentIdItems(parentId: number, boardItem: BoardItem): Promise<BoardItem> {
     return this.request({
-      path: `/service/boards/${parentId}/items`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/items`,
       method: 'post',
       data: boardItem,
     })
@@ -622,7 +622,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardItem> = {},
   ): Promise<BoardItem> {
     return this.request({
-      path: `/service/boards/${parentId}/items/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/items/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -630,7 +630,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceBoardsByParentIdItemsById(id: number, parentId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/items/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/items/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -641,7 +641,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardItem: BoardItem,
   ): Promise<BoardItem> {
     return this.request({
-      path: `/service/boards/${parentId}/items/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/items/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardItem,
     })
@@ -653,7 +653,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardItem> {
     return this.request({
-      path: `/service/boards/${parentId}/items/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/items/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -665,7 +665,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${parentId}/items/${id}/usages`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/items/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -677,7 +677,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${parentId}/items/${id}/usages/list`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/items/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -688,7 +688,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/items/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/items/count`,
       method: 'get',
       params,
     })
@@ -699,7 +699,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardNotification> = {},
   ): Promise<Array<BoardNotification>> {
     return this.request({
-      path: `/service/boards/${parentId}/notifications`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'get',
       params,
     })
@@ -710,7 +710,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardNotification: BoardNotification,
   ): Promise<BoardNotification> {
     return this.request({
-      path: `/service/boards/${parentId}/notifications`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'post',
       data: boardNotification,
     })
@@ -722,7 +722,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardNotification> = {},
   ): Promise<BoardNotification> {
     return this.request({
-      path: `/service/boards/${parentId}/notifications/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -733,7 +733,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/notifications/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -744,7 +744,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardNotification: BoardNotification,
   ): Promise<BoardNotification> {
     return this.request({
-      path: `/service/boards/${parentId}/notifications/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardNotification,
     })
@@ -756,7 +756,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardNotification> {
     return this.request({
-      path: `/service/boards/${parentId}/notifications/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -767,7 +767,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/notifications/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/notifications/count`,
       method: 'get',
       params,
     })
@@ -778,7 +778,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardSkillMapping> = {},
   ): Promise<Array<BoardSkillMapping>> {
     return this.request({
-      path: `/service/boards/${parentId}/skillMappings/`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/skillMappings/`,
       method: 'get',
       params,
     })
@@ -789,7 +789,7 @@ export class ServiceAPI extends ManageBaseAPI {
     BoardSkillMapping: BoardSkillMapping,
   ): Promise<BoardSkillMapping> {
     return this.request({
-      path: `/service/boards/${parentId}/skillMappings/`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/skillMappings/`,
       method: 'post',
       data: BoardSkillMapping,
     })
@@ -801,7 +801,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardSkillMapping> = {},
   ): Promise<BoardSkillMapping> {
     return this.request({
-      path: `/service/boards/${parentId}/skillMappings/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/skillMappings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -812,7 +812,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/skillMappings/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/skillMappings/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -823,7 +823,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardSkillMapping: BoardSkillMapping,
   ): Promise<BoardSkillMapping> {
     return this.request({
-      path: `/service/boards/${parentId}/skillMappings/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/skillMappings/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardSkillMapping,
     })
@@ -835,7 +835,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardSkillMapping> {
     return this.request({
-      path: `/service/boards/${parentId}/skillMappings/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/skillMappings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -846,7 +846,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/skillMappings/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/skillMappings/count`,
       method: 'get',
       params,
     })
@@ -857,7 +857,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardStatus> = {},
   ): Promise<Array<BoardStatus>> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses`,
       method: 'get',
       params,
     })
@@ -868,7 +868,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardStatus: BoardStatus,
   ): Promise<BoardStatus> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses`,
       method: 'post',
       data: boardStatus,
     })
@@ -880,7 +880,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardStatus> = {},
   ): Promise<BoardStatus> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -891,7 +891,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -902,7 +902,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardStatus: BoardStatus,
   ): Promise<BoardStatus> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardStatus,
     })
@@ -914,7 +914,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardStatus> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -926,7 +926,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardStatusInfo> = {},
   ): Promise<BoardStatusInfo> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/${id}/info`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -938,7 +938,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/${id}/usages`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -950,7 +950,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/${id}/usages/list`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -961,7 +961,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/count`,
       method: 'get',
       params,
     })
@@ -972,7 +972,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardStatusInfo> = {},
   ): Promise<Array<BoardStatusInfo>> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/info`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/info`,
       method: 'get',
       params,
     })
@@ -983,7 +983,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/statuses/info/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/statuses/info/count`,
       method: 'get',
       params,
     })
@@ -994,7 +994,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardSubType> = {},
   ): Promise<Array<BoardSubType>> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes`,
       method: 'get',
       params,
     })
@@ -1005,7 +1005,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardSubType: BoardSubType,
   ): Promise<BoardSubType> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes`,
       method: 'post',
       data: boardSubType,
     })
@@ -1017,7 +1017,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardSubType> = {},
   ): Promise<BoardSubType> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1028,7 +1028,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1039,7 +1039,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardSubType: BoardSubType,
   ): Promise<BoardSubType> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardSubType,
     })
@@ -1051,7 +1051,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardSubType> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1063,7 +1063,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardSubTypeInfo> = {},
   ): Promise<BoardSubTypeInfo> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/${id}/info`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1075,7 +1075,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/${id}/usages`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1087,7 +1087,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/${id}/usages/list`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1098,7 +1098,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/count`,
       method: 'get',
       params,
     })
@@ -1109,7 +1109,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardSubTypeInfo> = {},
   ): Promise<Array<BoardSubTypeInfo>> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/info`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/info`,
       method: 'get',
       params,
     })
@@ -1120,7 +1120,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/subtypes/info/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/subtypes/info/count`,
       method: 'get',
       params,
     })
@@ -1131,7 +1131,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardTeam> = {},
   ): Promise<Array<BoardTeam>> {
     return this.request({
-      path: `/service/boards/${parentId}/teams`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams`,
       method: 'get',
       params,
     })
@@ -1139,7 +1139,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   postServiceBoardsByParentIdTeams(parentId: number, _boardTeam: BoardTeam): Promise<BoardTeam> {
     return this.request({
-      path: `/service/boards/${parentId}/teams`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams`,
       method: 'post',
       data: _boardTeam,
     })
@@ -1151,7 +1151,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardTeam> = {},
   ): Promise<BoardTeam> {
     return this.request({
-      path: `/service/boards/${parentId}/teams/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1159,7 +1159,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceBoardsByParentIdTeamsById(id: number, parentId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/teams/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1170,7 +1170,7 @@ export class ServiceAPI extends ManageBaseAPI {
     _boardTeam: BoardTeam,
   ): Promise<BoardTeam> {
     return this.request({
-      path: `/service/boards/${parentId}/teams/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'put',
       data: _boardTeam,
     })
@@ -1182,7 +1182,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardTeam> {
     return this.request({
-      path: `/service/boards/${parentId}/teams/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1194,7 +1194,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardTeamInfo> = {},
   ): Promise<BoardTeamInfo> {
     return this.request({
-      path: `/service/boards/${parentId}/teams/${id}/info`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1206,7 +1206,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${parentId}/teams/${id}/usages/list`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1217,7 +1217,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/teams/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams/count`,
       method: 'get',
       params,
     })
@@ -1228,7 +1228,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardTeamInfo> = {},
   ): Promise<Array<BoardTeamInfo>> {
     return this.request({
-      path: `/service/boards/${parentId}/teams/info`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams/info`,
       method: 'get',
       params,
     })
@@ -1239,7 +1239,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/teams/info/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/teams/info/count`,
       method: 'get',
       params,
     })
@@ -1250,7 +1250,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardType> = {},
   ): Promise<Array<BoardType>> {
     return this.request({
-      path: `/service/boards/${parentId}/types`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/types`,
       method: 'get',
       params,
     })
@@ -1258,7 +1258,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   postServiceBoardsByParentIdTypes(parentId: number, boardType: BoardType): Promise<BoardType> {
     return this.request({
-      path: `/service/boards/${parentId}/types`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/types`,
       method: 'post',
       data: boardType,
     })
@@ -1270,7 +1270,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardType> = {},
   ): Promise<BoardType> {
     return this.request({
-      path: `/service/boards/${parentId}/types/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1278,7 +1278,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceBoardsByParentIdTypesById(id: number, parentId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/boards/${parentId}/types/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1289,7 +1289,7 @@ export class ServiceAPI extends ManageBaseAPI {
     boardType: BoardType,
   ): Promise<BoardType> {
     return this.request({
-      path: `/service/boards/${parentId}/types/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: boardType,
     })
@@ -1301,7 +1301,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BoardType> {
     return this.request({
-      path: `/service/boards/${parentId}/types/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1313,7 +1313,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${parentId}/types/${id}/usages`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/types/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1325,7 +1325,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/boards/${parentId}/types/${id}/usages/list`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1336,7 +1336,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/types/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/types/count`,
       method: 'get',
       params,
     })
@@ -1347,7 +1347,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardTypeSubTypeItemAssociation> = {},
   ): Promise<Array<BoardTypeSubTypeItemAssociation>> {
     return this.request({
-      path: `/service/boards/${parentId}/typeSubTypeItemAssociations`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/typeSubTypeItemAssociations`,
       method: 'get',
       params,
     })
@@ -1359,7 +1359,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardTypeSubTypeItemAssociation> = {},
   ): Promise<BoardTypeSubTypeItemAssociation> {
     return this.request({
-      path: `/service/boards/${parentId}/typeSubTypeItemAssociations/${id}`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/typeSubTypeItemAssociations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1370,7 +1370,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/boards/${parentId}/typeSubTypeItemAssociations/count`,
+      path: `/service/boards/${integerPathParam('parentId', parentId)}/typeSubTypeItemAssociations/count`,
       method: 'get',
       params,
     })
@@ -1410,7 +1410,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   getServiceCodesById(id: number, params: CommonParameters<Code> = {}): Promise<Code> {
     return this.request({
-      path: `/service/codes/${id}`,
+      path: `/service/codes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1418,14 +1418,14 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceCodesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/codes/${id}`,
+      path: `/service/codes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putServiceCodesById(id: number, code: Code): Promise<Code> {
     return this.request({
-      path: `/service/codes/${id}`,
+      path: `/service/codes/${integerPathParam('id', id)}`,
       method: 'put',
       data: code,
     })
@@ -1433,7 +1433,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   patchServiceCodesById(id: number, patchOperations: Array<PatchOperation>): Promise<Code> {
     return this.request({
-      path: `/service/codes/${id}`,
+      path: `/service/codes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1472,7 +1472,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceEmailTemplate> = {},
   ): Promise<ServiceEmailTemplate> {
     return this.request({
-      path: `/service/emailTemplates/${id}`,
+      path: `/service/emailTemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1480,7 +1480,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceEmailTemplatesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/emailTemplates/${id}`,
+      path: `/service/emailTemplates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1490,7 +1490,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceEmailTemplate: ServiceEmailTemplate,
   ): Promise<ServiceEmailTemplate> {
     return this.request({
-      path: `/service/emailTemplates/${id}`,
+      path: `/service/emailTemplates/${integerPathParam('id', id)}`,
       method: 'put',
       data: serviceEmailTemplate,
     })
@@ -1501,7 +1501,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceEmailTemplate> {
     return this.request({
-      path: `/service/emailTemplates/${id}`,
+      path: `/service/emailTemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1512,7 +1512,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/emailTemplates/${id}/usages`,
+      path: `/service/emailTemplates/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1523,7 +1523,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/emailTemplates/${id}/usages/list`,
+      path: `/service/emailTemplates/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1547,7 +1547,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   getServiceImpactsById(id: number, params: CommonParameters<Impact> = {}): Promise<Impact> {
     return this.request({
-      path: `/service/impacts/${id}`,
+      path: `/service/impacts/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1555,7 +1555,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   putServiceImpactsById(id: number, impact: Impact): Promise<Impact> {
     return this.request({
-      path: `/service/impacts/${id}`,
+      path: `/service/impacts/${integerPathParam('id', id)}`,
       method: 'put',
       data: impact,
     })
@@ -1563,7 +1563,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   patchServiceImpactsById(id: number, patchOperations: Array<PatchOperation>): Promise<Impact> {
     return this.request({
-      path: `/service/impacts/${id}`,
+      path: `/service/impacts/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1590,7 +1590,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardInfo> = {},
   ): Promise<BoardInfo> {
     return this.request({
-      path: `/service/info/boards/${id}`,
+      path: `/service/info/boards/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1627,7 +1627,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<BoardTypeInfo> = {},
   ): Promise<BoardTypeInfo> {
     return this.request({
-      path: `/service/info/boardtypes/${id}`,
+      path: `/service/info/boardtypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1666,7 +1666,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<KnowledgeBaseArticle> = {},
   ): Promise<KnowledgeBaseArticle> {
     return this.request({
-      path: `/service/knowledgeBaseArticles/${id}`,
+      path: `/service/knowledgeBaseArticles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1674,7 +1674,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceKnowledgeBaseArticlesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/knowledgeBaseArticles/${id}`,
+      path: `/service/knowledgeBaseArticles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1684,7 +1684,7 @@ export class ServiceAPI extends ManageBaseAPI {
     knowledgeBaseArticle: KnowledgeBaseArticle,
   ): Promise<KnowledgeBaseArticle> {
     return this.request({
-      path: `/service/knowledgeBaseArticles/${id}`,
+      path: `/service/knowledgeBaseArticles/${integerPathParam('id', id)}`,
       method: 'put',
       data: knowledgeBaseArticle,
     })
@@ -1695,7 +1695,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<KnowledgeBaseArticle> {
     return this.request({
-      path: `/service/knowledgeBaseArticles/${id}`,
+      path: `/service/knowledgeBaseArticles/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1734,7 +1734,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<KnowledgeBaseCategory> = {},
   ): Promise<KnowledgeBaseCategory> {
     return this.request({
-      path: `/service/knowledgeBaseCategories/${id}`,
+      path: `/service/knowledgeBaseCategories/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1742,7 +1742,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceKnowledgeBaseCategoriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/knowledgeBaseCategories/${id}`,
+      path: `/service/knowledgeBaseCategories/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1752,7 +1752,7 @@ export class ServiceAPI extends ManageBaseAPI {
     knowledgeBaseCategory: KnowledgeBaseCategory,
   ): Promise<KnowledgeBaseCategory> {
     return this.request({
-      path: `/service/knowledgeBaseCategories/${id}`,
+      path: `/service/knowledgeBaseCategories/${integerPathParam('id', id)}`,
       method: 'put',
       data: knowledgeBaseCategory,
     })
@@ -1763,7 +1763,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<KnowledgeBaseCategory> {
     return this.request({
-      path: `/service/knowledgeBaseCategories/${id}`,
+      path: `/service/knowledgeBaseCategories/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1802,7 +1802,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<KnowledgeBaseSettings> = {},
   ): Promise<KnowledgeBaseSettings> {
     return this.request({
-      path: `/service/knowledgebasesettings/${id}`,
+      path: `/service/knowledgebasesettings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1813,7 +1813,7 @@ export class ServiceAPI extends ManageBaseAPI {
     knowledgeBaseSettings: KnowledgeBaseSettings,
   ): Promise<KnowledgeBaseSettings> {
     return this.request({
-      path: `/service/knowledgebasesettings/${id}`,
+      path: `/service/knowledgebasesettings/${integerPathParam('id', id)}`,
       method: 'put',
       data: knowledgeBaseSettings,
     })
@@ -1824,7 +1824,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<KnowledgeBaseSettings> {
     return this.request({
-      path: `/service/knowledgebasesettings/${id}`,
+      path: `/service/knowledgebasesettings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1855,7 +1855,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<KnowledgeBaseSubCategory> = {},
   ): Promise<KnowledgeBaseSubCategory> {
     return this.request({
-      path: `/service/knowledgeBaseSubCategories/${id}`,
+      path: `/service/knowledgeBaseSubCategories/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1863,7 +1863,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceKnowledgeBaseSubCategoriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/knowledgeBaseSubCategories/${id}`,
+      path: `/service/knowledgeBaseSubCategories/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1873,7 +1873,7 @@ export class ServiceAPI extends ManageBaseAPI {
     knowledgeBaseSubCategory: KnowledgeBaseSubCategory,
   ): Promise<KnowledgeBaseSubCategory> {
     return this.request({
-      path: `/service/knowledgeBaseSubCategories/${id}`,
+      path: `/service/knowledgeBaseSubCategories/${integerPathParam('id', id)}`,
       method: 'put',
       data: knowledgeBaseSubCategory,
     })
@@ -1884,7 +1884,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<KnowledgeBaseSubCategory> {
     return this.request({
-      path: `/service/knowledgeBaseSubCategories/${id}`,
+      path: `/service/knowledgeBaseSubCategories/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1895,7 +1895,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/knowledgeBaseSubCategories/${id}/usages`,
+      path: `/service/knowledgeBaseSubCategories/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1906,7 +1906,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/knowledgeBaseSubCategories/${id}/usages/list`,
+      path: `/service/knowledgeBaseSubCategories/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1943,7 +1943,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceLocation> = {},
   ): Promise<ServiceLocation> {
     return this.request({
-      path: `/service/locations/${id}`,
+      path: `/service/locations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1951,14 +1951,14 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceLocationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/locations/${id}`,
+      path: `/service/locations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putServiceLocationsById(id: number, location: ServiceLocation): Promise<ServiceLocation> {
     return this.request({
-      path: `/service/locations/${id}`,
+      path: `/service/locations/${integerPathParam('id', id)}`,
       method: 'put',
       data: location,
     })
@@ -1969,7 +1969,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceLocation> {
     return this.request({
-      path: `/service/locations/${id}`,
+      path: `/service/locations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1980,7 +1980,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceLocationInfo> = {},
   ): Promise<ServiceLocationInfo> {
     return this.request({
-      path: `/service/locations/${id}/info`,
+      path: `/service/locations/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1991,7 +1991,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/locations/${id}/usages`,
+      path: `/service/locations/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2002,7 +2002,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/locations/${id}/usages/list`,
+      path: `/service/locations/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2052,7 +2052,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   getServicePrioritiesById(id: number, params: CommonParameters<Priority> = {}): Promise<Priority> {
     return this.request({
-      path: `/service/priorities/${id}`,
+      path: `/service/priorities/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2060,14 +2060,14 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServicePrioritiesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/priorities/${id}`,
+      path: `/service/priorities/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putServicePrioritiesById(id: number, priority: Priority): Promise<Priority> {
     return this.request({
-      path: `/service/priorities/${id}`,
+      path: `/service/priorities/${integerPathParam('id', id)}`,
       method: 'put',
       data: priority,
     })
@@ -2078,7 +2078,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Priority> {
     return this.request({
-      path: `/service/priorities/${id}`,
+      path: `/service/priorities/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2089,7 +2089,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<string> = {},
   ): Promise<OctetStreamResponse> {
     return this.request({
-      path: `/service/priorities/${id}/image`,
+      path: `/service/priorities/${integerPathParam('id', id)}/image`,
       method: 'get',
       responseType: 'arraybuffer',
       params,
@@ -2101,7 +2101,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/priorities/${id}/usages`,
+      path: `/service/priorities/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2112,7 +2112,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/priorities/${id}/usages/list`,
+      path: `/service/priorities/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2131,7 +2131,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<PriorityInfo> = {},
   ): Promise<PriorityInfo> {
     return this.request({
-      path: `/service/priority/${id}/info`,
+      path: `/service/priority/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2152,7 +2152,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<SchedulingMemberInfo> = {},
   ): Promise<SchedulingMemberInfo> {
     return this.request({
-      path: `/service/scheduling/members/${id}/info`,
+      path: `/service/scheduling/members/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2199,7 +2199,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceSignoff> = {},
   ): Promise<ServiceSignoff> {
     return this.request({
-      path: `/service/serviceSignoff/${id}`,
+      path: `/service/serviceSignoff/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2207,7 +2207,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceServiceSignoffById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/serviceSignoff/${id}`,
+      path: `/service/serviceSignoff/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2217,7 +2217,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceSignoff: ServiceSignoff,
   ): Promise<ServiceSignoff> {
     return this.request({
-      path: `/service/serviceSignoff/${id}`,
+      path: `/service/serviceSignoff/${integerPathParam('id', id)}`,
       method: 'put',
       data: serviceSignoff,
     })
@@ -2228,7 +2228,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceSignoff> {
     return this.request({
-      path: `/service/serviceSignoff/${id}`,
+      path: `/service/serviceSignoff/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2239,7 +2239,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceSignoffInfo> = {},
   ): Promise<ServiceSignoffInfo> {
     return this.request({
-      path: `/service/serviceSignoff/${id}/info`,
+      path: `/service/serviceSignoff/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2250,7 +2250,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/serviceSignoff/${id}/usages`,
+      path: `/service/serviceSignoff/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2261,7 +2261,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/serviceSignoff/${id}/usages/list`,
+      path: `/service/serviceSignoff/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2272,7 +2272,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceSignoffCustomField> = {},
   ): Promise<Array<ServiceSignoffCustomField>> {
     return this.request({
-      path: `/service/serviceSignoff/${parentId}/signoffcustomfields`,
+      path: `/service/serviceSignoff/${integerPathParam('parentId', parentId)}/signoffcustomfields`,
       method: 'get',
       params,
     })
@@ -2283,7 +2283,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceSignoff: ServiceSignoffCustomField,
   ): Promise<ServiceSignoffCustomField> {
     return this.request({
-      path: `/service/serviceSignoff/${parentId}/signoffcustomfields`,
+      path: `/service/serviceSignoff/${integerPathParam('parentId', parentId)}/signoffcustomfields`,
       method: 'post',
       data: serviceSignoff,
     })
@@ -2295,7 +2295,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceSignoffCustomField> = {},
   ): Promise<ServiceSignoffCustomField> {
     return this.request({
-      path: `/service/serviceSignoff/${parentId}/signoffcustomfields/${id}`,
+      path: `/service/serviceSignoff/${integerPathParam('parentId', parentId)}/signoffcustomfields/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2307,7 +2307,7 @@ export class ServiceAPI extends ManageBaseAPI {
     ServiceSignoffCustomField: ServiceSignoffCustomField,
   ): Promise<ServiceSignoffCustomField> {
     return this.request({
-      path: `/service/serviceSignoff/${parentId}/signoffcustomfields/${id}`,
+      path: `/service/serviceSignoff/${integerPathParam('parentId', parentId)}/signoffcustomfields/${integerPathParam('id', id)}`,
       method: 'put',
       data: ServiceSignoffCustomField,
     })
@@ -2318,7 +2318,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/serviceSignoff/${parentId}/signoffcustomfields/${id}`,
+      path: `/service/serviceSignoff/${integerPathParam('parentId', parentId)}/signoffcustomfields/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2329,7 +2329,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceSignoffCustomField> {
     return this.request({
-      path: `/service/serviceSignoff/${parentId}/signoffcustomfields/${id}`,
+      path: `/service/serviceSignoff/${integerPathParam('parentId', parentId)}/signoffcustomfields/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2340,7 +2340,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/serviceSignoff/${parentId}/signoffcustomfields/count`,
+      path: `/service/serviceSignoff/${integerPathParam('parentId', parentId)}/signoffcustomfields/count`,
       method: 'get',
       params,
     })
@@ -2382,7 +2382,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   getServiceSeveritiesById(id: number, params: CommonParameters<Severity> = {}): Promise<Severity> {
     return this.request({
-      path: `/service/severities/${id}`,
+      path: `/service/severities/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2390,7 +2390,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   putServiceSeveritiesById(id: number, severity: Severity): Promise<Severity> {
     return this.request({
-      path: `/service/severities/${id}`,
+      path: `/service/severities/${integerPathParam('id', id)}`,
       method: 'put',
       data: severity,
     })
@@ -2401,7 +2401,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Severity> {
     return this.request({
-      path: `/service/severities/${id}`,
+      path: `/service/severities/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2433,7 +2433,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   getServiceSLAsById(id: number, params: CommonParameters<SLA> = {}): Promise<SLA> {
     return this.request({
-      path: `/service/SLAs/${id}`,
+      path: `/service/SLAs/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2441,14 +2441,14 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceSLAsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/SLAs/${id}`,
+      path: `/service/SLAs/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putServiceSLAsById(id: number, sLA: SLA): Promise<SLA> {
     return this.request({
-      path: `/service/SLAs/${id}`,
+      path: `/service/SLAs/${integerPathParam('id', id)}`,
       method: 'put',
       data: sLA,
     })
@@ -2456,7 +2456,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   patchServiceSLAsById(id: number, patchOperations: Array<PatchOperation>): Promise<SLA> {
     return this.request({
-      path: `/service/SLAs/${id}`,
+      path: `/service/SLAs/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2464,7 +2464,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   getServiceSlasByIdInfo(id: number, params: CommonParameters<SLAInfo> = {}): Promise<SLAInfo> {
     return this.request({
-      path: `/service/slas/${id}/info`,
+      path: `/service/slas/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2475,7 +2475,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/SLAs/${id}/usages`,
+      path: `/service/SLAs/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2486,7 +2486,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/SLAs/${id}/usages/list`,
+      path: `/service/SLAs/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2497,7 +2497,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<SLAPriority> = {},
   ): Promise<Array<SLAPriority>> {
     return this.request({
-      path: `/service/SLAs/${parentId}/priorities`,
+      path: `/service/SLAs/${integerPathParam('parentId', parentId)}/priorities`,
       method: 'get',
       params,
     })
@@ -2508,7 +2508,7 @@ export class ServiceAPI extends ManageBaseAPI {
     sLAPriority: SLAPriority,
   ): Promise<SLAPriority> {
     return this.request({
-      path: `/service/SLAs/${parentId}/priorities`,
+      path: `/service/SLAs/${integerPathParam('parentId', parentId)}/priorities`,
       method: 'post',
       data: sLAPriority,
     })
@@ -2520,7 +2520,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<SLAPriority> = {},
   ): Promise<SLAPriority> {
     return this.request({
-      path: `/service/SLAs/${parentId}/priorities/${id}`,
+      path: `/service/SLAs/${integerPathParam('parentId', parentId)}/priorities/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2531,7 +2531,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/SLAs/${parentId}/priorities/${id}`,
+      path: `/service/SLAs/${integerPathParam('parentId', parentId)}/priorities/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2542,7 +2542,7 @@ export class ServiceAPI extends ManageBaseAPI {
     sLAPriority: SLAPriority,
   ): Promise<SLAPriority> {
     return this.request({
-      path: `/service/SLAs/${parentId}/priorities/${id}`,
+      path: `/service/SLAs/${integerPathParam('parentId', parentId)}/priorities/${integerPathParam('id', id)}`,
       method: 'put',
       data: sLAPriority,
     })
@@ -2554,7 +2554,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SLAPriority> {
     return this.request({
-      path: `/service/SLAs/${parentId}/priorities/${id}`,
+      path: `/service/SLAs/${integerPathParam('parentId', parentId)}/priorities/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2565,7 +2565,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/SLAs/${parentId}/priorities/count`,
+      path: `/service/SLAs/${integerPathParam('parentId', parentId)}/priorities/count`,
       method: 'get',
       params,
     })
@@ -2613,7 +2613,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   getServiceSourcesById(id: number, params: CommonParameters<Source> = {}): Promise<Source> {
     return this.request({
-      path: `/service/sources/${id}`,
+      path: `/service/sources/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2621,14 +2621,14 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceSourcesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/sources/${id}`,
+      path: `/service/sources/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putServiceSourcesById(id: number, source: Source): Promise<Source> {
     return this.request({
-      path: `/service/sources/${id}`,
+      path: `/service/sources/${integerPathParam('id', id)}`,
       method: 'put',
       data: source,
     })
@@ -2636,7 +2636,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   patchServiceSourcesById(id: number, patchOperations: Array<PatchOperation>): Promise<Source> {
     return this.request({
-      path: `/service/sources/${id}`,
+      path: `/service/sources/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2647,7 +2647,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<SourceInfo> = {},
   ): Promise<SourceInfo> {
     return this.request({
-      path: `/service/sources/${id}/info`,
+      path: `/service/sources/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2658,7 +2658,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/sources/${id}/usages`,
+      path: `/service/sources/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2669,7 +2669,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/sources/${id}/usages/list`,
+      path: `/service/sources/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2721,7 +2721,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<SurveyOption> = {},
   ): Promise<Array<SurveyOption>> {
     return this.request({
-      path: `/service/surveys/${grandparentId}/questions/${parentId}/options`,
+      path: `/service/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/options`,
       method: 'get',
       params,
     })
@@ -2733,7 +2733,7 @@ export class ServiceAPI extends ManageBaseAPI {
     surveyOption: SurveyOption,
   ): Promise<SurveyOption> {
     return this.request({
-      path: `/service/surveys/${grandparentId}/questions/${parentId}/options`,
+      path: `/service/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/options`,
       method: 'post',
       data: surveyOption,
     })
@@ -2746,7 +2746,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<SurveyOption> = {},
   ): Promise<SurveyOption> {
     return this.request({
-      path: `/service/surveys/${grandparentId}/questions/${parentId}/options/${id}`,
+      path: `/service/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/options/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2758,7 +2758,7 @@ export class ServiceAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/surveys/${grandparentId}/questions/${parentId}/options/${id}`,
+      path: `/service/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/options/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2770,7 +2770,7 @@ export class ServiceAPI extends ManageBaseAPI {
     surveyOption: SurveyOption,
   ): Promise<SurveyOption> {
     return this.request({
-      path: `/service/surveys/${grandparentId}/questions/${parentId}/options/${id}`,
+      path: `/service/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/options/${integerPathParam('id', id)}`,
       method: 'put',
       data: surveyOption,
     })
@@ -2783,7 +2783,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SurveyOption> {
     return this.request({
-      path: `/service/surveys/${grandparentId}/questions/${parentId}/options/${id}`,
+      path: `/service/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/options/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2795,7 +2795,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/surveys/${grandparentId}/questions/${parentId}/options/count`,
+      path: `/service/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/options/count`,
       method: 'get',
       params,
     })
@@ -2806,7 +2806,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceSurvey> = {},
   ): Promise<ServiceSurvey> {
     return this.request({
-      path: `/service/surveys/${id}`,
+      path: `/service/surveys/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2814,14 +2814,14 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceSurveysById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/surveys/${id}`,
+      path: `/service/surveys/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putServiceSurveysById(id: number, survey: ServiceSurvey): Promise<ServiceSurvey> {
     return this.request({
-      path: `/service/surveys/${id}`,
+      path: `/service/surveys/${integerPathParam('id', id)}`,
       method: 'put',
       data: survey,
     })
@@ -2832,7 +2832,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceSurvey> {
     return this.request({
-      path: `/service/surveys/${id}`,
+      path: `/service/surveys/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2840,7 +2840,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   postServiceSurveysByIdCopy(id: number): Promise<ServiceSurvey> {
     return this.request({
-      path: `/service/surveys/${id}/copy`,
+      path: `/service/surveys/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -2850,7 +2850,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/surveys/${id}/usages`,
+      path: `/service/surveys/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2861,7 +2861,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/service/surveys/${id}/usages/list`,
+      path: `/service/surveys/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2872,7 +2872,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceSurveyQuestion> = {},
   ): Promise<Array<ServiceSurveyQuestion>> {
     return this.request({
-      path: `/service/surveys/${parentId}/questions`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/questions`,
       method: 'get',
       params,
     })
@@ -2883,7 +2883,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceSurveyQuestion: ServiceSurveyQuestion,
   ): Promise<ServiceSurveyQuestion> {
     return this.request({
-      path: `/service/surveys/${parentId}/questions`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/questions`,
       method: 'post',
       data: serviceSurveyQuestion,
     })
@@ -2895,7 +2895,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceSurveyQuestion> = {},
   ): Promise<ServiceSurveyQuestion> {
     return this.request({
-      path: `/service/surveys/${parentId}/questions/${id}`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2906,7 +2906,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/surveys/${parentId}/questions/${id}`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2917,7 +2917,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceSurveyQuestion: ServiceSurveyQuestion,
   ): Promise<ServiceSurveyQuestion> {
     return this.request({
-      path: `/service/surveys/${parentId}/questions/${id}`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'put',
       data: serviceSurveyQuestion,
     })
@@ -2929,7 +2929,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceSurveyQuestion> {
     return this.request({
-      path: `/service/surveys/${parentId}/questions/${id}`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2940,7 +2940,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<ServiceSurveyQuestion> {
     return this.request({
-      path: `/service/surveys/${parentId}/questions/${id}/copy`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -2950,7 +2950,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/surveys/${parentId}/questions/count`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/questions/count`,
       method: 'get',
       params,
     })
@@ -2961,7 +2961,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<SurveyResult> = {},
   ): Promise<Array<SurveyResult>> {
     return this.request({
-      path: `/service/surveys/${parentId}/results`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/results`,
       method: 'get',
       params,
     })
@@ -2972,7 +2972,7 @@ export class ServiceAPI extends ManageBaseAPI {
     surveyResult: SurveyResult,
   ): Promise<SurveyResult> {
     return this.request({
-      path: `/service/surveys/${parentId}/results`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/results`,
       method: 'post',
       data: surveyResult,
     })
@@ -2984,7 +2984,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<SurveyResult> = {},
   ): Promise<SurveyResult> {
     return this.request({
-      path: `/service/surveys/${parentId}/results/${id}`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/results/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2995,7 +2995,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/surveys/${parentId}/results/${id}`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/results/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3006,7 +3006,7 @@ export class ServiceAPI extends ManageBaseAPI {
     surveyResult: SurveyResult,
   ): Promise<SurveyResult> {
     return this.request({
-      path: `/service/surveys/${parentId}/results/${id}`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/results/${integerPathParam('id', id)}`,
       method: 'put',
       data: surveyResult,
     })
@@ -3018,7 +3018,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SurveyResult> {
     return this.request({
-      path: `/service/surveys/${parentId}/results/${id}`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/results/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3029,7 +3029,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/surveys/${parentId}/results/count`,
+      path: `/service/surveys/${integerPathParam('parentId', parentId)}/results/count`,
       method: 'get',
       params,
     })
@@ -3064,7 +3064,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTeam> = {},
   ): Promise<ServiceTeam> {
     return this.request({
-      path: `/service/teams/${id}`,
+      path: `/service/teams/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3101,7 +3101,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTemplate> = {},
   ): Promise<ServiceTemplate> {
     return this.request({
-      path: `/service/templates/${id}`,
+      path: `/service/templates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3109,7 +3109,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   putServiceTemplatesById(id: number, ServiceTemplate: ServiceTemplate): Promise<ServiceTemplate> {
     return this.request({
-      path: `/service/templates/${id}`,
+      path: `/service/templates/${integerPathParam('id', id)}`,
       method: 'put',
       data: ServiceTemplate,
     })
@@ -3120,7 +3120,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceTemplate> {
     return this.request({
-      path: `/service/templates/${id}`,
+      path: `/service/templates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3128,7 +3128,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceTemplatesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/templates/${id}`,
+      path: `/service/templates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3138,7 +3138,7 @@ export class ServiceAPI extends ManageBaseAPI {
     templateGenerate: TemplateGenerate,
   ): Promise<TemplateGeneratedCountsModel> {
     return this.request({
-      path: `/service/templates/${id}/generate`,
+      path: `/service/templates/${integerPathParam('id', id)}/generate`,
       method: 'post',
       data: templateGenerate,
     })
@@ -3149,7 +3149,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTemplateInfo> = {},
   ): Promise<ServiceTemplateInfo> {
     return this.request({
-      path: `/service/templates/${id}/info`,
+      path: `/service/templates/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3160,7 +3160,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTemplateResource> = {},
   ): Promise<Array<ServiceTemplateResource>> {
     return this.request({
-      path: `/service/templates/${parentId}/resources`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/resources`,
       method: 'get',
       params,
     })
@@ -3171,7 +3171,7 @@ export class ServiceAPI extends ManageBaseAPI {
     ServiceTemplateResource: ServiceTemplateResource,
   ): Promise<ServiceTemplateResource> {
     return this.request({
-      path: `/service/templates/${parentId}/resources`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/resources`,
       method: 'post',
       data: ServiceTemplateResource,
     })
@@ -3183,7 +3183,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTemplateResource> = {},
   ): Promise<ServiceTemplateResource> {
     return this.request({
-      path: `/service/templates/${parentId}/resources/${id}`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/resources/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3195,7 +3195,7 @@ export class ServiceAPI extends ManageBaseAPI {
     ServiceTemplateResource: ServiceTemplateResource,
   ): Promise<ServiceTemplateResource> {
     return this.request({
-      path: `/service/templates/${parentId}/resources/${id}`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/resources/${integerPathParam('id', id)}`,
       method: 'put',
       data: ServiceTemplateResource,
     })
@@ -3207,7 +3207,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceTemplateResource> {
     return this.request({
-      path: `/service/templates/${parentId}/resources/${id}`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/resources/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3218,7 +3218,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/templates/${parentId}/resources/count`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/resources/count`,
       method: 'get',
       params,
     })
@@ -3229,7 +3229,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTemplateTask> = {},
   ): Promise<Array<ServiceTemplateTask>> {
     return this.request({
-      path: `/service/templates/${parentId}/tasks`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/tasks`,
       method: 'get',
       params,
     })
@@ -3240,7 +3240,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceTemplateTask: ServiceTemplateTask,
   ): Promise<ServiceTemplateTask> {
     return this.request({
-      path: `/service/templates/${parentId}/tasks`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/tasks`,
       method: 'post',
       data: serviceTemplateTask,
     })
@@ -3252,7 +3252,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTemplateTask> = {},
   ): Promise<ServiceTemplateTask> {
     return this.request({
-      path: `/service/templates/${parentId}/tasks/${id}`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3263,7 +3263,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/templates/${parentId}/tasks/${id}`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3274,7 +3274,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceTemplateTask: ServiceTemplateTask,
   ): Promise<ServiceTemplateTask> {
     return this.request({
-      path: `/service/templates/${parentId}/tasks/${id}`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'put',
       data: serviceTemplateTask,
     })
@@ -3286,7 +3286,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceTemplateTask> {
     return this.request({
-      path: `/service/templates/${parentId}/tasks/${id}`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3297,7 +3297,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/templates/${parentId}/tasks/count`,
+      path: `/service/templates/${integerPathParam('parentId', parentId)}/tasks/count`,
       method: 'get',
       params,
     })
@@ -3352,7 +3352,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTicketLink> = {},
   ): Promise<ServiceTicketLink> {
     return this.request({
-      path: `/service/ticketLinks/${id}`,
+      path: `/service/ticketLinks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3360,7 +3360,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceTicketLinksById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/ticketLinks/${id}`,
+      path: `/service/ticketLinks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3370,7 +3370,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceTicketLink: ServiceTicketLink,
   ): Promise<ServiceTicketLink> {
     return this.request({
-      path: `/service/ticketLinks/${id}`,
+      path: `/service/ticketLinks/${integerPathParam('id', id)}`,
       method: 'put',
       data: serviceTicketLink,
     })
@@ -3381,7 +3381,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceTicketLink> {
     return this.request({
-      path: `/service/ticketLinks/${id}`,
+      path: `/service/ticketLinks/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3392,7 +3392,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTicketLinkInfo> = {},
   ): Promise<ServiceTicketLinkInfo> {
     return this.request({
-      path: `/service/ticketLinks/${id}/info`,
+      path: `/service/ticketLinks/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3442,7 +3442,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   getServiceTicketsById(id: number, params: CommonParameters<Ticket> = {}): Promise<Ticket> {
     return this.request({
-      path: `/service/tickets/${id}`,
+      path: `/service/tickets/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3450,14 +3450,14 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceTicketsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/tickets/${id}`,
+      path: `/service/tickets/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putServiceTicketsById(id: number, ticket: Ticket): Promise<Ticket> {
     return this.request({
-      path: `/service/tickets/${id}`,
+      path: `/service/tickets/${integerPathParam('id', id)}`,
       method: 'put',
       data: ticket,
     })
@@ -3465,7 +3465,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   patchServiceTicketsById(id: number, patchOperations: Array<PatchOperation>): Promise<Ticket> {
     return this.request({
-      path: `/service/tickets/${id}`,
+      path: `/service/tickets/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3473,7 +3473,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   postServiceTicketsByIdCopy(id: number): Promise<Ticket> {
     return this.request({
-      path: `/service/tickets/${id}/copy`,
+      path: `/service/tickets/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -3483,7 +3483,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<TicketFinance> = {},
   ): Promise<TicketFinance> {
     return this.request({
-      path: `/service/tickets/${id}/finance`,
+      path: `/service/tickets/${integerPathParam('id', id)}/finance`,
       method: 'get',
       params,
     })
@@ -3494,7 +3494,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<TicketInfo> = {},
   ): Promise<TicketInfo> {
     return this.request({
-      path: `/service/tickets/${id}/info`,
+      path: `/service/tickets/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3505,7 +3505,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ActivityReference> = {},
   ): Promise<Array<ActivityReference>> {
     return this.request({
-      path: `/service/tickets/${parentId}/activities`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/activities`,
       method: 'get',
       params,
     })
@@ -3516,7 +3516,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/tickets/${parentId}/activities/count`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/activities/count`,
       method: 'get',
       params,
     })
@@ -3527,7 +3527,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTicketNote> = {},
   ): Promise<Array<ServiceTicketNote>> {
     return this.request({
-      path: `/service/tickets/${parentId}/allNotes`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/allNotes`,
       method: 'get',
       params,
     })
@@ -3538,7 +3538,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/tickets/${parentId}/allNotes/count`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/allNotes/count`,
       method: 'get',
       params,
     })
@@ -3549,7 +3549,7 @@ export class ServiceAPI extends ManageBaseAPI {
     bundle: TicketBundle,
   ): Promise<SuccessResponse> {
     return this.request({
-      path: `/service/tickets/${parentId}/attachChildren`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/attachChildren`,
       method: 'post',
       data: bundle,
     })
@@ -3560,7 +3560,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationReference> = {},
   ): Promise<Array<ConfigurationReference>> {
     return this.request({
-      path: `/service/tickets/${parentId}/configurations`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/configurations`,
       method: 'get',
       params,
     })
@@ -3571,7 +3571,7 @@ export class ServiceAPI extends ManageBaseAPI {
     configuration: ConfigurationReference,
   ): Promise<ConfigurationReference> {
     return this.request({
-      path: `/service/tickets/${parentId}/configurations`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/configurations`,
       method: 'post',
       data: configuration,
     })
@@ -3583,7 +3583,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ConfigurationReference> = {},
   ): Promise<ConfigurationReference> {
     return this.request({
-      path: `/service/tickets/${parentId}/configurations/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/configurations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3594,7 +3594,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/tickets/${parentId}/configurations/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/configurations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3604,7 +3604,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/tickets/${parentId}/configurations/count`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/configurations/count`,
       method: 'get',
       params,
     })
@@ -3615,7 +3615,7 @@ export class ServiceAPI extends ManageBaseAPI {
     conversion: ConvertToProject,
   ): Promise<SuccessResponse> {
     return this.request({
-      path: `/service/tickets/${parentId}/convert`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/convert`,
       method: 'post',
       data: conversion,
     })
@@ -3626,7 +3626,7 @@ export class ServiceAPI extends ManageBaseAPI {
     detach: TicketBundle,
   ): Promise<SuccessResponse> {
     return this.request({
-      path: `/service/tickets/${parentId}/detachChildren`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/detachChildren`,
       method: 'post',
       data: detach,
     })
@@ -3637,7 +3637,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<DocumentReference> = {},
   ): Promise<Array<DocumentReference>> {
     return this.request({
-      path: `/service/tickets/${parentId}/documents`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/documents`,
       method: 'get',
       params,
     })
@@ -3648,7 +3648,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/tickets/${parentId}/documents/count`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/documents/count`,
       method: 'get',
       params,
     })
@@ -3659,7 +3659,7 @@ export class ServiceAPI extends ManageBaseAPI {
     merge: TicketMerge,
   ): Promise<SuccessResponse> {
     return this.request({
-      path: `/service/tickets/${parentId}/merge`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/merge`,
       method: 'post',
       data: merge,
     })
@@ -3670,7 +3670,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceNote> = {},
   ): Promise<Array<ServiceNote>> {
     return this.request({
-      path: `/service/tickets/${parentId}/notes`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/notes`,
       method: 'get',
       params,
     })
@@ -3681,7 +3681,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceNote: ServiceNote,
   ): Promise<ServiceNote> {
     return this.request({
-      path: `/service/tickets/${parentId}/notes`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/notes`,
       method: 'post',
       data: serviceNote,
     })
@@ -3693,7 +3693,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceNote> = {},
   ): Promise<ServiceNote> {
     return this.request({
-      path: `/service/tickets/${parentId}/notes/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3704,7 +3704,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/tickets/${parentId}/notes/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3715,7 +3715,7 @@ export class ServiceAPI extends ManageBaseAPI {
     serviceNote: ServiceNote,
   ): Promise<ServiceNote> {
     return this.request({
-      path: `/service/tickets/${parentId}/notes/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'put',
       data: serviceNote,
     })
@@ -3727,7 +3727,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceNote> {
     return this.request({
-      path: `/service/tickets/${parentId}/notes/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3738,7 +3738,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/tickets/${parentId}/notes/count`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/notes/count`,
       method: 'get',
       params,
     })
@@ -3749,7 +3749,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ProductReference> = {},
   ): Promise<Array<ProductReference>> {
     return this.request({
-      path: `/service/tickets/${parentId}/products`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/products`,
       method: 'get',
       params,
     })
@@ -3760,7 +3760,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/tickets/${parentId}/products/count`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/products/count`,
       method: 'get',
       params,
     })
@@ -3771,7 +3771,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleEntryReference> = {},
   ): Promise<Array<ScheduleEntryReference>> {
     return this.request({
-      path: `/service/tickets/${parentId}/scheduleentries`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/scheduleentries`,
       method: 'get',
       params,
     })
@@ -3782,7 +3782,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/tickets/${parentId}/scheduleentries/count`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/scheduleentries/count`,
       method: 'get',
       params,
     })
@@ -3793,7 +3793,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTask> = {},
   ): Promise<Array<ServiceTask>> {
     return this.request({
-      path: `/service/tickets/${parentId}/tasks`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/tasks`,
       method: 'get',
       params,
     })
@@ -3801,7 +3801,7 @@ export class ServiceAPI extends ManageBaseAPI {
 
   postServiceTicketsByParentIdTasks(parentId: number, task: ServiceTask): Promise<ServiceTask> {
     return this.request({
-      path: `/service/tickets/${parentId}/tasks`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/tasks`,
       method: 'post',
       data: task,
     })
@@ -3813,7 +3813,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceTask> = {},
   ): Promise<ServiceTask> {
     return this.request({
-      path: `/service/tickets/${parentId}/tasks/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3824,7 +3824,7 @@ export class ServiceAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/tickets/${parentId}/tasks/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3835,7 +3835,7 @@ export class ServiceAPI extends ManageBaseAPI {
     task: ServiceTask,
   ): Promise<ServiceTask> {
     return this.request({
-      path: `/service/tickets/${parentId}/tasks/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'put',
       data: task,
     })
@@ -3847,7 +3847,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ServiceTask> {
     return this.request({
-      path: `/service/tickets/${parentId}/tasks/${id}`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/tasks/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3858,7 +3858,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/tickets/${parentId}/tasks/count`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/tasks/count`,
       method: 'get',
       params,
     })
@@ -3869,7 +3869,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<TimeEntryReference> = {},
   ): Promise<Array<TimeEntryReference>> {
     return this.request({
-      path: `/service/tickets/${parentId}/timeentries`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/timeentries`,
       method: 'get',
       params,
     })
@@ -3880,7 +3880,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/service/tickets/${parentId}/timeentries/count`,
+      path: `/service/tickets/${integerPathParam('parentId', parentId)}/timeentries/count`,
       method: 'get',
       params,
     })
@@ -3901,7 +3901,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<TicketContactAuthentication> = {},
   ): Promise<TicketContactAuthentication> {
     return this.request({
-      path: `/service/tickets/authstatus/${id}`,
+      path: `/service/tickets/authstatus/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3997,7 +3997,7 @@ export class ServiceAPI extends ManageBaseAPI {
     params: CommonParameters<TicketSync> = {},
   ): Promise<TicketSync> {
     return this.request({
-      path: `/service/ticketSyncs/${id}`,
+      path: `/service/ticketSyncs/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4005,14 +4005,14 @@ export class ServiceAPI extends ManageBaseAPI {
 
   deleteServiceTicketSyncsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/service/ticketSyncs/${id}`,
+      path: `/service/ticketSyncs/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putServiceTicketSyncsById(id: number, ticketSync: TicketSync): Promise<TicketSync> {
     return this.request({
-      path: `/service/ticketSyncs/${id}`,
+      path: `/service/ticketSyncs/${integerPathParam('id', id)}`,
       method: 'put',
       data: ticketSync,
     })
@@ -4023,7 +4023,7 @@ export class ServiceAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TicketSync> {
     return this.request({
-      path: `/service/ticketSyncs/${id}`,
+      path: `/service/ticketSyncs/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })

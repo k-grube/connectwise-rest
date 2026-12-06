@@ -33,6 +33,59 @@ export function toFormData(input: Record<string, unknown>): FormData {
 }
 
 /**
+ * Format an integer path argument of a generated endpoint method. Untyped
+ * callers may pass the integer as a bigint or a string of decimal digits.
+ * @internal
+ */
+export function integerPathParam(name: string, value: unknown): string {
+  if (
+    (typeof value === 'number' && Number.isSafeInteger(value)) ||
+    typeof value === 'bigint' ||
+    (typeof value === 'string' && /^[-+]?\d+$/.test(value))
+  ) {
+    return String(value)
+  }
+  throw new TypeError(`Path parameter ${name} must be an integer.`)
+}
+
+/**
+ * Format a string path argument of a generated endpoint method: the caller
+ * passes the identifier itself, which is percent-encoded so that it stays one
+ * segment. A value the encoding cannot keep apart from the path is refused:
+ * one containing a separator or a control character, or made only of dots,
+ * whitespace and plus signs, which the URL parser or server may resolve or
+ * trim away, also once Unicode normalisation folds look-alikes to ASCII. A
+ * percent sign is refused too, so every escape on the wire is the library's
+ * own and decoding the path once more, as a server might, changes nothing.
+ * @internal
+ */
+export function stringPathParam(name: string, value: unknown): string {
+  // Coerced as the template literal it replaces did, which refuses a symbol.
+  const segment = `${value}`
+  // Normalised one character at a time, which takes linear time, where the
+  // whole value can take quadratic time to reorder long runs of combining
+  // marks. The characters checked for neither compose nor reorder, so this
+  // finds what normalising the whole value would. A surrogate code point is
+  // half of a pair split apart, which has no encoding.
+  let refused = false
+  let blank = true
+  let blankFolded = true
+  for (const char of segment) {
+    const folded = char.normalize('NFKC')
+    if (/[/\\%\p{Cc}\p{Cs}]/u.test(char + folded)) {
+      refused = true
+      break
+    }
+    blank &&= /^[.\s+]$/u.test(char)
+    blankFolded &&= /^[.\s+]*$/u.test(folded)
+  }
+  if (!refused && !blank && !blankFolded) {
+    return encodeURIComponent(segment)
+  }
+  throw new TypeError(`Path parameter ${name} must be a single path segment, passed unencoded.`)
+}
+
+/**
  * Base class for generated Automate API sections. Holds a shared `Automate`
  * client reference so every sub-API uses the same axios instance and auth state.
  * @public

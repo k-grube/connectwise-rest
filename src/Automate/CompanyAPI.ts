@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 import { NoContentResponse } from '../types'
@@ -51,7 +51,7 @@ export class CompanyAPI extends AutomateBaseAPI {
 
   getClient(clientId: number, params: CommonParameters = {}): Promise<LabTechModelsClient> {
     return this.request({
-      path: `/api/v1/Clients/${clientId}`,
+      path: `/api/v1/Clients/${integerPathParam('clientId', clientId)}`,
       method: 'get',
       params,
     })
@@ -59,7 +59,7 @@ export class CompanyAPI extends AutomateBaseAPI {
 
   putClient(clientId: number, Client: LabTechModelsClient): Promise<LabTechModelsClient> {
     return this.request({
-      path: `/api/v1/Clients/${clientId}`,
+      path: `/api/v1/Clients/${integerPathParam('clientId', clientId)}`,
       method: 'put',
       data: Client,
     })
@@ -67,7 +67,7 @@ export class CompanyAPI extends AutomateBaseAPI {
 
   deleteClient(clientId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Clients/${clientId}`,
+      path: `/api/v1/Clients/${integerPathParam('clientId', clientId)}`,
       method: 'delete',
     })
   }
@@ -77,7 +77,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<LabTechModelsClient> {
     return this.request({
-      path: `/api/v1/Clients/${clientId}`,
+      path: `/api/v1/Clients/${integerPathParam('clientId', clientId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -88,7 +88,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsDocument>> {
     return this.request({
-      path: `/api/v1/clients/${clientId}/documents`,
+      path: `/api/v1/clients/${integerPathParam('clientId', clientId)}/documents`,
       method: 'get',
       params,
     })
@@ -99,7 +99,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<AutomateApiDomainContractsExtraFieldsExtraField>> {
     return this.request({
-      path: `/api/v1/Clients/${clientId}/ExtraFields`,
+      path: `/api/v1/Clients/${integerPathParam('clientId', clientId)}/ExtraFields`,
       method: 'get',
       params,
     })
@@ -110,7 +110,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsManagedLicense>> {
     return this.request({
-      path: `/api/v1/clients/${clientId}/licenses`,
+      path: `/api/v1/clients/${integerPathParam('clientId', clientId)}/licenses`,
       method: 'get',
       params,
     })
@@ -121,7 +121,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     ManagedLicense: LabTechModelsManagedLicense,
   ): Promise<LabTechModelsManagedLicense> {
     return this.request({
-      path: `/api/v1/clients/${clientId}/licenses`,
+      path: `/api/v1/clients/${integerPathParam('clientId', clientId)}/licenses`,
       method: 'post',
       data: ManagedLicense,
     })
@@ -133,7 +133,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<string>> {
     return this.request({
-      path: `/api/v1/clients/${clientId}/permissions/${userClassId}`,
+      path: `/api/v1/clients/${integerPathParam('clientId', clientId)}/permissions/${integerPathParam('userClassId', userClassId)}`,
       method: 'get',
       params,
     })
@@ -145,7 +145,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     PutUserClassPermissionsPermissions: ClientPermissions_PutUserClassPermissionsPermissions,
   ): Promise<Array<string>> {
     return this.request({
-      path: `/api/v1/clients/${clientId}/permissions/${userClassId}`,
+      path: `/api/v1/clients/${integerPathParam('clientId', clientId)}/permissions/${integerPathParam('userClassId', userClassId)}`,
       method: 'put',
       data: PutUserClassPermissionsPermissions,
     })
@@ -157,7 +157,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     PutUserClassPermissionsPermissions: ClientPermissions_PutUserClassPermissionsPermissions,
   ): Promise<Array<string>> {
     return this.request({
-      path: `/api/v1/clients/${clientId}/permissions/${userClassId}`,
+      path: `/api/v1/clients/${integerPathParam('clientId', clientId)}/permissions/${integerPathParam('userClassId', userClassId)}`,
       method: 'post',
       data: PutUserClassPermissionsPermissions,
     })
@@ -165,7 +165,7 @@ export class CompanyAPI extends AutomateBaseAPI {
 
   deleteUserClassPermissions(clientId: number, userClassId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/clients/${clientId}/permissions/${userClassId}`,
+      path: `/api/v1/clients/${integerPathParam('clientId', clientId)}/permissions/${integerPathParam('userClassId', userClassId)}`,
       method: 'delete',
     })
   }
@@ -175,7 +175,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsProductKey>> {
     return this.request({
-      path: `/api/v1/clients/${clientId}/productkeys`,
+      path: `/api/v1/clients/${integerPathParam('clientId', clientId)}/productkeys`,
       method: 'get',
       params,
     })
@@ -186,7 +186,7 @@ export class CompanyAPI extends AutomateBaseAPI {
     ProductKey: LabTechModelsProductKey,
   ): Promise<LabTechModelsProductKey> {
     return this.request({
-      path: `/api/v1/clients/${clientId}/productkeys`,
+      path: `/api/v1/clients/${integerPathParam('clientId', clientId)}/productkeys`,
       method: 'post',
       data: ProductKey,
     })

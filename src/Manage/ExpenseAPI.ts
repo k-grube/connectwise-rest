@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse } from '../types'
@@ -55,7 +55,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<Classification> = {},
   ): Promise<Classification> {
     return this.request({
-      path: `/expense/classifications/${id}`,
+      path: `/expense/classifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -90,7 +90,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseEntry> = {},
   ): Promise<ExpenseEntry> {
     return this.request({
-      path: `/expense/entries/${id}`,
+      path: `/expense/entries/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -98,14 +98,14 @@ export class ExpenseAPI extends ManageBaseAPI {
 
   deleteExpenseEntriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/expense/entries/${id}`,
+      path: `/expense/entries/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putExpenseEntriesById(id: number, expenseEntry: ExpenseEntry): Promise<ExpenseEntry> {
     return this.request({
-      path: `/expense/entries/${id}`,
+      path: `/expense/entries/${integerPathParam('id', id)}`,
       method: 'put',
       data: expenseEntry,
     })
@@ -116,7 +116,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ExpenseEntry> {
     return this.request({
-      path: `/expense/entries/${id}`,
+      path: `/expense/entries/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -127,7 +127,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseEntryAudit> = {},
   ): Promise<Array<ExpenseEntryAudit>> {
     return this.request({
-      path: `/expense/entries/${parentId}/audits`,
+      path: `/expense/entries/${integerPathParam('parentId', parentId)}/audits`,
       method: 'get',
       params,
     })
@@ -139,7 +139,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseEntryAudit> = {},
   ): Promise<ExpenseEntryAudit> {
     return this.request({
-      path: `/expense/entries/${parentId}/audits/${id}`,
+      path: `/expense/entries/${integerPathParam('parentId', parentId)}/audits/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -150,7 +150,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/expense/entries/${parentId}/audits/count`,
+      path: `/expense/entries/${integerPathParam('parentId', parentId)}/audits/count`,
       method: 'get',
       params,
     })
@@ -179,7 +179,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseTaxTypeInfo> = {},
   ): Promise<ExpenseTaxTypeInfo> {
     return this.request({
-      path: `/expense/info/taxTypes/${id}`,
+      path: `/expense/info/taxTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -214,7 +214,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<PaymentType> = {},
   ): Promise<PaymentType> {
     return this.request({
-      path: `/expense/paymentTypes/${id}`,
+      path: `/expense/paymentTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -222,14 +222,14 @@ export class ExpenseAPI extends ManageBaseAPI {
 
   deleteExpensePaymentTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/expense/paymentTypes/${id}`,
+      path: `/expense/paymentTypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putExpensePaymentTypesById(id: number, paymentType: PaymentType): Promise<PaymentType> {
     return this.request({
-      path: `/expense/paymentTypes/${id}`,
+      path: `/expense/paymentTypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: paymentType,
     })
@@ -240,7 +240,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PaymentType> {
     return this.request({
-      path: `/expense/paymentTypes/${id}`,
+      path: `/expense/paymentTypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -251,7 +251,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<PaymentTypeInfo> = {},
   ): Promise<PaymentTypeInfo> {
     return this.request({
-      path: `/expense/paymentTypes/${id}/info`,
+      path: `/expense/paymentTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -288,7 +288,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseReport> = {},
   ): Promise<ExpenseReport> {
     return this.request({
-      path: `/expense/reports/${id}`,
+      path: `/expense/reports/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -299,7 +299,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     reportId: ExpenseReportTierUpdate,
   ): Promise<SuccessResponse> {
     return this.request({
-      path: `/expense/reports/${id}/approve`,
+      path: `/expense/reports/${integerPathParam('id', id)}/approve`,
       method: 'post',
       data: reportId,
     })
@@ -311,7 +311,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseReportAttachment> = {},
   ): Promise<Array<ExpenseReportAttachment>> {
     return this.request({
-      path: `/expense/reports/${id}/attachments/${memberRecId}`,
+      path: `/expense/reports/${integerPathParam('id', id)}/attachments/${integerPathParam('memberRecId', memberRecId)}`,
       method: 'get',
       params,
     })
@@ -319,21 +319,21 @@ export class ExpenseAPI extends ManageBaseAPI {
 
   postExpenseReportsByIdReject(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/expense/reports/${id}/reject`,
+      path: `/expense/reports/${integerPathParam('id', id)}/reject`,
       method: 'post',
     })
   }
 
   postExpenseReportsByIdReverse(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/expense/reports/${id}/reverse`,
+      path: `/expense/reports/${integerPathParam('id', id)}/reverse`,
       method: 'post',
     })
   }
 
   postExpenseReportsByIdSubmit(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/expense/reports/${id}/submit`,
+      path: `/expense/reports/${integerPathParam('id', id)}/submit`,
       method: 'post',
     })
   }
@@ -343,7 +343,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseReportAudit> = {},
   ): Promise<Array<ExpenseReportAudit>> {
     return this.request({
-      path: `/expense/reports/${parentId}/audits`,
+      path: `/expense/reports/${integerPathParam('parentId', parentId)}/audits`,
       method: 'get',
       params,
     })
@@ -355,7 +355,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseReportAudit> = {},
   ): Promise<ExpenseReportAudit> {
     return this.request({
-      path: `/expense/reports/${parentId}/audits/${id}`,
+      path: `/expense/reports/${integerPathParam('parentId', parentId)}/audits/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -366,7 +366,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/expense/reports/${parentId}/audits/count`,
+      path: `/expense/reports/${integerPathParam('parentId', parentId)}/audits/count`,
       method: 'get',
       params,
     })
@@ -401,7 +401,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseType> = {},
   ): Promise<ExpenseType> {
     return this.request({
-      path: `/expense/types/${id}`,
+      path: `/expense/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -409,14 +409,14 @@ export class ExpenseAPI extends ManageBaseAPI {
 
   deleteExpenseTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/expense/types/${id}`,
+      path: `/expense/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putExpenseTypesById(id: number, expenseType: ExpenseType): Promise<ExpenseType> {
     return this.request({
-      path: `/expense/types/${id}`,
+      path: `/expense/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: expenseType,
     })
@@ -424,7 +424,7 @@ export class ExpenseAPI extends ManageBaseAPI {
 
   patchExpenseTypesById(id: number, patchOperations: Array<PatchOperation>): Promise<ExpenseType> {
     return this.request({
-      path: `/expense/types/${id}`,
+      path: `/expense/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -435,7 +435,7 @@ export class ExpenseAPI extends ManageBaseAPI {
     params: CommonParameters<ExpenseTypeInfo> = {},
   ): Promise<ExpenseTypeInfo> {
     return this.request({
-      path: `/expense/types/${id}/info`,
+      path: `/expense/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })

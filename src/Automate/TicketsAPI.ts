@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 type schemas = components['schemas']
@@ -21,7 +21,7 @@ export class TicketsAPI extends AutomateBaseAPI {
 
   getTicket(ticketId: number, params: CommonParameters = {}): Promise<LabTechModelsTicket> {
     return this.request({
-      path: `/api/v1/Tickets/${ticketId}`,
+      path: `/api/v1/Tickets/${integerPathParam('ticketId', ticketId)}`,
       method: 'get',
       params,
     })

@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 type schemas = components['schemas']
@@ -40,7 +40,7 @@ export class NetworkDevicesAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechModelsNetworkDevice> {
     return this.request({
-      path: `/api/v1/NetworkDevices/${deviceId}`,
+      path: `/api/v1/NetworkDevices/${integerPathParam('deviceId', deviceId)}`,
       method: 'get',
       params,
     })
@@ -51,7 +51,7 @@ export class NetworkDevicesAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<LabTechModelsNetworkDevice> {
     return this.request({
-      path: `/api/v1/NetworkDevices/${deviceId}`,
+      path: `/api/v1/NetworkDevices/${integerPathParam('deviceId', deviceId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })

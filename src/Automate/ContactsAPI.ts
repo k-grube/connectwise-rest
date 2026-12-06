@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 import { NoContentResponse } from '../types'
@@ -56,7 +56,7 @@ export class ContactsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<AutomateApiDomainContractsClientsContact> {
     return this.request({
-      path: `/api/v2/Contacts/${contactId}`,
+      path: `/api/v2/Contacts/${integerPathParam('contactId', contactId)}`,
       method: 'get',
       params,
     })
@@ -67,7 +67,7 @@ export class ContactsAPI extends AutomateBaseAPI {
     Contact: AutomateApiDomainContractsClientsContact,
   ): Promise<AutomateApiDomainContractsClientsContact> {
     return this.request({
-      path: `/api/v2/Contacts/${contactId}`,
+      path: `/api/v2/Contacts/${integerPathParam('contactId', contactId)}`,
       method: 'put',
       data: Contact,
     })
@@ -75,7 +75,7 @@ export class ContactsAPI extends AutomateBaseAPI {
 
   deleteContact(contactId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v2/Contacts/${contactId}`,
+      path: `/api/v2/Contacts/${integerPathParam('contactId', contactId)}`,
       method: 'delete',
     })
   }

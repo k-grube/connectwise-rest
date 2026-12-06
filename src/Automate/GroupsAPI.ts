@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam, stringPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 import { NoContentResponse } from '../types'
@@ -92,7 +92,7 @@ export class GroupsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechModelsGroupComputer> {
     return this.request({
-      path: `/api/v1/GroupComputers/${entityId}`,
+      path: `/api/v1/GroupComputers/${stringPathParam('entityId', entityId)}`,
       method: 'get',
       params,
     })
@@ -103,7 +103,7 @@ export class GroupsAPI extends AutomateBaseAPI {
     GroupComputer: LabTechModelsGroupComputer,
   ): Promise<LabTechModelsGroupComputer> {
     return this.request({
-      path: `/api/v1/GroupComputers/${entityId}`,
+      path: `/api/v1/GroupComputers/${stringPathParam('entityId', entityId)}`,
       method: 'put',
       data: GroupComputer,
     })
@@ -111,7 +111,7 @@ export class GroupsAPI extends AutomateBaseAPI {
 
   deleteGroupComputer(entityId: string): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/GroupComputers/${entityId}`,
+      path: `/api/v1/GroupComputers/${stringPathParam('entityId', entityId)}`,
       method: 'delete',
     })
   }
@@ -121,7 +121,7 @@ export class GroupsAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<LabTechModelsGroupComputer> {
     return this.request({
-      path: `/api/v1/GroupComputers/${entityId}`,
+      path: `/api/v1/GroupComputers/${stringPathParam('entityId', entityId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -152,7 +152,7 @@ export class GroupsAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechModelsGroupNetworkDevice> {
     return this.request({
-      path: `/api/v1/GroupNetworkDevices/${entityId}`,
+      path: `/api/v1/GroupNetworkDevices/${stringPathParam('entityId', entityId)}`,
       method: 'get',
       params,
     })
@@ -163,7 +163,7 @@ export class GroupsAPI extends AutomateBaseAPI {
     GroupNetworkDevice: LabTechModelsGroupNetworkDevice,
   ): Promise<LabTechModelsGroupNetworkDevice> {
     return this.request({
-      path: `/api/v1/GroupNetworkDevices/${entityId}`,
+      path: `/api/v1/GroupNetworkDevices/${stringPathParam('entityId', entityId)}`,
       method: 'put',
       data: GroupNetworkDevice,
     })
@@ -171,7 +171,7 @@ export class GroupsAPI extends AutomateBaseAPI {
 
   deleteGroupNetworkDevice(entityId: string): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/GroupNetworkDevices/${entityId}`,
+      path: `/api/v1/GroupNetworkDevices/${stringPathParam('entityId', entityId)}`,
       method: 'delete',
     })
   }
@@ -181,7 +181,7 @@ export class GroupsAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<LabTechModelsGroupNetworkDevice> {
     return this.request({
-      path: `/api/v1/GroupNetworkDevices/${entityId}`,
+      path: `/api/v1/GroupNetworkDevices/${stringPathParam('entityId', entityId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -205,7 +205,7 @@ export class GroupsAPI extends AutomateBaseAPI {
 
   getGroup(entityId: number, params: CommonParameters = {}): Promise<LabTechModelsGroup> {
     return this.request({
-      path: `/api/v1/Groups/${entityId}`,
+      path: `/api/v1/Groups/${integerPathParam('entityId', entityId)}`,
       method: 'get',
       params,
     })
@@ -213,7 +213,7 @@ export class GroupsAPI extends AutomateBaseAPI {
 
   putGroup(entityId: number, Group: LabTechModelsGroup): Promise<LabTechModelsGroup> {
     return this.request({
-      path: `/api/v1/Groups/${entityId}`,
+      path: `/api/v1/Groups/${integerPathParam('entityId', entityId)}`,
       method: 'put',
       data: Group,
     })
@@ -221,7 +221,7 @@ export class GroupsAPI extends AutomateBaseAPI {
 
   deleteGroup(entityId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Groups/${entityId}`,
+      path: `/api/v1/Groups/${integerPathParam('entityId', entityId)}`,
       method: 'delete',
     })
   }
@@ -231,7 +231,7 @@ export class GroupsAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<LabTechModelsGroup> {
     return this.request({
-      path: `/api/v1/Groups/${entityId}`,
+      path: `/api/v1/Groups/${integerPathParam('entityId', entityId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })

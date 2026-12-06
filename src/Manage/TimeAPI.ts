@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse } from '../types'
@@ -87,7 +87,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimeAccrual> = {},
   ): Promise<TimeAccrual> {
     return this.request({
-      path: `/time/accruals/${id}`,
+      path: `/time/accruals/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -95,14 +95,14 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeAccrualsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/accruals/${id}`,
+      path: `/time/accruals/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putTimeAccrualsById(id: number, timeAccrual: TimeAccrual): Promise<TimeAccrual> {
     return this.request({
-      path: `/time/accruals/${id}`,
+      path: `/time/accruals/${integerPathParam('id', id)}`,
       method: 'put',
       data: timeAccrual,
     })
@@ -110,7 +110,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   patchTimeAccrualsById(id: number, patchOperations: Array<PatchOperation>): Promise<TimeAccrual> {
     return this.request({
-      path: `/time/accruals/${id}`,
+      path: `/time/accruals/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -121,7 +121,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimeAccrualDetail> = {},
   ): Promise<Array<TimeAccrualDetail>> {
     return this.request({
-      path: `/time/accruals/${parentId}/details`,
+      path: `/time/accruals/${integerPathParam('parentId', parentId)}/details`,
       method: 'get',
       params,
     })
@@ -132,7 +132,7 @@ export class TimeAPI extends ManageBaseAPI {
     timeAccrualDetail: TimeAccrualDetail,
   ): Promise<TimeAccrualDetail> {
     return this.request({
-      path: `/time/accruals/${parentId}/details/`,
+      path: `/time/accruals/${integerPathParam('parentId', parentId)}/details/`,
       method: 'post',
       data: timeAccrualDetail,
     })
@@ -144,7 +144,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimeAccrualDetail> = {},
   ): Promise<TimeAccrualDetail> {
     return this.request({
-      path: `/time/accruals/${parentId}/details/${id}`,
+      path: `/time/accruals/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -155,7 +155,7 @@ export class TimeAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/accruals/${parentId}/details/${id}`,
+      path: `/time/accruals/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -166,7 +166,7 @@ export class TimeAPI extends ManageBaseAPI {
     timeAccrualDetail: TimeAccrualDetail,
   ): Promise<TimeAccrualDetail> {
     return this.request({
-      path: `/time/accruals/${parentId}/details/${id}`,
+      path: `/time/accruals/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'put',
       data: timeAccrualDetail,
     })
@@ -178,7 +178,7 @@ export class TimeAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TimeAccrualDetail> {
     return this.request({
-      path: `/time/accruals/${parentId}/details/${id}`,
+      path: `/time/accruals/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -189,7 +189,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/time/accruals/${parentId}/details/count`,
+      path: `/time/accruals/${integerPathParam('parentId', parentId)}/details/count`,
       method: 'get',
       params,
     })
@@ -226,7 +226,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<ActivityStopwatch> = {},
   ): Promise<ActivityStopwatch> {
     return this.request({
-      path: `/time/activitystopwatches/${id}`,
+      path: `/time/activitystopwatches/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -234,7 +234,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeActivitystopwatchesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/activitystopwatches/${id}`,
+      path: `/time/activitystopwatches/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -244,7 +244,7 @@ export class TimeAPI extends ManageBaseAPI {
     activityStopwatch: ActivityStopwatch,
   ): Promise<ActivityStopwatch> {
     return this.request({
-      path: `/time/activitystopwatches/${id}`,
+      path: `/time/activitystopwatches/${integerPathParam('id', id)}`,
       method: 'put',
       data: activityStopwatch,
     })
@@ -255,7 +255,7 @@ export class TimeAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ActivityStopwatch> {
     return this.request({
-      path: `/time/activitystopwatches/${id}`,
+      path: `/time/activitystopwatches/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -307,7 +307,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<ChargeCode> = {},
   ): Promise<ChargeCode> {
     return this.request({
-      path: `/time/chargeCodes/${id}`,
+      path: `/time/chargeCodes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -315,14 +315,14 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeChargeCodesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/chargeCodes/${id}`,
+      path: `/time/chargeCodes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putTimeChargeCodesById(id: number, chargeCode: ChargeCode): Promise<ChargeCode> {
     return this.request({
-      path: `/time/chargeCodes/${id}`,
+      path: `/time/chargeCodes/${integerPathParam('id', id)}`,
       method: 'put',
       data: chargeCode,
     })
@@ -333,7 +333,7 @@ export class TimeAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ChargeCode> {
     return this.request({
-      path: `/time/chargeCodes/${id}`,
+      path: `/time/chargeCodes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -344,7 +344,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<ChargeCodeInfo> = {},
   ): Promise<ChargeCodeInfo> {
     return this.request({
-      path: `/time/chargeCodes/${id}/info`,
+      path: `/time/chargeCodes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -355,7 +355,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/time/chargeCodes/${id}/usages`,
+      path: `/time/chargeCodes/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -366,7 +366,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/time/chargeCodes/${id}/usages/list`,
+      path: `/time/chargeCodes/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -377,7 +377,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<ChargeCodeExpenseType> = {},
   ): Promise<Array<ChargeCodeExpenseType>> {
     return this.request({
-      path: `/time/chargeCodes/${parentId}/expenseTypes`,
+      path: `/time/chargeCodes/${integerPathParam('parentId', parentId)}/expenseTypes`,
       method: 'get',
       params,
     })
@@ -388,7 +388,7 @@ export class TimeAPI extends ManageBaseAPI {
     chargeCodeExpenseType: ChargeCodeExpenseType,
   ): Promise<ChargeCodeExpenseType> {
     return this.request({
-      path: `/time/chargeCodes/${parentId}/expenseTypes`,
+      path: `/time/chargeCodes/${integerPathParam('parentId', parentId)}/expenseTypes`,
       method: 'post',
       data: chargeCodeExpenseType,
     })
@@ -400,7 +400,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<ChargeCodeExpenseType> = {},
   ): Promise<ChargeCodeExpenseType> {
     return this.request({
-      path: `/time/chargeCodes/${parentId}/expenseTypes/${id}`,
+      path: `/time/chargeCodes/${integerPathParam('parentId', parentId)}/expenseTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -411,7 +411,7 @@ export class TimeAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/chargeCodes/${parentId}/expenseTypes/${id}`,
+      path: `/time/chargeCodes/${integerPathParam('parentId', parentId)}/expenseTypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -422,7 +422,7 @@ export class TimeAPI extends ManageBaseAPI {
     chargeCodeExpenseType: ChargeCodeExpenseType,
   ): Promise<ChargeCodeExpenseType> {
     return this.request({
-      path: `/time/chargeCodes/${parentId}/expenseTypes/${id}`,
+      path: `/time/chargeCodes/${integerPathParam('parentId', parentId)}/expenseTypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: chargeCodeExpenseType,
     })
@@ -434,7 +434,7 @@ export class TimeAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ChargeCodeExpenseType> {
     return this.request({
-      path: `/time/chargeCodes/${parentId}/expenseTypes/${id}`,
+      path: `/time/chargeCodes/${integerPathParam('parentId', parentId)}/expenseTypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -445,7 +445,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/time/chargeCodes/${parentId}/expenseTypes/count`,
+      path: `/time/chargeCodes/${integerPathParam('parentId', parentId)}/expenseTypes/count`,
       method: 'get',
       params,
     })
@@ -495,7 +495,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   getTimeEntriesById(id: number, params: CommonParameters<TimeEntry> = {}): Promise<TimeEntry> {
     return this.request({
-      path: `/time/entries/${id}`,
+      path: `/time/entries/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -503,14 +503,14 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeEntriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/entries/${id}`,
+      path: `/time/entries/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putTimeEntriesById(id: number, timeEntry: TimeEntry): Promise<TimeEntry> {
     return this.request({
-      path: `/time/entries/${id}`,
+      path: `/time/entries/${integerPathParam('id', id)}`,
       method: 'put',
       data: timeEntry,
     })
@@ -518,7 +518,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   patchTimeEntriesById(id: number, patchOperations: Array<PatchOperation>): Promise<TimeEntry> {
     return this.request({
-      path: `/time/entries/${id}`,
+      path: `/time/entries/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -529,7 +529,7 @@ export class TimeAPI extends ManageBaseAPI {
     timeEntryTierUpdate: TimeEntryTierUpdate,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/entries/${id}/cancelReject`,
+      path: `/time/entries/${integerPathParam('id', id)}/cancelReject`,
       method: 'post',
       data: timeEntryTierUpdate,
     })
@@ -537,7 +537,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   postTimeEntriesByIdDetach(id: number): Promise<TimeEntry> {
     return this.request({
-      path: `/time/entries/${id}/detach`,
+      path: `/time/entries/${integerPathParam('id', id)}/detach`,
       method: 'post',
     })
   }
@@ -547,7 +547,7 @@ export class TimeAPI extends ManageBaseAPI {
     timeEntryTierUpdate: TimeEntryTierReject,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/entries/${id}/reject`,
+      path: `/time/entries/${integerPathParam('id', id)}/reject`,
       method: 'post',
       data: timeEntryTierUpdate,
     })
@@ -558,7 +558,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimeEntryAudit> = {},
   ): Promise<Array<TimeEntryAudit>> {
     return this.request({
-      path: `/time/entries/${parentId}/audits`,
+      path: `/time/entries/${integerPathParam('parentId', parentId)}/audits`,
       method: 'get',
       params,
     })
@@ -570,7 +570,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimeEntryAudit> = {},
   ): Promise<TimeEntryAudit> {
     return this.request({
-      path: `/time/entries/${parentId}/audits/${id}`,
+      path: `/time/entries/${integerPathParam('parentId', parentId)}/audits/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -581,7 +581,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/time/entries/${parentId}/audits/count`,
+      path: `/time/entries/${integerPathParam('parentId', parentId)}/audits/count`,
       method: 'get',
       params,
     })
@@ -644,7 +644,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<ScheduleStopwatch> = {},
   ): Promise<ScheduleStopwatch> {
     return this.request({
-      path: `/time/schedulestopwatches/${id}`,
+      path: `/time/schedulestopwatches/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -652,7 +652,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeSchedulestopwatchesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/schedulestopwatches/${id}`,
+      path: `/time/schedulestopwatches/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -662,7 +662,7 @@ export class TimeAPI extends ManageBaseAPI {
     scheduleStopwatch: ScheduleStopwatch,
   ): Promise<ScheduleStopwatch> {
     return this.request({
-      path: `/time/schedulestopwatches/${id}`,
+      path: `/time/schedulestopwatches/${integerPathParam('id', id)}`,
       method: 'put',
       data: scheduleStopwatch,
     })
@@ -673,7 +673,7 @@ export class TimeAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ScheduleStopwatch> {
     return this.request({
-      path: `/time/schedulestopwatches/${id}`,
+      path: `/time/schedulestopwatches/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -697,7 +697,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   getTimeSheetsById(id: number, params: CommonParameters<TimeSheet> = {}): Promise<TimeSheet> {
     return this.request({
-      path: `/time/sheets/${id}`,
+      path: `/time/sheets/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -705,14 +705,14 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeSheetsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/sheets/${id}`,
+      path: `/time/sheets/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   postTimeSheetsByIdApprove(id: number, sheetId: TimeSheetTierUpdate): Promise<SuccessResponse> {
     return this.request({
-      path: `/time/sheets/${id}/approve`,
+      path: `/time/sheets/${integerPathParam('id', id)}/approve`,
       method: 'post',
       data: sheetId,
     })
@@ -720,7 +720,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   postTimeSheetsByIdReject(id: number, sheetId: TimeSheetTierUpdate): Promise<SuccessResponse> {
     return this.request({
-      path: `/time/sheets/${id}/reject`,
+      path: `/time/sheets/${integerPathParam('id', id)}/reject`,
       method: 'post',
       data: sheetId,
     })
@@ -728,14 +728,14 @@ export class TimeAPI extends ManageBaseAPI {
 
   postTimeSheetsByIdReverse(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/time/sheets/${id}/reverse`,
+      path: `/time/sheets/${integerPathParam('id', id)}/reverse`,
       method: 'post',
     })
   }
 
   postTimeSheetsByIdSubmit(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/time/sheets/${id}/submit`,
+      path: `/time/sheets/${integerPathParam('id', id)}/submit`,
       method: 'post',
     })
   }
@@ -745,7 +745,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimeSheetAudit> = {},
   ): Promise<Array<TimeSheetAudit>> {
     return this.request({
-      path: `/time/sheets/${parentId}/audits`,
+      path: `/time/sheets/${integerPathParam('parentId', parentId)}/audits`,
       method: 'get',
       params,
     })
@@ -757,7 +757,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimeSheetAudit> = {},
   ): Promise<TimeSheetAudit> {
     return this.request({
-      path: `/time/sheets/${parentId}/audits/${id}`,
+      path: `/time/sheets/${integerPathParam('parentId', parentId)}/audits/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -768,7 +768,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/time/sheets/${parentId}/audits/count`,
+      path: `/time/sheets/${integerPathParam('parentId', parentId)}/audits/count`,
       method: 'get',
       params,
     })
@@ -805,7 +805,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TicketStopwatch> = {},
   ): Promise<TicketStopwatch> {
     return this.request({
-      path: `/time/ticketstopwatches/${id}`,
+      path: `/time/ticketstopwatches/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -813,7 +813,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeTicketstopwatchesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/ticketstopwatches/${id}`,
+      path: `/time/ticketstopwatches/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -823,7 +823,7 @@ export class TimeAPI extends ManageBaseAPI {
     ticketStopwatch: TicketStopwatch,
   ): Promise<TicketStopwatch> {
     return this.request({
-      path: `/time/ticketstopwatches/${id}`,
+      path: `/time/ticketstopwatches/${integerPathParam('id', id)}`,
       method: 'put',
       data: ticketStopwatch,
     })
@@ -834,7 +834,7 @@ export class TimeAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TicketStopwatch> {
     return this.request({
-      path: `/time/ticketstopwatches/${id}`,
+      path: `/time/ticketstopwatches/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -871,7 +871,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimePeriodSetup> = {},
   ): Promise<TimePeriodSetup> {
     return this.request({
-      path: `/time/timePeriodSetups/${id}`,
+      path: `/time/timePeriodSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -879,7 +879,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeTimePeriodSetupsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/timePeriodSetups/${id}`,
+      path: `/time/timePeriodSetups/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -889,7 +889,7 @@ export class TimeAPI extends ManageBaseAPI {
     timePeriodSetup: TimePeriodSetup,
   ): Promise<TimePeriodSetup> {
     return this.request({
-      path: `/time/timePeriodSetups/${id}`,
+      path: `/time/timePeriodSetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: timePeriodSetup,
     })
@@ -900,7 +900,7 @@ export class TimeAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TimePeriodSetup> {
     return this.request({
-      path: `/time/timePeriodSetups/${id}`,
+      path: `/time/timePeriodSetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -911,7 +911,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimePeriod> = {},
   ): Promise<Array<TimePeriod>> {
     return this.request({
-      path: `/time/timePeriodSetups/${parentId}/periods`,
+      path: `/time/timePeriodSetups/${integerPathParam('parentId', parentId)}/periods`,
       method: 'get',
       params,
     })
@@ -923,7 +923,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<TimePeriod> = {},
   ): Promise<TimePeriod> {
     return this.request({
-      path: `/time/timePeriodSetups/${parentId}/periods/${id}`,
+      path: `/time/timePeriodSetups/${integerPathParam('parentId', parentId)}/periods/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -934,7 +934,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/time/timePeriodSetups/${parentId}/periods/count`,
+      path: `/time/timePeriodSetups/${integerPathParam('parentId', parentId)}/periods/count`,
       method: 'get',
       params,
     })
@@ -976,7 +976,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   getTimeWorkRolesById(id: number, params: CommonParameters<WorkRole> = {}): Promise<WorkRole> {
     return this.request({
-      path: `/time/workRoles/${id}`,
+      path: `/time/workRoles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -984,14 +984,14 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeWorkRolesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/workRoles/${id}`,
+      path: `/time/workRoles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putTimeWorkRolesById(id: number, workRole: WorkRole): Promise<WorkRole> {
     return this.request({
-      path: `/time/workRoles/${id}`,
+      path: `/time/workRoles/${integerPathParam('id', id)}`,
       method: 'put',
       data: workRole,
     })
@@ -999,7 +999,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   patchTimeWorkRolesById(id: number, patchOperations: Array<PatchOperation>): Promise<WorkRole> {
     return this.request({
-      path: `/time/workRoles/${id}`,
+      path: `/time/workRoles/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1010,7 +1010,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<WorkRoleInfo> = {},
   ): Promise<WorkRoleInfo> {
     return this.request({
-      path: `/time/workRoles/${id}/info`,
+      path: `/time/workRoles/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1021,7 +1021,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/time/workRoles/${id}/usages`,
+      path: `/time/workRoles/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1032,7 +1032,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/time/workRoles/${id}/usages/list`,
+      path: `/time/workRoles/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1043,7 +1043,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<WorkRoleLocation> = {},
   ): Promise<Array<WorkRoleLocation>> {
     return this.request({
-      path: `/time/workRoles/${parentId}/locations`,
+      path: `/time/workRoles/${integerPathParam('parentId', parentId)}/locations`,
       method: 'get',
       params,
     })
@@ -1054,7 +1054,7 @@ export class TimeAPI extends ManageBaseAPI {
     workRoleLocation: WorkRoleLocation,
   ): Promise<WorkRoleLocation> {
     return this.request({
-      path: `/time/workRoles/${parentId}/locations`,
+      path: `/time/workRoles/${integerPathParam('parentId', parentId)}/locations`,
       method: 'post',
       data: workRoleLocation,
     })
@@ -1066,7 +1066,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<WorkRoleLocation> = {},
   ): Promise<WorkRoleLocation> {
     return this.request({
-      path: `/time/workRoles/${parentId}/locations/${id}`,
+      path: `/time/workRoles/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1077,7 +1077,7 @@ export class TimeAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/workRoles/${parentId}/locations/${id}`,
+      path: `/time/workRoles/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1088,7 +1088,7 @@ export class TimeAPI extends ManageBaseAPI {
     workRoleLocation: WorkRoleLocation,
   ): Promise<WorkRoleLocation> {
     return this.request({
-      path: `/time/workRoles/${parentId}/locations/${id}`,
+      path: `/time/workRoles/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'put',
       data: workRoleLocation,
     })
@@ -1100,7 +1100,7 @@ export class TimeAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<WorkRoleLocation> {
     return this.request({
-      path: `/time/workRoles/${parentId}/locations/${id}`,
+      path: `/time/workRoles/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1111,7 +1111,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/time/workRoles/${parentId}/locations/count`,
+      path: `/time/workRoles/${integerPathParam('parentId', parentId)}/locations/count`,
       method: 'get',
       params,
     })
@@ -1159,7 +1159,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   getTimeWorkTypesById(id: number, params: CommonParameters<WorkType> = {}): Promise<WorkType> {
     return this.request({
-      path: `/time/workTypes/${id}`,
+      path: `/time/workTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1167,14 +1167,14 @@ export class TimeAPI extends ManageBaseAPI {
 
   deleteTimeWorkTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/time/workTypes/${id}`,
+      path: `/time/workTypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putTimeWorkTypesById(id: number, workType: WorkType): Promise<WorkType> {
     return this.request({
-      path: `/time/workTypes/${id}`,
+      path: `/time/workTypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: workType,
     })
@@ -1182,7 +1182,7 @@ export class TimeAPI extends ManageBaseAPI {
 
   patchTimeWorkTypesById(id: number, patchOperations: Array<PatchOperation>): Promise<WorkType> {
     return this.request({
-      path: `/time/workTypes/${id}`,
+      path: `/time/workTypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1193,7 +1193,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<WorkTypeInfo> = {},
   ): Promise<WorkTypeInfo> {
     return this.request({
-      path: `/time/workTypes/${id}/info`,
+      path: `/time/workTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1204,7 +1204,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/time/workTypes/${id}/usages`,
+      path: `/time/workTypes/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1215,7 +1215,7 @@ export class TimeAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/time/workTypes/${id}/usages/list`,
+      path: `/time/workTypes/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })

@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { AutomateBaseAPI } from '../BaseAPI'
+import { AutomateBaseAPI, integerPathParam } from '../BaseAPI'
 import { components } from '../AutomateTypes'
 import { CommonParameters } from '../AutomateAPI'
 import { NoContentResponse } from '../types'
@@ -109,7 +109,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<AutomateApiDomainContractsAlertsAlert> {
     return this.request({
-      path: `/api/v1/Alerts/${alertId}`,
+      path: `/api/v1/Alerts/${integerPathParam('alertId', alertId)}`,
       method: 'get',
       params,
     })
@@ -141,7 +141,7 @@ export class ComputersAPI extends AutomateBaseAPI {
 
   getComputerAlerts(computerId: number, params: CommonParameters = {}): Promise<object> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Alerts`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Alerts`,
       method: 'get',
       params,
     })
@@ -152,7 +152,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<object> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/AlertSuspensions/MaintenanceWindow`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/AlertSuspensions/MaintenanceWindow`,
       method: 'get',
       params,
     })
@@ -163,7 +163,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<object> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/AlertSuspensions/TemplateDiversion`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/AlertSuspensions/TemplateDiversion`,
       method: 'get',
       params,
     })
@@ -174,7 +174,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechModelsComputerBios> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/bios`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/bios`,
       method: 'get',
       params,
     })
@@ -185,7 +185,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsCommandExecute>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/CommandExecute`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/CommandExecute`,
       method: 'get',
       params,
     })
@@ -196,7 +196,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     CommandExecute: LabTechModelsCommandExecute,
   ): Promise<LabTechModelsCommandExecute> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/CommandExecute`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/CommandExecute`,
       method: 'post',
       data: CommandExecute,
     })
@@ -207,7 +207,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<AutomateApiDomainContractsCompatibilityCommandHistory>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/CommandHistory`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/CommandHistory`,
       method: 'get',
       params,
     })
@@ -218,7 +218,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerPatchingPolicy>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/ComputerPatchingPolicies`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/ComputerPatchingPolicies`,
       method: 'get',
       params,
     })
@@ -229,7 +229,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerDevice>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Devices`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Devices`,
       method: 'get',
       params,
     })
@@ -240,7 +240,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechRepositoriesMySQLDomainModelsComputerDriver>> {
     return this.request({
-      path: `/api/v1/computers/${computerId}/drivers`,
+      path: `/api/v1/computers/${integerPathParam('computerId', computerId)}/drivers`,
       method: 'get',
       params,
     })
@@ -252,7 +252,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsSmartData>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Drives/${driveId}/SmartData`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Drives/${integerPathParam('driveId', driveId)}/SmartData`,
       method: 'get',
       params,
     })
@@ -263,7 +263,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechModelsComputerEffectivePatchingPolicy> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/EffectivePatchingPolicy`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/EffectivePatchingPolicy`,
       method: 'get',
       params,
     })
@@ -274,7 +274,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<object> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/MicrosoftUpdates`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/MicrosoftUpdates`,
       method: 'get',
       params,
     })
@@ -285,7 +285,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<object> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/MonitorAlertSuspensions`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/MonitorAlertSuspensions`,
       method: 'get',
       params,
     })
@@ -296,7 +296,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     integer: number,
   ): Promise<LabTechRepositoriesMySQLDomainModelsAlertingMonitorAlertSuspension> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/MonitorAlertSuspensions`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/MonitorAlertSuspensions`,
       method: 'post',
       data: integer,
     })
@@ -304,7 +304,7 @@ export class ComputersAPI extends AutomateBaseAPI {
 
   getComputerMonitorsList(computerId: number, params: CommonParameters = {}): Promise<object> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Monitors`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Monitors`,
       method: 'get',
       params,
     })
@@ -315,7 +315,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechModelsComputerOperatingSystem> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/OperatingSystem`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/OperatingSystem`,
       method: 'get',
       params,
     })
@@ -326,7 +326,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<AutomateApiDomainContractsPatchingComputerPatchingStats> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/PatchingStats`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/PatchingStats`,
       method: 'get',
       params,
     })
@@ -334,7 +334,7 @@ export class ComputersAPI extends AutomateBaseAPI {
 
   getComputerPatchJobListAsync(computerId: number, params: CommonParameters = {}): Promise<object> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/PatchJobs`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/PatchJobs`,
       method: 'get',
       params,
     })
@@ -345,7 +345,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerPrinter>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Printers`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Printers`,
       method: 'get',
       params,
     })
@@ -356,7 +356,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerProcessor>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Processors`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Processors`,
       method: 'get',
       params,
     })
@@ -367,7 +367,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerRunningScript>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/RunningScripts`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/RunningScripts`,
       method: 'get',
       params,
     })
@@ -378,7 +378,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsScheduledScript>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/ScheduledScripts`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/ScheduledScripts`,
       method: 'get',
       params,
     })
@@ -389,7 +389,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     ScheduledScript: LabTechModelsScheduledScript,
   ): Promise<LabTechModelsScheduledScript> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/ScheduledScripts`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/ScheduledScripts`,
       method: 'post',
       data: ScheduledScript,
     })
@@ -401,7 +401,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechModelsScheduledScript> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/ScheduledScripts/${entityId}`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/ScheduledScripts/${integerPathParam('entityId', entityId)}`,
       method: 'get',
       params,
     })
@@ -409,7 +409,7 @@ export class ComputersAPI extends AutomateBaseAPI {
 
   getScheduledTaskList(computerId: number, params: CommonParameters = {}): Promise<object> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/ScheduledTasks`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/ScheduledTasks`,
       method: 'get',
       params,
     })
@@ -420,7 +420,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     ComputerScheduledTask: LabTechModelsComputerScheduledTask,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/ScheduledTasks`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/ScheduledTasks`,
       method: 'post',
       data: ComputerScheduledTask,
     })
@@ -431,7 +431,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerScriptHistory>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/ScriptHistory`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/ScriptHistory`,
       method: 'get',
       params,
     })
@@ -442,7 +442,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerSensor>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Sensors`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Sensors`,
       method: 'get',
       params,
     })
@@ -453,7 +453,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerService>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Services`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Services`,
       method: 'get',
       params,
     })
@@ -464,7 +464,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerSoftware>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Software`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Software`,
       method: 'get',
       params,
     })
@@ -476,7 +476,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     SoftwareUninstallInfo: LabTechRESTApiRpcContractsSoftwareUninstallInfo,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/computers/${computerId}/software/${softwareId}/uninstall`,
+      path: `/api/v1/computers/${integerPathParam('computerId', computerId)}/software/${integerPathParam('softwareId', softwareId)}/uninstall`,
       method: 'post',
       data: SoftwareUninstallInfo,
     })
@@ -487,7 +487,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerSystemSlot>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/SystemSlots`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/SystemSlots`,
       method: 'get',
       params,
     })
@@ -498,7 +498,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<object> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/ThirdPartyPatches`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/ThirdPartyPatches`,
       method: 'get',
       params,
     })
@@ -509,7 +509,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerUps>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/Ups`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/Ups`,
       method: 'get',
       params,
     })
@@ -520,7 +520,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<LabTechModelsComputerVideoCard>> {
     return this.request({
-      path: `/api/v1/Computers/${computerId}/VideoCards`,
+      path: `/api/v1/Computers/${integerPathParam('computerId', computerId)}/VideoCards`,
       method: 'get',
       params,
     })
@@ -572,7 +572,7 @@ export class ComputersAPI extends AutomateBaseAPI {
 
   getLocation(locationId: number, params: CommonParameters = {}): Promise<LabTechModelsLocation> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}`,
       method: 'get',
       params,
     })
@@ -580,7 +580,7 @@ export class ComputersAPI extends AutomateBaseAPI {
 
   putLocation(locationId: number, Location: LabTechModelsLocation): Promise<LabTechModelsLocation> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}`,
       method: 'put',
       data: Location,
     })
@@ -588,7 +588,7 @@ export class ComputersAPI extends AutomateBaseAPI {
 
   deleteLocation(locationId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}`,
       method: 'delete',
     })
   }
@@ -598,7 +598,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<LabTechModelsLocation> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -609,7 +609,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<Array<AutomateApiDomainContractsExtraFieldsExtraField>> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}/ExtraFields`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}/ExtraFields`,
       method: 'get',
       params,
     })
@@ -620,7 +620,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     extraFieldDefinitionId: number,
   ): Promise<AutomateApiDomainContractsExtraFieldsExtraField> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}/ExtraFields/${extraFieldDefinitionId}`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}/ExtraFields/${integerPathParam('extraFieldDefinitionId', extraFieldDefinitionId)}`,
       method: 'delete',
     })
   }
@@ -631,7 +631,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     PatchOperationArray: LabTechRESTApiModelsPatchOperationArray,
   ): Promise<AutomateApiDomainContractsExtraFieldsExtraField> {
     return this.request({
-      path: `/api/v1/Locations/${locationId}/ExtraFields/${extraFieldDefinitionId}`,
+      path: `/api/v1/Locations/${integerPathParam('locationId', locationId)}/ExtraFields/${integerPathParam('extraFieldDefinitionId', extraFieldDefinitionId)}`,
       method: 'patch',
       data: PatchOperationArray,
     })
@@ -650,7 +650,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     params: CommonParameters = {},
   ): Promise<LabTechModelsRetiredAsset> {
     return this.request({
-      path: `/api/v1/RetiredAssets/${assetId}`,
+      path: `/api/v1/RetiredAssets/${integerPathParam('assetId', assetId)}`,
       method: 'get',
       params,
     })
@@ -658,7 +658,7 @@ export class ComputersAPI extends AutomateBaseAPI {
 
   deleteRetiredAsset(assetId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/RetiredAssets/${assetId}`,
+      path: `/api/v1/RetiredAssets/${integerPathParam('assetId', assetId)}`,
       method: 'delete',
     })
   }
@@ -668,7 +668,7 @@ export class ComputersAPI extends AutomateBaseAPI {
     ServiceClassification: LabTechModelsServiceClassification,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/api/v1/services/${serviceId}/classify`,
+      path: `/api/v1/services/${integerPathParam('serviceId', serviceId)}/classify`,
       method: 'post',
       data: ServiceClassification,
     })

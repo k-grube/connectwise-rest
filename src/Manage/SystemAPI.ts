@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI, toFormData } from '../BaseAPI'
+import { ManageBaseAPI, toFormData, integerPathParam, stringPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse, OctetStreamResponse, HTMLResponse } from '../types'
@@ -353,7 +353,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<AllowedFileType> = {},
   ): Promise<AllowedFileType> {
     return this.request({
-      path: `/system/allowedfiletypes/${id}`,
+      path: `/system/allowedfiletypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -361,7 +361,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemAllowedfiletypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/allowedfiletypes/${id}`,
+      path: `/system/allowedfiletypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -371,7 +371,7 @@ export class SystemAPI extends ManageBaseAPI {
     AllowedFileType: AllowedFileType,
   ): Promise<AllowedFileType> {
     return this.request({
-      path: `/system/allowedfiletypes/${id}`,
+      path: `/system/allowedfiletypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: AllowedFileType,
     })
@@ -382,7 +382,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AllowedFileType> {
     return this.request({
-      path: `/system/allowedfiletypes/${id}`,
+      path: `/system/allowedfiletypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -419,7 +419,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<AllowedOrigin> = {},
   ): Promise<AllowedOrigin> {
     return this.request({
-      path: `/system/allowedorigins/${id}`,
+      path: `/system/allowedorigins/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -427,14 +427,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemAllowedoriginsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/allowedorigins/${id}`,
+      path: `/system/allowedorigins/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemAllowedoriginsById(id: number, origin: AllowedOrigin): Promise<AllowedOrigin> {
     return this.request({
-      path: `/system/allowedorigins/${id}`,
+      path: `/system/allowedorigins/${integerPathParam('id', id)}`,
       method: 'put',
       data: origin,
     })
@@ -445,7 +445,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AllowedOrigin> {
     return this.request({
-      path: `/system/allowedorigins/${id}`,
+      path: `/system/allowedorigins/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -480,7 +480,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ApiMember> = {},
   ): Promise<ApiMember> {
     return this.request({
-      path: `/system/apiMembers/${id}`,
+      path: `/system/apiMembers/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -488,7 +488,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemApiMembersById(id: number, apiMember: ApiMember): Promise<ApiMember> {
     return this.request({
-      path: `/system/apiMembers/${id}`,
+      path: `/system/apiMembers/${integerPathParam('id', id)}`,
       method: 'put',
       data: apiMember,
     })
@@ -499,7 +499,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ApiMember> {
     return this.request({
-      path: `/system/apiMembers/${id}`,
+      path: `/system/apiMembers/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -552,7 +552,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<AuthAnvil> = {},
   ): Promise<AuthAnvil> {
     return this.request({
-      path: `/system/authAnvils/${id}`,
+      path: `/system/authAnvils/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -560,7 +560,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemAuthAnvilsById(id: number, authAnvil: AuthAnvil): Promise<AuthAnvil> {
     return this.request({
-      path: `/system/authAnvils/${id}`,
+      path: `/system/authAnvils/${integerPathParam('id', id)}`,
       method: 'put',
       data: authAnvil,
     })
@@ -571,7 +571,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AuthAnvil> {
     return this.request({
-      path: `/system/authAnvils/${id}`,
+      path: `/system/authAnvils/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -616,7 +616,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<AutoSyncTime> = {},
   ): Promise<AutoSyncTime> {
     return this.request({
-      path: `/system/autoSyncTime/${id}`,
+      path: `/system/autoSyncTime/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -624,14 +624,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemAutoSyncTimeById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/autoSyncTime/${id}`,
+      path: `/system/autoSyncTime/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemAutoSyncTimeById(id: number, autoSyncTime: AutoSyncTime): Promise<AutoSyncTime> {
     return this.request({
-      path: `/system/autoSyncTime/${id}`,
+      path: `/system/autoSyncTime/${integerPathParam('id', id)}`,
       method: 'put',
       data: autoSyncTime,
     })
@@ -642,7 +642,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AutoSyncTime> {
     return this.request({
-      path: `/system/autoSyncTime/${id}`,
+      path: `/system/autoSyncTime/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -703,7 +703,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<CallbackEntry> = {},
   ): Promise<CallbackEntry> {
     return this.request({
-      path: `/system/callbacks/${id}`,
+      path: `/system/callbacks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -711,14 +711,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemCallbacksById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/callbacks/${id}`,
+      path: `/system/callbacks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemCallbacksById(id: number, callbackEntry: CallbackEntry): Promise<CallbackEntry> {
     return this.request({
-      path: `/system/callbacks/${id}`,
+      path: `/system/callbacks/${integerPathParam('id', id)}`,
       method: 'put',
       data: callbackEntry,
     })
@@ -729,7 +729,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CallbackEntry> {
     return this.request({
-      path: `/system/callbacks/${id}`,
+      path: `/system/callbacks/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -766,7 +766,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Certification> = {},
   ): Promise<Certification> {
     return this.request({
-      path: `/system/certifications/${id}`,
+      path: `/system/certifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -774,14 +774,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemCertificationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/certifications/${id}`,
+      path: `/system/certifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemCertificationsById(id: number, certification: Certification): Promise<Certification> {
     return this.request({
-      path: `/system/certifications/${id}`,
+      path: `/system/certifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: certification,
     })
@@ -792,7 +792,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Certification> {
     return this.request({
-      path: `/system/certifications/${id}`,
+      path: `/system/certifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -803,7 +803,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/system/certifications/${id}/usages`,
+      path: `/system/certifications/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -814,7 +814,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/system/certifications/${id}/usages/list`,
+      path: `/system/certifications/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -843,7 +843,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ConnectWiseHostedScreen> = {},
   ): Promise<ConnectWiseHostedScreen> {
     return this.request({
-      path: `/system/connectWiseHostedScreens/${id}`,
+      path: `/system/connectWiseHostedScreens/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -882,7 +882,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ConnectWiseHostedSetup> = {},
   ): Promise<ConnectWiseHostedSetup> {
     return this.request({
-      path: `/system/connectwisehostedsetups/${id}`,
+      path: `/system/connectwisehostedsetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -890,7 +890,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemConnectwisehostedsetupsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/connectwisehostedsetups/${id}`,
+      path: `/system/connectwisehostedsetups/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -900,7 +900,7 @@ export class SystemAPI extends ManageBaseAPI {
     connectWiseHostedSetup: ConnectWiseHostedSetup,
   ): Promise<ConnectWiseHostedSetup> {
     return this.request({
-      path: `/system/connectwisehostedsetups/${id}`,
+      path: `/system/connectwisehostedsetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: connectWiseHostedSetup,
     })
@@ -911,7 +911,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ConnectWiseHostedSetup> {
     return this.request({
-      path: `/system/connectwisehostedsetups/${id}`,
+      path: `/system/connectwisehostedsetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -954,7 +954,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<M365ContactSyncMonitoring> = {},
   ): Promise<M365ContactSyncMonitoring> {
     return this.request({
-      path: `/system/contactsync/monitoring/${id}`,
+      path: `/system/contactsync/monitoring/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -983,7 +983,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<M365ContactSyncMonitoring> = {},
   ): Promise<M365ContactSyncMonitoring> {
     return this.request({
-      path: `/system/contactsync/monitoring/type/${id}`,
+      path: `/system/contactsync/monitoring/type/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -991,7 +991,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemContactsyncMonitoringTypeById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/contactsync/monitoring/type/${id}`,
+      path: `/system/contactsync/monitoring/type/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1008,7 +1008,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemCustomFieldInfosById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/customFieldInfos/${id}`,
+      path: `/system/customFieldInfos/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1044,7 +1044,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<CustomReport> = {},
   ): Promise<CustomReport> {
     return this.request({
-      path: `/system/customReports/${id}`,
+      path: `/system/customReports/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1052,14 +1052,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemCustomReportsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/customReports/${id}`,
+      path: `/system/customReports/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemCustomReportsById(id: number, customReport: CustomReport): Promise<CustomReport> {
     return this.request({
-      path: `/system/customReports/${id}`,
+      path: `/system/customReports/${integerPathParam('id', id)}`,
       method: 'put',
       data: customReport,
     })
@@ -1070,7 +1070,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CustomReport> {
     return this.request({
-      path: `/system/customReports/${id}`,
+      path: `/system/customReports/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1081,7 +1081,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<CustomReportParameter> = {},
   ): Promise<Array<CustomReportParameter>> {
     return this.request({
-      path: `/system/customReports/${parentId}/parameters`,
+      path: `/system/customReports/${integerPathParam('parentId', parentId)}/parameters`,
       method: 'get',
       params,
     })
@@ -1092,7 +1092,7 @@ export class SystemAPI extends ManageBaseAPI {
     customReportParameter: CustomReportParameter,
   ): Promise<CustomReportParameter> {
     return this.request({
-      path: `/system/customReports/${parentId}/parameters`,
+      path: `/system/customReports/${integerPathParam('parentId', parentId)}/parameters`,
       method: 'post',
       data: customReportParameter,
     })
@@ -1104,7 +1104,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<CustomReportParameter> = {},
   ): Promise<CustomReportParameter> {
     return this.request({
-      path: `/system/customReports/${parentId}/parameters/${id}`,
+      path: `/system/customReports/${integerPathParam('parentId', parentId)}/parameters/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1115,7 +1115,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/customReports/${parentId}/parameters/${id}`,
+      path: `/system/customReports/${integerPathParam('parentId', parentId)}/parameters/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1126,7 +1126,7 @@ export class SystemAPI extends ManageBaseAPI {
     customReportParameter: CustomReportParameter,
   ): Promise<CustomReportParameter> {
     return this.request({
-      path: `/system/customReports/${parentId}/parameters/${id}`,
+      path: `/system/customReports/${integerPathParam('parentId', parentId)}/parameters/${integerPathParam('id', id)}`,
       method: 'put',
       data: customReportParameter,
     })
@@ -1138,7 +1138,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CustomReportParameter> {
     return this.request({
-      path: `/system/customReports/${parentId}/parameters/${id}`,
+      path: `/system/customReports/${integerPathParam('parentId', parentId)}/parameters/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1149,7 +1149,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/customReports/${parentId}/parameters/count`,
+      path: `/system/customReports/${integerPathParam('parentId', parentId)}/parameters/count`,
       method: 'get',
       params,
     })
@@ -1176,7 +1176,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<CwTimeZone> = {},
   ): Promise<CwTimeZone> {
     return this.request({
-      path: `/system/cwTimeZones/${id}`,
+      path: `/system/cwTimeZones/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1211,7 +1211,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Department> = {},
   ): Promise<Department> {
     return this.request({
-      path: `/system/departments/${id}`,
+      path: `/system/departments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1219,14 +1219,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemDepartmentsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/departments/${id}`,
+      path: `/system/departments/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemDepartmentsById(id: number, department: Department): Promise<Department> {
     return this.request({
-      path: `/system/departments/${id}`,
+      path: `/system/departments/${integerPathParam('id', id)}`,
       method: 'put',
       data: department,
     })
@@ -1237,7 +1237,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Department> {
     return this.request({
-      path: `/system/departments/${id}`,
+      path: `/system/departments/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1248,7 +1248,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/system/departments/${id}/usages`,
+      path: `/system/departments/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1259,7 +1259,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/system/departments/${id}/usages/list`,
+      path: `/system/departments/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1270,7 +1270,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<DepartmentLocation> = {},
   ): Promise<Array<DepartmentLocation>> {
     return this.request({
-      path: `/system/departments/${parentId}/locations`,
+      path: `/system/departments/${integerPathParam('parentId', parentId)}/locations`,
       method: 'get',
       params,
     })
@@ -1281,7 +1281,7 @@ export class SystemAPI extends ManageBaseAPI {
     departmentLocation: DepartmentLocation,
   ): Promise<DepartmentLocation> {
     return this.request({
-      path: `/system/departments/${parentId}/locations`,
+      path: `/system/departments/${integerPathParam('parentId', parentId)}/locations`,
       method: 'post',
       data: departmentLocation,
     })
@@ -1293,7 +1293,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<DepartmentLocation> = {},
   ): Promise<DepartmentLocation> {
     return this.request({
-      path: `/system/departments/${parentId}/locations/${id}`,
+      path: `/system/departments/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1304,7 +1304,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/departments/${parentId}/locations/${id}`,
+      path: `/system/departments/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1315,7 +1315,7 @@ export class SystemAPI extends ManageBaseAPI {
     departmentLocation: DepartmentLocation,
   ): Promise<DepartmentLocation> {
     return this.request({
-      path: `/system/departments/${parentId}/locations/${id}`,
+      path: `/system/departments/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'put',
       data: departmentLocation,
     })
@@ -1327,7 +1327,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<DepartmentLocation> {
     return this.request({
-      path: `/system/departments/${parentId}/locations/${id}`,
+      path: `/system/departments/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1338,7 +1338,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/departments/${parentId}/locations/count`,
+      path: `/system/departments/${integerPathParam('parentId', parentId)}/locations/count`,
       method: 'get',
       params,
     })
@@ -1357,7 +1357,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<DirectionalSyncInfo> = {},
   ): Promise<DirectionalSyncInfo> {
     return this.request({
-      path: `/system/directionalSyncs/${id}/info`,
+      path: `/system/directionalSyncs/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1406,7 +1406,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<DocumentInfo> = {},
   ): Promise<DocumentInfo> {
     return this.request({
-      path: `/system/documents/${id}`,
+      path: `/system/documents/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1414,14 +1414,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemDocumentsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/documents/${id}`,
+      path: `/system/documents/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   postSystemDocumentsById(id: number): Promise<DocumentInfo> {
     return this.request({
-      path: `/system/documents/${id}`,
+      path: `/system/documents/${integerPathParam('id', id)}`,
       method: 'post',
     })
   }
@@ -1431,7 +1431,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<string> = {},
   ): Promise<OctetStreamResponse> {
     return this.request({
-      path: `/system/documents/${id}/download`,
+      path: `/system/documents/${integerPathParam('id', id)}/download`,
       method: 'get',
       responseType: 'arraybuffer',
       params,
@@ -1443,7 +1443,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<string> = {},
   ): Promise<OctetStreamResponse> {
     return this.request({
-      path: `/system/documents/${id}/thumbnail`,
+      path: `/system/documents/${integerPathParam('id', id)}/thumbnail`,
       method: 'get',
       responseType: 'arraybuffer',
       params,
@@ -1472,7 +1472,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<DocumentType> = {},
   ): Promise<DocumentType> {
     return this.request({
-      path: `/system/documentTypes/${id}/info`,
+      path: `/system/documentTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1520,7 +1520,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<EmailConnectorParsingRule> = {},
   ): Promise<Array<EmailConnectorParsingRule>> {
     return this.request({
-      path: `/system/emailConnectors/${grandparentId}/parsingStyles/${parentId}/parsingRules`,
+      path: `/system/emailConnectors/${integerPathParam('grandparentId', grandparentId)}/parsingStyles/${integerPathParam('parentId', parentId)}/parsingRules`,
       method: 'get',
       params,
     })
@@ -1532,7 +1532,7 @@ export class SystemAPI extends ManageBaseAPI {
     emailConnectorParsingRule: EmailConnectorParsingRule,
   ): Promise<EmailConnectorParsingRule> {
     return this.request({
-      path: `/system/emailConnectors/${grandparentId}/parsingStyles/${parentId}/parsingRules`,
+      path: `/system/emailConnectors/${integerPathParam('grandparentId', grandparentId)}/parsingStyles/${integerPathParam('parentId', parentId)}/parsingRules`,
       method: 'post',
       data: emailConnectorParsingRule,
     })
@@ -1545,7 +1545,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<EmailConnectorParsingRule> = {},
   ): Promise<EmailConnectorParsingRule> {
     return this.request({
-      path: `/system/emailConnectors/${grandparentId}/parsingStyles/${parentId}/parsingRules/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('grandparentId', grandparentId)}/parsingStyles/${integerPathParam('parentId', parentId)}/parsingRules/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1557,7 +1557,7 @@ export class SystemAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/emailConnectors/${grandparentId}/parsingStyles/${parentId}/parsingRules/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('grandparentId', grandparentId)}/parsingStyles/${integerPathParam('parentId', parentId)}/parsingRules/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1569,7 +1569,7 @@ export class SystemAPI extends ManageBaseAPI {
     emailConnectorParsingRule: EmailConnectorParsingRule,
   ): Promise<EmailConnectorParsingRule> {
     return this.request({
-      path: `/system/emailConnectors/${grandparentId}/parsingStyles/${parentId}/parsingRules/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('grandparentId', grandparentId)}/parsingStyles/${integerPathParam('parentId', parentId)}/parsingRules/${integerPathParam('id', id)}`,
       method: 'put',
       data: emailConnectorParsingRule,
     })
@@ -1582,7 +1582,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<EmailConnectorParsingRule> {
     return this.request({
-      path: `/system/emailConnectors/${grandparentId}/parsingStyles/${parentId}/parsingRules/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('grandparentId', grandparentId)}/parsingStyles/${integerPathParam('parentId', parentId)}/parsingRules/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1594,7 +1594,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/emailConnectors/${grandparentId}/parsingStyles/${parentId}/parsingRules/count`,
+      path: `/system/emailConnectors/${integerPathParam('grandparentId', grandparentId)}/parsingStyles/${integerPathParam('parentId', parentId)}/parsingRules/count`,
       method: 'get',
       params,
     })
@@ -1605,7 +1605,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<EmailConnector> = {},
   ): Promise<EmailConnector> {
     return this.request({
-      path: `/system/emailConnectors/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1613,7 +1613,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemEmailConnectorsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/emailConnectors/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1623,7 +1623,7 @@ export class SystemAPI extends ManageBaseAPI {
     emailConnector: EmailConnector,
   ): Promise<EmailConnector> {
     return this.request({
-      path: `/system/emailConnectors/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('id', id)}`,
       method: 'put',
       data: emailConnector,
     })
@@ -1634,7 +1634,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<EmailConnector> {
     return this.request({
-      path: `/system/emailConnectors/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1645,7 +1645,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<EmailConnectorInfo> = {},
   ): Promise<EmailConnectorInfo> {
     return this.request({
-      path: `/system/emailConnectors/${id}/info`,
+      path: `/system/emailConnectors/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1656,7 +1656,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<EmailConnectorParsingStyle> = {},
   ): Promise<Array<EmailConnectorParsingStyle>> {
     return this.request({
-      path: `/system/emailConnectors/${parentId}/parsingStyles`,
+      path: `/system/emailConnectors/${integerPathParam('parentId', parentId)}/parsingStyles`,
       method: 'get',
       params,
     })
@@ -1667,7 +1667,7 @@ export class SystemAPI extends ManageBaseAPI {
     emailConnectorParsingStyle: EmailConnectorParsingStyle,
   ): Promise<EmailConnectorParsingStyle> {
     return this.request({
-      path: `/system/emailConnectors/${parentId}/parsingStyles`,
+      path: `/system/emailConnectors/${integerPathParam('parentId', parentId)}/parsingStyles`,
       method: 'post',
       data: emailConnectorParsingStyle,
     })
@@ -1679,7 +1679,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<EmailConnectorParsingStyle> = {},
   ): Promise<EmailConnectorParsingStyle> {
     return this.request({
-      path: `/system/emailConnectors/${parentId}/parsingStyles/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('parentId', parentId)}/parsingStyles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1690,7 +1690,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/emailConnectors/${parentId}/parsingStyles/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('parentId', parentId)}/parsingStyles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1701,7 +1701,7 @@ export class SystemAPI extends ManageBaseAPI {
     emailConnectorParsingStyle: EmailConnectorParsingStyle,
   ): Promise<EmailConnectorParsingStyle> {
     return this.request({
-      path: `/system/emailConnectors/${parentId}/parsingStyles/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('parentId', parentId)}/parsingStyles/${integerPathParam('id', id)}`,
       method: 'put',
       data: emailConnectorParsingStyle,
     })
@@ -1713,7 +1713,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<EmailConnectorParsingStyle> {
     return this.request({
-      path: `/system/emailConnectors/${parentId}/parsingStyles/${id}`,
+      path: `/system/emailConnectors/${integerPathParam('parentId', parentId)}/parsingStyles/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1724,7 +1724,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/emailConnectors/${parentId}/parsingStyles/count`,
+      path: `/system/emailConnectors/${integerPathParam('parentId', parentId)}/parsingStyles/count`,
       method: 'get',
       params,
     })
@@ -1779,7 +1779,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<EmailExclusion> = {},
   ): Promise<EmailExclusion> {
     return this.request({
-      path: `/system/emailExclusions/${id}`,
+      path: `/system/emailExclusions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1787,7 +1787,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemEmailExclusionsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/emailExclusions/${id}`,
+      path: `/system/emailExclusions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1797,7 +1797,7 @@ export class SystemAPI extends ManageBaseAPI {
     emailExclusion: EmailExclusion,
   ): Promise<EmailExclusion> {
     return this.request({
-      path: `/system/emailExclusions/${id}`,
+      path: `/system/emailExclusions/${integerPathParam('id', id)}`,
       method: 'put',
       data: emailExclusion,
     })
@@ -1808,7 +1808,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<EmailExclusion> {
     return this.request({
-      path: `/system/emailExclusions/${id}`,
+      path: `/system/emailExclusions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1835,7 +1835,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<EmailToken> = {},
   ): Promise<EmailToken> {
     return this.request({
-      path: `/system/emailTokens/${id}`,
+      path: `/system/emailTokens/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1872,7 +1872,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<EPayConfiguration> = {},
   ): Promise<EPayConfiguration> {
     return this.request({
-      path: `/system/ePayConfigurations/${id}`,
+      path: `/system/ePayConfigurations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1880,7 +1880,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemEPayConfigurationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/ePayConfigurations/${id}`,
+      path: `/system/ePayConfigurations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1890,7 +1890,7 @@ export class SystemAPI extends ManageBaseAPI {
     ePayConfiguration: EPayConfiguration,
   ): Promise<EPayConfiguration> {
     return this.request({
-      path: `/system/ePayConfigurations/${id}`,
+      path: `/system/ePayConfigurations/${integerPathParam('id', id)}`,
       method: 'put',
       data: ePayConfiguration,
     })
@@ -1901,7 +1901,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<EPayConfiguration> {
     return this.request({
-      path: `/system/ePayConfigurations/${id}`,
+      path: `/system/ePayConfigurations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1928,7 +1928,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Experiment> = {},
   ): Promise<Experiment> {
     return this.request({
-      path: `/system/experiments/${id}`,
+      path: `/system/experiments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1957,7 +1957,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<FileUploadSetting> = {},
   ): Promise<FileUploadSetting> {
     return this.request({
-      path: `/system/fileuploadsettings/${id}`,
+      path: `/system/fileuploadsettings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1968,7 +1968,7 @@ export class SystemAPI extends ManageBaseAPI {
     companyTypeAssociation: FileUploadSetting,
   ): Promise<FileUploadSetting> {
     return this.request({
-      path: `/system/fileuploadsettings/${id}`,
+      path: `/system/fileuploadsettings/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTypeAssociation,
     })
@@ -1979,7 +1979,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<FileUploadSetting> {
     return this.request({
-      path: `/system/fileuploadsettings/${id}`,
+      path: `/system/fileuploadsettings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2016,7 +2016,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<GoogleEmailSetup> = {},
   ): Promise<GoogleEmailSetup> {
     return this.request({
-      path: `/system/googleemailsetup/${id}`,
+      path: `/system/googleemailsetup/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2024,7 +2024,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemGoogleemailsetupById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/googleemailsetup/${id}`,
+      path: `/system/googleemailsetup/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2034,7 +2034,7 @@ export class SystemAPI extends ManageBaseAPI {
     companyTypeAssociation: GoogleEmailSetup,
   ): Promise<GoogleEmailSetup> {
     return this.request({
-      path: `/system/googleemailsetup/${id}`,
+      path: `/system/googleemailsetup/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTypeAssociation,
     })
@@ -2045,7 +2045,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<GoogleEmailSetup> {
     return this.request({
-      path: `/system/googleemailsetup/${id}`,
+      path: `/system/googleemailsetup/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2053,7 +2053,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemGoogleemailsetupByIdTestConnection(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/system/googleemailsetup/${id}/testConnection`,
+      path: `/system/googleemailsetup/${integerPathParam('id', id)}/testConnection`,
       method: 'post',
     })
   }
@@ -2084,7 +2084,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemImapsById(id: number, params: CommonParameters<Imap> = {}): Promise<Imap> {
     return this.request({
-      path: `/system/imaps/${id}`,
+      path: `/system/imaps/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2092,14 +2092,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemImapsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/imaps/${id}`,
+      path: `/system/imaps/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemImapsById(id: number, imap: Imap): Promise<Imap> {
     return this.request({
-      path: `/system/imaps/${id}`,
+      path: `/system/imaps/${integerPathParam('id', id)}`,
       method: 'put',
       data: imap,
     })
@@ -2107,7 +2107,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   patchSystemImapsById(id: number, patchOperations: Array<PatchOperation>): Promise<Imap> {
     return this.request({
-      path: `/system/imaps/${id}`,
+      path: `/system/imaps/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2115,7 +2115,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemImapsByIdInfo(id: number, params: CommonParameters<ImapInfo> = {}): Promise<ImapInfo> {
     return this.request({
-      path: `/system/imaps/${id}/info`,
+      path: `/system/imaps/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2147,7 +2147,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemImportMassMaintenanceById(id: number): Promise<ImportMassMaintenance> {
     return this.request({
-      path: `/system/importMassMaintenance/${id}`,
+      path: `/system/importMassMaintenance/${integerPathParam('id', id)}`,
       method: 'post',
     })
   }
@@ -2175,7 +2175,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<DepartmentLocationInfo> = {},
   ): Promise<DepartmentLocationInfo> {
     return this.request({
-      path: `/system/info/departmentlocations/${id}`,
+      path: `/system/info/departmentlocations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2204,7 +2204,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<DepartmentInfo> = {},
   ): Promise<DepartmentInfo> {
     return this.request({
-      path: `/system/info/departments/${id}`,
+      path: `/system/info/departments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2228,7 +2228,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemInfoLinksById(id: number, params: CommonParameters<LinkInfo> = {}): Promise<LinkInfo> {
     return this.request({
-      path: `/system/info/links/${id}`,
+      path: `/system/info/links/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2239,7 +2239,7 @@ export class SystemAPI extends ManageBaseAPI {
     resolveInfo: LinkResolveUrlInfo,
   ): Promise<LinkResolveUrlInfo> {
     return this.request({
-      path: `/system/info/links/${id}/resolveurl`,
+      path: `/system/info/links/${integerPathParam('id', id)}/resolveurl`,
       method: 'post',
       data: resolveInfo,
     })
@@ -2266,7 +2266,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<LocaleInfo> = {},
   ): Promise<LocaleInfo> {
     return this.request({
-      path: `/system/info/locales/${id}`,
+      path: `/system/info/locales/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2295,7 +2295,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<LocationInfo> = {},
   ): Promise<LocationInfo> {
     return this.request({
-      path: `/system/info/locations/${id}`,
+      path: `/system/info/locations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2322,7 +2322,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberInfo> = {},
   ): Promise<MemberInfo> {
     return this.request({
-      path: `/system/info/members/${id}`,
+      path: `/system/info/members/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2333,7 +2333,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberInfo> = {},
   ): Promise<MemberInfo> {
     return this.request({
-      path: `/system/info/members/${memberIdentifier}`,
+      path: `/system/info/members/${stringPathParam('memberIdentifier', memberIdentifier)}`,
       method: 'get',
       params,
     })
@@ -2352,7 +2352,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberHash> = {},
   ): Promise<MemberHash> {
     return this.request({
-      path: `/system/info/members/memberhash/${memberIdentifier}`,
+      path: `/system/info/members/memberhash/${stringPathParam('memberIdentifier', memberIdentifier)}`,
       method: 'get',
       params,
     })
@@ -2371,7 +2371,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<PersonasInfo> = {},
   ): Promise<PersonasInfo> {
     return this.request({
-      path: `/system/info/personas/${id}`,
+      path: `/system/info/personas/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2400,7 +2400,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<StandardNoteInfo> = {},
   ): Promise<StandardNoteInfo> {
     return this.request({
-      path: `/system/info/standardNotes/${id}`,
+      path: `/system/info/standardNotes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2435,7 +2435,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<InOutBoard> = {},
   ): Promise<InOutBoard> {
     return this.request({
-      path: `/system/inOutBoards/${id}`,
+      path: `/system/inOutBoards/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2443,14 +2443,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemInOutBoardsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/inOutBoards/${id}`,
+      path: `/system/inOutBoards/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemInOutBoardsById(id: number, inOutBoard: InOutBoard): Promise<InOutBoard> {
     return this.request({
-      path: `/system/inOutBoards/${id}`,
+      path: `/system/inOutBoards/${integerPathParam('id', id)}`,
       method: 'put',
       data: inOutBoard,
     })
@@ -2461,7 +2461,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<InOutBoard> {
     return this.request({
-      path: `/system/inOutBoards/${id}`,
+      path: `/system/inOutBoards/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2496,7 +2496,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<InOutType> = {},
   ): Promise<InOutType> {
     return this.request({
-      path: `/system/inOutTypes/${id}`,
+      path: `/system/inOutTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2504,14 +2504,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemInOutTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/inOutTypes/${id}`,
+      path: `/system/inOutTypes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemInOutTypesById(id: number, inOutType: InOutType): Promise<InOutType> {
     return this.request({
-      path: `/system/inOutTypes/${id}`,
+      path: `/system/inOutTypes/${integerPathParam('id', id)}`,
       method: 'put',
       data: inOutType,
     })
@@ -2522,7 +2522,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<InOutType> {
     return this.request({
-      path: `/system/inOutTypes/${id}`,
+      path: `/system/inOutTypes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2533,7 +2533,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<InOutTypeInfo> = {},
   ): Promise<InOutTypeInfo> {
     return this.request({
-      path: `/system/inOutTypes/${id}/info`,
+      path: `/system/inOutTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2588,7 +2588,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<IntegratorLogin> = {},
   ): Promise<IntegratorLogin> {
     return this.request({
-      path: `/system/integratorlogins/${id}`,
+      path: `/system/integratorlogins/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2596,7 +2596,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemIntegratorloginsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/integratorlogins/${id}`,
+      path: `/system/integratorlogins/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2606,7 +2606,7 @@ export class SystemAPI extends ManageBaseAPI {
     integratorLogin: IntegratorLogin,
   ): Promise<IntegratorLogin> {
     return this.request({
-      path: `/system/integratorlogins/${id}`,
+      path: `/system/integratorlogins/${integerPathParam('id', id)}`,
       method: 'put',
       data: integratorLogin,
     })
@@ -2617,7 +2617,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<IntegratorLogin> {
     return this.request({
-      path: `/system/integratorlogins/${id}`,
+      path: `/system/integratorlogins/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2654,7 +2654,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<IntegratorTag> = {},
   ): Promise<IntegratorTag> {
     return this.request({
-      path: `/system/integratorTags/${id}`,
+      path: `/system/integratorTags/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2662,14 +2662,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemIntegratorTagsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/integratorTags/${id}`,
+      path: `/system/integratorTags/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemIntegratorTagsById(id: number, tag: IntegratorTag): Promise<IntegratorTag> {
     return this.request({
-      path: `/system/integratorTags/${id}`,
+      path: `/system/integratorTags/${integerPathParam('id', id)}`,
       method: 'put',
       data: tag,
     })
@@ -2680,7 +2680,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<IntegratorTag> {
     return this.request({
-      path: `/system/integratorTags/${id}`,
+      path: `/system/integratorTags/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2707,7 +2707,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<KPICategory> = {},
   ): Promise<KPICategory> {
     return this.request({
-      path: `/system/kpiCategories/${id}`,
+      path: `/system/kpiCategories/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2731,7 +2731,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemKpisById(id: number, params: CommonParameters<KPI> = {}): Promise<KPI> {
     return this.request({
-      path: `/system/kpis/${id}`,
+      path: `/system/kpis/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2768,7 +2768,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<LdapConfiguration> = {},
   ): Promise<LdapConfiguration> {
     return this.request({
-      path: `/system/ldapConfigurations/${id}`,
+      path: `/system/ldapConfigurations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2776,7 +2776,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemLdapConfigurationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/ldapConfigurations/${id}`,
+      path: `/system/ldapConfigurations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2786,7 +2786,7 @@ export class SystemAPI extends ManageBaseAPI {
     ldapConfiguration: LdapConfiguration,
   ): Promise<LdapConfiguration> {
     return this.request({
-      path: `/system/ldapConfigurations/${id}`,
+      path: `/system/ldapConfigurations/${integerPathParam('id', id)}`,
       method: 'put',
       data: ldapConfiguration,
     })
@@ -2797,7 +2797,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<LdapConfiguration> {
     return this.request({
-      path: `/system/ldapConfigurations/${id}`,
+      path: `/system/ldapConfigurations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2808,7 +2808,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<LdapConfigurationInfo> = {},
   ): Promise<LdapConfigurationInfo> {
     return this.request({
-      path: `/system/ldapConfigurations/${id}/info`,
+      path: `/system/ldapConfigurations/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2868,7 +2868,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemLinksById(id: number, params: CommonParameters<Link> = {}): Promise<Link> {
     return this.request({
-      path: `/system/links/${id}`,
+      path: `/system/links/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2876,14 +2876,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemLinksById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/links/${id}`,
+      path: `/system/links/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemLinksById(id: number, link: Link): Promise<Link> {
     return this.request({
-      path: `/system/links/${id}`,
+      path: `/system/links/${integerPathParam('id', id)}`,
       method: 'put',
       data: link,
     })
@@ -2891,7 +2891,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   patchSystemLinksById(id: number, patchOperations: Array<PatchOperation>): Promise<Link> {
     return this.request({
-      path: `/system/links/${id}`,
+      path: `/system/links/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2923,7 +2923,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemLocationsById(id: number, params: CommonParameters<Location> = {}): Promise<Location> {
     return this.request({
-      path: `/system/locations/${id}`,
+      path: `/system/locations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2931,14 +2931,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemLocationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/locations/${id}`,
+      path: `/system/locations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemLocationsById(id: number, location: Location): Promise<Location> {
     return this.request({
-      path: `/system/locations/${id}`,
+      path: `/system/locations/${integerPathParam('id', id)}`,
       method: 'put',
       data: location,
     })
@@ -2946,7 +2946,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   patchSystemLocationsById(id: number, patchOperations: Array<PatchOperation>): Promise<Location> {
     return this.request({
-      path: `/system/locations/${id}`,
+      path: `/system/locations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2957,7 +2957,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/system/locations/${id}/usages`,
+      path: `/system/locations/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2968,7 +2968,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/system/locations/${id}/usages/list`,
+      path: `/system/locations/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2979,7 +2979,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<LocationDepartment> = {},
   ): Promise<Array<LocationDepartment>> {
     return this.request({
-      path: `/system/locations/${parentId}/departments`,
+      path: `/system/locations/${integerPathParam('parentId', parentId)}/departments`,
       method: 'get',
       params,
     })
@@ -2991,7 +2991,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<LocationDepartment> = {},
   ): Promise<LocationDepartment> {
     return this.request({
-      path: `/system/locations/${parentId}/departments/${id}`,
+      path: `/system/locations/${integerPathParam('parentId', parentId)}/departments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3002,7 +3002,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/locations/${parentId}/departments/count`,
+      path: `/system/locations/${integerPathParam('parentId', parentId)}/departments/count`,
       method: 'get',
       params,
     })
@@ -3013,7 +3013,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<LocationWorkRole> = {},
   ): Promise<Array<LocationWorkRole>> {
     return this.request({
-      path: `/system/locations/${parentId}/workRoles`,
+      path: `/system/locations/${integerPathParam('parentId', parentId)}/workRoles`,
       method: 'get',
       params,
     })
@@ -3025,7 +3025,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<LocationWorkRole> = {},
   ): Promise<LocationWorkRole> {
     return this.request({
-      path: `/system/locations/${parentId}/workRoles/${id}`,
+      path: `/system/locations/${integerPathParam('parentId', parentId)}/workRoles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3036,7 +3036,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/locations/${parentId}/workRoles/count`,
+      path: `/system/locations/${integerPathParam('parentId', parentId)}/workRoles/count`,
       method: 'get',
       params,
     })
@@ -3055,7 +3055,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<M365ContactSyncInfo> = {},
   ): Promise<M365ContactSyncInfo> {
     return this.request({
-      path: `/system/m365contactsync/${id}/info`,
+      path: `/system/m365contactsync/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3104,7 +3104,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ManagementNetworkSecurity> = {},
   ): Promise<ManagementNetworkSecurity> {
     return this.request({
-      path: `/system/managementNetworkSecurities/${id}`,
+      path: `/system/managementNetworkSecurities/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3112,7 +3112,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemManagementNetworkSecuritiesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/managementNetworkSecurities/${id}`,
+      path: `/system/managementNetworkSecurities/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3122,7 +3122,7 @@ export class SystemAPI extends ManageBaseAPI {
     managementNetworkSecurity: ManagementNetworkSecurity,
   ): Promise<ManagementNetworkSecurity> {
     return this.request({
-      path: `/system/managementNetworkSecurities/${id}`,
+      path: `/system/managementNetworkSecurities/${integerPathParam('id', id)}`,
       method: 'put',
       data: managementNetworkSecurity,
     })
@@ -3133,7 +3133,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ManagementNetworkSecurity> {
     return this.request({
-      path: `/system/managementNetworkSecurities/${id}`,
+      path: `/system/managementNetworkSecurities/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3144,7 +3144,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SuccessResponse> = {},
   ): Promise<SuccessResponse> {
     return this.request({
-      path: `/system/managementNetworkSecurities/${id}/testCredentials`,
+      path: `/system/managementNetworkSecurities/${integerPathParam('id', id)}/testCredentials`,
       method: 'get',
       params,
     })
@@ -3163,7 +3163,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MarketplaceImport> = {},
   ): Promise<MarketplaceImport> {
     return this.request({
-      path: `/system/marketplaceimport/getdefinition/${id}`,
+      path: `/system/marketplaceimport/getdefinition/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3197,7 +3197,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemMembersById(id: number, params: CommonParameters<Member> = {}): Promise<Member> {
     return this.request({
-      path: `/system/members/${id}`,
+      path: `/system/members/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3205,7 +3205,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemMembersById(id: number, member: Member): Promise<Member> {
     return this.request({
-      path: `/system/members/${id}`,
+      path: `/system/members/${integerPathParam('id', id)}`,
       method: 'put',
       data: member,
     })
@@ -3213,7 +3213,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   patchSystemMembersById(id: number, patchOperations: Array<PatchOperation>): Promise<Member> {
     return this.request({
-      path: `/system/members/${id}`,
+      path: `/system/members/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3224,7 +3224,7 @@ export class SystemAPI extends ManageBaseAPI {
     item: MemberDeactivation,
   ): Promise<MemberDeactivation> {
     return this.request({
-      path: `/system/members/${id}/deactivate`,
+      path: `/system/members/${integerPathParam('id', id)}/deactivate`,
       method: 'post',
       data: item,
     })
@@ -3235,7 +3235,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<string> = {},
   ): Promise<OctetStreamResponse> {
     return this.request({
-      path: `/system/members/${id}/image`,
+      path: `/system/members/${integerPathParam('id', id)}/image`,
       method: 'get',
       responseType: 'arraybuffer',
       params,
@@ -3244,7 +3244,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemMembersByIdLinkSsoUser(id: number, item: MemberLinkSsoUser): Promise<SuccessResponse> {
     return this.request({
-      path: `/system/members/${id}/linkSsoUser`,
+      path: `/system/members/${integerPathParam('id', id)}/linkSsoUser`,
       method: 'post',
       data: item,
     })
@@ -3252,7 +3252,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemMembersByIdSubmit(id: number, item: MemberSsoToken): Promise<SuccessResponse> {
     return this.request({
-      path: `/system/members/${id}/submit`,
+      path: `/system/members/${integerPathParam('id', id)}/submit`,
       method: 'post',
       data: item,
     })
@@ -3260,14 +3260,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemMembersByIdUnlinkSsoUser(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/system/members/${id}/unlinkSsoUser`,
+      path: `/system/members/${integerPathParam('id', id)}/unlinkSsoUser`,
       method: 'post',
     })
   }
 
   deleteSystemMembersByIdUnusedTimeSheets(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/${id}/unusedTimeSheets`,
+      path: `/system/members/${integerPathParam('id', id)}/unusedTimeSheets`,
       method: 'delete',
     })
   }
@@ -3277,7 +3277,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/system/members/${id}/usages`,
+      path: `/system/members/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -3288,7 +3288,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/system/members/${id}/usages/list`,
+      path: `/system/members/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -3299,7 +3299,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Member> = {},
   ): Promise<Member> {
     return this.request({
-      path: `/system/members/${memberIdentifier}`,
+      path: `/system/members/${stringPathParam('memberIdentifier', memberIdentifier)}`,
       method: 'get',
       params,
     })
@@ -3307,7 +3307,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemMembersByMemberIdentifierTokens(memberIdentifier: string): Promise<Token> {
     return this.request({
-      path: `/system/members/${memberIdentifier}/tokens`,
+      path: `/system/members/${stringPathParam('memberIdentifier', memberIdentifier)}/tokens`,
       method: 'post',
       headers: { 'x-cw-usertype': 'member' },
     })
@@ -3318,7 +3318,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberAccrual> = {},
   ): Promise<Array<MemberAccrual>> {
     return this.request({
-      path: `/system/members/${parentId}/accruals`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/accruals`,
       method: 'get',
       params,
     })
@@ -3329,7 +3329,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberAccrual: MemberAccrual,
   ): Promise<MemberAccrual> {
     return this.request({
-      path: `/system/members/${parentId}/accruals`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/accruals`,
       method: 'post',
       data: memberAccrual,
     })
@@ -3341,7 +3341,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberAccrual> = {},
   ): Promise<MemberAccrual> {
     return this.request({
-      path: `/system/members/${parentId}/accruals/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/accruals/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3352,7 +3352,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/${parentId}/accruals/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/accruals/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3363,7 +3363,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberAccrual: MemberAccrual,
   ): Promise<MemberAccrual> {
     return this.request({
-      path: `/system/members/${parentId}/accruals/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/accruals/${integerPathParam('id', id)}`,
       method: 'put',
       data: memberAccrual,
     })
@@ -3375,7 +3375,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberAccrual> {
     return this.request({
-      path: `/system/members/${parentId}/accruals/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/accruals/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3386,7 +3386,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/members/${parentId}/accruals/count`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/accruals/count`,
       method: 'get',
       params,
     })
@@ -3397,7 +3397,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberCertification> = {},
   ): Promise<Array<MemberCertification>> {
     return this.request({
-      path: `/system/members/${parentId}/certifications`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/certifications`,
       method: 'get',
       params,
     })
@@ -3408,7 +3408,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberCertification: MemberCertification,
   ): Promise<MemberCertification> {
     return this.request({
-      path: `/system/members/${parentId}/certifications`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/certifications`,
       method: 'post',
       data: memberCertification,
     })
@@ -3420,7 +3420,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberCertification> = {},
   ): Promise<MemberCertification> {
     return this.request({
-      path: `/system/members/${parentId}/certifications/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/certifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3431,7 +3431,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/${parentId}/certifications/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/certifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3442,7 +3442,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberCertification: MemberCertification,
   ): Promise<MemberCertification> {
     return this.request({
-      path: `/system/members/${parentId}/certifications/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/certifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: memberCertification,
     })
@@ -3454,7 +3454,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberCertification> {
     return this.request({
-      path: `/system/members/${parentId}/certifications/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/certifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3465,7 +3465,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/members/${parentId}/certifications/count`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/certifications/count`,
       method: 'get',
       params,
     })
@@ -3476,7 +3476,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberDelegation> = {},
   ): Promise<Array<MemberDelegation>> {
     return this.request({
-      path: `/system/members/${parentId}/delegations`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/delegations`,
       method: 'get',
       params,
     })
@@ -3487,7 +3487,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberDelegation: MemberDelegation,
   ): Promise<MemberDelegation> {
     return this.request({
-      path: `/system/members/${parentId}/delegations`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/delegations`,
       method: 'post',
       data: memberDelegation,
     })
@@ -3499,7 +3499,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberDelegation> = {},
   ): Promise<MemberDelegation> {
     return this.request({
-      path: `/system/members/${parentId}/delegations/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/delegations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3510,7 +3510,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/${parentId}/delegations/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/delegations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3521,7 +3521,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberDelegation: MemberDelegation,
   ): Promise<MemberDelegation> {
     return this.request({
-      path: `/system/members/${parentId}/delegations/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/delegations/${integerPathParam('id', id)}`,
       method: 'put',
       data: memberDelegation,
     })
@@ -3533,7 +3533,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberDelegation> {
     return this.request({
-      path: `/system/members/${parentId}/delegations/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/delegations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3544,7 +3544,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/members/${parentId}/delegations/count`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/delegations/count`,
       method: 'get',
       params,
     })
@@ -3555,7 +3555,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ManagedDeviceAccount> = {},
   ): Promise<Array<ManagedDeviceAccount>> {
     return this.request({
-      path: `/system/members/${parentId}/managedDeviceAccounts`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/managedDeviceAccounts`,
       method: 'get',
       params,
     })
@@ -3566,7 +3566,7 @@ export class SystemAPI extends ManageBaseAPI {
     managedDeviceAccounts: IdCollection,
   ): Promise<BulkResult> {
     return this.request({
-      path: `/system/members/${parentId}/managedDeviceAccounts/bulk`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/managedDeviceAccounts/bulk`,
       method: 'delete',
       data: managedDeviceAccounts,
     })
@@ -3577,7 +3577,7 @@ export class SystemAPI extends ManageBaseAPI {
     managedDeviceAccounts: Array<ManagedDeviceAccount>,
   ): Promise<BulkResult> {
     return this.request({
-      path: `/system/members/${parentId}/managedDeviceAccounts/bulk`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/managedDeviceAccounts/bulk`,
       method: 'put',
       data: managedDeviceAccounts,
     })
@@ -3588,7 +3588,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberCertification> = {},
   ): Promise<Array<MemberCertification>> {
     return this.request({
-      path: `/system/members/${parentId}/mycertifications`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/mycertifications`,
       method: 'get',
       params,
     })
@@ -3599,7 +3599,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberCertification: MemberCertification,
   ): Promise<MemberCertification> {
     return this.request({
-      path: `/system/members/${parentId}/mycertifications`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/mycertifications`,
       method: 'post',
       data: memberCertification,
     })
@@ -3611,7 +3611,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberCertification> = {},
   ): Promise<MemberCertification> {
     return this.request({
-      path: `/system/members/${parentId}/mycertifications/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/mycertifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3622,7 +3622,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/${parentId}/mycertifications/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/mycertifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3633,7 +3633,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberCertification: MemberCertification,
   ): Promise<MemberCertification> {
     return this.request({
-      path: `/system/members/${parentId}/mycertifications/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/mycertifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: memberCertification,
     })
@@ -3645,7 +3645,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberCertification> {
     return this.request({
-      path: `/system/members/${parentId}/mycertifications/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/mycertifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3656,7 +3656,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/members/${parentId}/mycertifications/count`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/mycertifications/count`,
       method: 'get',
       params,
     })
@@ -3667,7 +3667,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberNotificationSetting> = {},
   ): Promise<Array<MemberNotificationSetting>> {
     return this.request({
-      path: `/system/members/${parentId}/notificationSettings`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/notificationSettings`,
       method: 'get',
       params,
     })
@@ -3678,7 +3678,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberNotificationSetting: MemberNotificationSetting,
   ): Promise<MemberNotificationSetting> {
     return this.request({
-      path: `/system/members/${parentId}/notificationSettings`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/notificationSettings`,
       method: 'post',
       data: memberNotificationSetting,
     })
@@ -3690,7 +3690,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberNotificationSetting> = {},
   ): Promise<MemberNotificationSetting> {
     return this.request({
-      path: `/system/members/${parentId}/notificationSettings/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/notificationSettings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3701,7 +3701,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/${parentId}/notificationSettings/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/notificationSettings/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3712,7 +3712,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberNotificationSetting: MemberNotificationSetting,
   ): Promise<MemberNotificationSetting> {
     return this.request({
-      path: `/system/members/${parentId}/notificationSettings/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/notificationSettings/${integerPathParam('id', id)}`,
       method: 'put',
       data: memberNotificationSetting,
     })
@@ -3724,7 +3724,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberNotificationSetting> {
     return this.request({
-      path: `/system/members/${parentId}/notificationSettings/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/notificationSettings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3735,7 +3735,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/members/${parentId}/notificationSettings/count`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/notificationSettings/count`,
       method: 'get',
       params,
     })
@@ -3746,7 +3746,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberPersona> = {},
   ): Promise<Array<MemberPersona>> {
     return this.request({
-      path: `/system/members/${parentId}/personas`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/personas`,
       method: 'get',
       params,
     })
@@ -3757,7 +3757,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberPersona: MemberPersona,
   ): Promise<MemberPersona> {
     return this.request({
-      path: `/system/members/${parentId}/personas`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/personas`,
       method: 'post',
       data: memberPersona,
     })
@@ -3769,7 +3769,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberPersona> = {},
   ): Promise<MemberPersona> {
     return this.request({
-      path: `/system/members/${parentId}/personas/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/personas/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3780,7 +3780,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/${parentId}/personas/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/personas/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3791,7 +3791,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberPersona: MemberPersona,
   ): Promise<MemberPersona> {
     return this.request({
-      path: `/system/members/${parentId}/personas/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/personas/${integerPathParam('id', id)}`,
       method: 'put',
       data: memberPersona,
     })
@@ -3803,7 +3803,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberPersona> {
     return this.request({
-      path: `/system/members/${parentId}/personas/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/personas/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3814,7 +3814,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/members/${parentId}/personas/count`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/personas/count`,
       method: 'get',
       params,
     })
@@ -3825,7 +3825,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberSkill> = {},
   ): Promise<Array<MemberSkill>> {
     return this.request({
-      path: `/system/members/${parentId}/skills`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/skills`,
       method: 'get',
       params,
     })
@@ -3836,7 +3836,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberSkill: MemberSkill,
   ): Promise<MemberSkill> {
     return this.request({
-      path: `/system/members/${parentId}/skills`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/skills`,
       method: 'post',
       data: memberSkill,
     })
@@ -3848,7 +3848,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberSkill> = {},
   ): Promise<MemberSkill> {
     return this.request({
-      path: `/system/members/${parentId}/skills/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/skills/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3859,7 +3859,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/${parentId}/skills/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/skills/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3870,7 +3870,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberSkill: MemberSkill,
   ): Promise<MemberSkill> {
     return this.request({
-      path: `/system/members/${parentId}/skills/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/skills/${integerPathParam('id', id)}`,
       method: 'put',
       data: memberSkill,
     })
@@ -3882,7 +3882,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberSkill> {
     return this.request({
-      path: `/system/members/${parentId}/skills/${id}`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/skills/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3893,7 +3893,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/members/${parentId}/skills/count`,
+      path: `/system/members/${integerPathParam('parentId', parentId)}/skills/count`,
       method: 'get',
       params,
     })
@@ -3901,7 +3901,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemMembersBySsoidDeactivateIamMember(ssoid: string): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/${ssoid}/deactivateIamMember`,
+      path: `/system/members/${stringPathParam('ssoid', ssoid)}/deactivateIamMember`,
       method: 'post',
     })
   }
@@ -3945,7 +3945,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberType> = {},
   ): Promise<MemberType> {
     return this.request({
-      path: `/system/members/types/${id}`,
+      path: `/system/members/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3953,14 +3953,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemMembersTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/members/types/${id}`,
+      path: `/system/members/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemMembersTypesById(id: number, type: MemberType): Promise<MemberType> {
     return this.request({
-      path: `/system/members/types/${id}`,
+      path: `/system/members/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: type,
     })
@@ -3971,7 +3971,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberType> {
     return this.request({
-      path: `/system/members/types/${id}`,
+      path: `/system/members/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3982,7 +3982,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberTypeInfo> = {},
   ): Promise<MemberTypeInfo> {
     return this.request({
-      path: `/system/members/types/${id}/info`,
+      path: `/system/members/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -4045,7 +4045,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberTemplate> = {},
   ): Promise<MemberTemplate> {
     return this.request({
-      path: `/system/membertemplates/${id}`,
+      path: `/system/membertemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4056,7 +4056,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberTemplate> {
     return this.request({
-      path: `/system/membertemplates/${id}`,
+      path: `/system/membertemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4091,7 +4091,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MenuEntry> = {},
   ): Promise<MenuEntry> {
     return this.request({
-      path: `/system/menuentries/${id}`,
+      path: `/system/menuentries/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4099,14 +4099,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemMenuentriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/menuentries/${id}`,
+      path: `/system/menuentries/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemMenuentriesById(id: number, menuEntry: MenuEntry): Promise<MenuEntry> {
     return this.request({
-      path: `/system/menuentries/${id}`,
+      path: `/system/menuentries/${integerPathParam('id', id)}`,
       method: 'put',
       data: menuEntry,
     })
@@ -4117,7 +4117,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MenuEntry> {
     return this.request({
-      path: `/system/menuentries/${id}`,
+      path: `/system/menuentries/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4128,7 +4128,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<string> = {},
   ): Promise<OctetStreamResponse> {
     return this.request({
-      path: `/system/menuentries/${id}/image`,
+      path: `/system/menuentries/${integerPathParam('id', id)}/image`,
       method: 'get',
       responseType: 'arraybuffer',
       params,
@@ -4137,7 +4137,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemMenuentriesByIdImage(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/menuentries/${id}/image`,
+      path: `/system/menuentries/${integerPathParam('id', id)}/image`,
       method: 'post',
     })
   }
@@ -4147,7 +4147,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MenuEntryLocation> = {},
   ): Promise<Array<MenuEntryLocation>> {
     return this.request({
-      path: `/system/menuEntries/${parentId}/locations`,
+      path: `/system/menuEntries/${integerPathParam('parentId', parentId)}/locations`,
       method: 'get',
       params,
     })
@@ -4158,7 +4158,7 @@ export class SystemAPI extends ManageBaseAPI {
     menuEntryLocation: MenuEntryLocation,
   ): Promise<MenuEntryLocation> {
     return this.request({
-      path: `/system/menuEntries/${parentId}/locations`,
+      path: `/system/menuEntries/${integerPathParam('parentId', parentId)}/locations`,
       method: 'post',
       data: menuEntryLocation,
     })
@@ -4170,7 +4170,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MenuEntryLocation> = {},
   ): Promise<MenuEntryLocation> {
     return this.request({
-      path: `/system/menuEntries/${parentId}/locations/${id}`,
+      path: `/system/menuEntries/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4181,7 +4181,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/menuEntries/${parentId}/locations/${id}`,
+      path: `/system/menuEntries/${integerPathParam('parentId', parentId)}/locations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4191,7 +4191,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/menuEntries/${parentId}/locations/count`,
+      path: `/system/menuEntries/${integerPathParam('parentId', parentId)}/locations/count`,
       method: 'get',
       params,
     })
@@ -4207,7 +4207,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemMyAccountById(id: number, params: CommonParameters<MyAccount> = {}): Promise<MyAccount> {
     return this.request({
-      path: `/system/myAccount/${id}`,
+      path: `/system/myAccount/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4215,7 +4215,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemMyAccountById(id: number, myAccount: MyAccount): Promise<MyAccount> {
     return this.request({
-      path: `/system/myAccount/${id}`,
+      path: `/system/myAccount/${integerPathParam('id', id)}`,
       method: 'put',
       data: myAccount,
     })
@@ -4223,7 +4223,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   patchSystemMyAccountById(id: number, patchOperations: Array<PatchOperation>): Promise<MyAccount> {
     return this.request({
-      path: `/system/myAccount/${id}`,
+      path: `/system/myAccount/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4234,7 +4234,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberDelegation> = {},
   ): Promise<Array<MemberDelegation>> {
     return this.request({
-      path: `/system/myAccount/${parentId}/delegations`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/delegations`,
       method: 'get',
       params,
     })
@@ -4245,7 +4245,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberDelegation: MemberDelegation,
   ): Promise<MemberDelegation> {
     return this.request({
-      path: `/system/myAccount/${parentId}/delegations`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/delegations`,
       method: 'post',
       data: memberDelegation,
     })
@@ -4257,7 +4257,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberDelegation> = {},
   ): Promise<MemberDelegation> {
     return this.request({
-      path: `/system/myAccount/${parentId}/delegations/${id}`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/delegations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4268,7 +4268,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/myAccount/${parentId}/delegations/${id}`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/delegations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4279,7 +4279,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberDelegation: MemberDelegation,
   ): Promise<MemberDelegation> {
     return this.request({
-      path: `/system/myAccount/${parentId}/delegations/${id}`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/delegations/${integerPathParam('id', id)}`,
       method: 'put',
       data: memberDelegation,
     })
@@ -4291,7 +4291,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberDelegation> {
     return this.request({
-      path: `/system/myAccount/${parentId}/delegations/${id}`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/delegations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4302,7 +4302,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/myAccount/${parentId}/delegations/count`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/delegations/count`,
       method: 'get',
       params,
     })
@@ -4313,7 +4313,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberSkill> = {},
   ): Promise<Array<MemberSkill>> {
     return this.request({
-      path: `/system/myAccount/${parentId}/skills`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/skills`,
       method: 'get',
       params,
     })
@@ -4324,7 +4324,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberSkill: MemberSkill,
   ): Promise<MemberSkill> {
     return this.request({
-      path: `/system/myAccount/${parentId}/skills`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/skills`,
       method: 'post',
       data: memberSkill,
     })
@@ -4336,7 +4336,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<MemberSkill> = {},
   ): Promise<MemberSkill> {
     return this.request({
-      path: `/system/myAccount/${parentId}/skills/${id}`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/skills/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4347,7 +4347,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/myAccount/${parentId}/skills/${id}`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/skills/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4358,7 +4358,7 @@ export class SystemAPI extends ManageBaseAPI {
     memberSkill: MemberSkill,
   ): Promise<MemberSkill> {
     return this.request({
-      path: `/system/myAccount/${parentId}/skills/${id}`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/skills/${integerPathParam('id', id)}`,
       method: 'put',
       data: memberSkill,
     })
@@ -4370,7 +4370,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MemberSkill> {
     return this.request({
-      path: `/system/myAccount/${parentId}/skills/${id}`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/skills/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4381,7 +4381,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/myAccount/${parentId}/skills/count`,
+      path: `/system/myAccount/${integerPathParam('parentId', parentId)}/skills/count`,
       method: 'get',
       params,
     })
@@ -4402,7 +4402,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<CorporateStructure> = {},
   ): Promise<CorporateStructure> {
     return this.request({
-      path: `/system/myCompany/corporateStructure/${id}`,
+      path: `/system/myCompany/corporateStructure/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4413,7 +4413,7 @@ export class SystemAPI extends ManageBaseAPI {
     corporateStructure: CorporateStructure,
   ): Promise<CorporateStructure> {
     return this.request({
-      path: `/system/myCompany/corporateStructure/${id}`,
+      path: `/system/myCompany/corporateStructure/${integerPathParam('id', id)}`,
       method: 'put',
       data: corporateStructure,
     })
@@ -4424,7 +4424,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CorporateStructure> {
     return this.request({
-      path: `/system/myCompany/corporateStructure/${id}`,
+      path: `/system/myCompany/corporateStructure/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4435,7 +4435,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<CorporateStructureInfo> = {},
   ): Promise<CorporateStructureInfo> {
     return this.request({
-      path: `/system/myCompany/corporateStructure/${id}/info`,
+      path: `/system/myCompany/corporateStructure/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -4484,7 +4484,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<CorporateStructureLevel> = {},
   ): Promise<CorporateStructureLevel> {
     return this.request({
-      path: `/system/myCompany/corporateStructureLevels/${id}`,
+      path: `/system/myCompany/corporateStructureLevels/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4510,7 +4510,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemMyCompanyCrmById(id: number, params: CommonParameters<Crm> = {}): Promise<Crm> {
     return this.request({
-      path: `/system/myCompany/crm/${id}`,
+      path: `/system/myCompany/crm/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4518,7 +4518,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemMyCompanyCrmById(id: number, crm: Crm): Promise<Crm> {
     return this.request({
-      path: `/system/myCompany/crm/${id}`,
+      path: `/system/myCompany/crm/${integerPathParam('id', id)}`,
       method: 'put',
       data: crm,
     })
@@ -4526,7 +4526,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   patchSystemMyCompanyCrmById(id: number, patchOperations: Array<PatchOperation>): Promise<Crm> {
     return this.request({
-      path: `/system/myCompany/crm/${id}`,
+      path: `/system/myCompany/crm/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4537,7 +4537,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<CrmInfo> = {},
   ): Promise<CrmInfo> {
     return this.request({
-      path: `/system/myCompany/crm/${id}/info`,
+      path: `/system/myCompany/crm/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -4582,7 +4582,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<DocumentSetup> = {},
   ): Promise<DocumentSetup> {
     return this.request({
-      path: `/system/mycompany/documents/${id}`,
+      path: `/system/mycompany/documents/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4590,7 +4590,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemMycompanyDocumentsById(id: number, document: DocumentSetup): Promise<DocumentSetup> {
     return this.request({
-      path: `/system/mycompany/documents/${id}`,
+      path: `/system/mycompany/documents/${integerPathParam('id', id)}`,
       method: 'put',
       data: document,
     })
@@ -4601,7 +4601,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<DocumentSetup> {
     return this.request({
-      path: `/system/mycompany/documents/${id}`,
+      path: `/system/mycompany/documents/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4622,7 +4622,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ServiceInfo> = {},
   ): Promise<ServiceInfo> {
     return this.request({
-      path: `/system/mycompany/info/services/${id}`,
+      path: `/system/mycompany/info/services/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4638,7 +4638,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemMyCompanyOtherById(id: number, params: CommonParameters<Other> = {}): Promise<Other> {
     return this.request({
-      path: `/system/myCompany/other/${id}`,
+      path: `/system/myCompany/other/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4646,7 +4646,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemMyCompanyOtherById(id: number, other: Other): Promise<Other> {
     return this.request({
-      path: `/system/myCompany/other/${id}`,
+      path: `/system/myCompany/other/${integerPathParam('id', id)}`,
       method: 'put',
       data: other,
     })
@@ -4657,7 +4657,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Other> {
     return this.request({
-      path: `/system/myCompany/other/${id}`,
+      path: `/system/myCompany/other/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4686,7 +4686,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ReportingService> = {},
   ): Promise<ReportingService> {
     return this.request({
-      path: `/system/mycompany/reportingServices/${id}`,
+      path: `/system/mycompany/reportingServices/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4697,7 +4697,7 @@ export class SystemAPI extends ManageBaseAPI {
     service: ReportingService,
   ): Promise<ReportingService> {
     return this.request({
-      path: `/system/mycompany/reportingServices/${id}`,
+      path: `/system/mycompany/reportingServices/${integerPathParam('id', id)}`,
       method: 'put',
       data: service,
     })
@@ -4708,7 +4708,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ReportingService> {
     return this.request({
-      path: `/system/mycompany/reportingServices/${id}`,
+      path: `/system/mycompany/reportingServices/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4716,7 +4716,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemMycompanyReportingServicesByIdTestConnection(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/system/mycompany/reportingServices/${id}/testConnection`,
+      path: `/system/mycompany/reportingServices/${integerPathParam('id', id)}/testConnection`,
       method: 'post',
     })
   }
@@ -4734,7 +4734,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Service> = {},
   ): Promise<Service> {
     return this.request({
-      path: `/system/mycompany/services/${id}`,
+      path: `/system/mycompany/services/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4742,7 +4742,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemMycompanyServicesById(id: number, service: Service): Promise<Service> {
     return this.request({
-      path: `/system/mycompany/services/${id}`,
+      path: `/system/mycompany/services/${integerPathParam('id', id)}`,
       method: 'put',
       data: service,
     })
@@ -4753,7 +4753,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Service> {
     return this.request({
-      path: `/system/mycompany/services/${id}`,
+      path: `/system/mycompany/services/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4774,7 +4774,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<TimeExpense> = {},
   ): Promise<TimeExpense> {
     return this.request({
-      path: `/system/myCompany/timeExpense/${id}`,
+      path: `/system/myCompany/timeExpense/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4782,7 +4782,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemMyCompanyTimeExpenseById(id: number, timeExpense: TimeExpense): Promise<TimeExpense> {
     return this.request({
-      path: `/system/myCompany/timeExpense/${id}`,
+      path: `/system/myCompany/timeExpense/${integerPathParam('id', id)}`,
       method: 'put',
       data: timeExpense,
     })
@@ -4793,7 +4793,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TimeExpense> {
     return this.request({
-      path: `/system/myCompany/timeExpense/${id}`,
+      path: `/system/myCompany/timeExpense/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4876,7 +4876,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<NotificationRecipient> = {},
   ): Promise<NotificationRecipient> {
     return this.request({
-      path: `/system/notificationRecipients/${id}`,
+      path: `/system/notificationRecipients/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4895,7 +4895,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Office365EmailApplicationInfo> = {},
   ): Promise<Office365EmailApplicationInfo> {
     return this.request({
-      path: `/system/office365/application/${id}/info`,
+      path: `/system/office365/application/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -4942,7 +4942,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Office365EmailSetup> = {},
   ): Promise<Office365EmailSetup> {
     return this.request({
-      path: `/system/office365/emailSetups/${id}`,
+      path: `/system/office365/emailSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -4950,7 +4950,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemOffice365EmailSetupsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/office365/emailSetups/${id}`,
+      path: `/system/office365/emailSetups/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -4960,7 +4960,7 @@ export class SystemAPI extends ManageBaseAPI {
     entity: Office365EmailSetup,
   ): Promise<Office365EmailSetup> {
     return this.request({
-      path: `/system/office365/emailSetups/${id}`,
+      path: `/system/office365/emailSetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: entity,
     })
@@ -4971,7 +4971,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Office365EmailSetup> {
     return this.request({
-      path: `/system/office365/emailSetups/${id}`,
+      path: `/system/office365/emailSetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -4979,7 +4979,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemOffice365EmailSetupsByIdAuthorize(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/system/office365/emailSetups/${id}/authorize`,
+      path: `/system/office365/emailSetups/${integerPathParam('id', id)}/authorize`,
       method: 'post',
     })
   }
@@ -4989,7 +4989,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<UserEmail> = {},
   ): Promise<Array<UserEmail>> {
     return this.request({
-      path: `/system/office365/emailSetups/${id}/getEmails/`,
+      path: `/system/office365/emailSetups/${integerPathParam('id', id)}/getEmails/`,
       method: 'get',
       params,
     })
@@ -4997,7 +4997,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemOffice365EmailSetupsByIdTestConnection(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/system/office365/emailSetups/${id}/testConnection`,
+      path: `/system/office365/emailSetups/${integerPathParam('id', id)}/testConnection`,
       method: 'post',
     })
   }
@@ -5025,7 +5025,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<OnPremiseSearchSetting> = {},
   ): Promise<OnPremiseSearchSetting> {
     return this.request({
-      path: `/system/onPremiseSearchSetting/${id}`,
+      path: `/system/onPremiseSearchSetting/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5036,7 +5036,7 @@ export class SystemAPI extends ManageBaseAPI {
     onPremiseSearchSetting: OnPremiseSearchSetting,
   ): Promise<OnPremiseSearchSetting> {
     return this.request({
-      path: `/system/onPremiseSearchSetting/${id}`,
+      path: `/system/onPremiseSearchSetting/${integerPathParam('id', id)}`,
       method: 'put',
       data: onPremiseSearchSetting,
     })
@@ -5047,7 +5047,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OnPremiseSearchSetting> {
     return this.request({
-      path: `/system/onPremiseSearchSetting/${id}`,
+      path: `/system/onPremiseSearchSetting/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5076,7 +5076,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<OsGradeWeight> = {},
   ): Promise<OsGradeWeight> {
     return this.request({
-      path: `/system/osgradeweights/${id}`,
+      path: `/system/osgradeweights/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5084,7 +5084,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemOsgradeweightsById(id: number, osGradeWeight: OsGradeWeight): Promise<OsGradeWeight> {
     return this.request({
-      path: `/system/osgradeweights/${id}`,
+      path: `/system/osgradeweights/${integerPathParam('id', id)}`,
       method: 'put',
       data: osGradeWeight,
     })
@@ -5095,7 +5095,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<OsGradeWeight> {
     return this.request({
-      path: `/system/osgradeweights/${id}`,
+      path: `/system/osgradeweights/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5122,7 +5122,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ParsingType> = {},
   ): Promise<ParsingType> {
     return this.request({
-      path: `/system/parsingTypes/${id}`,
+      path: `/system/parsingTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5151,7 +5151,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ParsingVariable> = {},
   ): Promise<ParsingVariable> {
     return this.request({
-      path: `/system/parsingVariables/${id}`,
+      path: `/system/parsingVariables/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5188,7 +5188,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<PortalReport> = {},
   ): Promise<PortalReport> {
     return this.request({
-      path: `/system/portalReports/${id}`,
+      path: `/system/portalReports/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5196,14 +5196,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemPortalReportsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/portalReports/${id}`,
+      path: `/system/portalReports/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemPortalReportsById(id: number, portalReport: PortalReport): Promise<PortalReport> {
     return this.request({
-      path: `/system/portalReports/${id}`,
+      path: `/system/portalReports/${integerPathParam('id', id)}`,
       method: 'put',
       data: portalReport,
     })
@@ -5214,7 +5214,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PortalReport> {
     return this.request({
-      path: `/system/portalReports/${id}`,
+      path: `/system/portalReports/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5249,7 +5249,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<QuoteLink> = {},
   ): Promise<QuoteLink> {
     return this.request({
-      path: `/system/quoteLinkSetup/${id}`,
+      path: `/system/quoteLinkSetup/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5257,14 +5257,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemQuoteLinkSetupById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/quoteLinkSetup/${id}`,
+      path: `/system/quoteLinkSetup/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemQuoteLinkSetupById(id: number, quoteLink: QuoteLink): Promise<QuoteLink> {
     return this.request({
-      path: `/system/quoteLinkSetup/${id}`,
+      path: `/system/quoteLinkSetup/${integerPathParam('id', id)}`,
       method: 'put',
       data: quoteLink,
     })
@@ -5275,7 +5275,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<QuoteLink> {
     return this.request({
-      path: `/system/quoteLinkSetup/${id}`,
+      path: `/system/quoteLinkSetup/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5320,7 +5320,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ReportCard> = {},
   ): Promise<ReportCard> {
     return this.request({
-      path: `/system/reportCards/${id}`,
+      path: `/system/reportCards/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5328,14 +5328,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemReportCardsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/reportCards/${id}`,
+      path: `/system/reportCards/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemReportCardsById(id: number, reportCard: ReportCard): Promise<ReportCard> {
     return this.request({
-      path: `/system/reportCards/${id}`,
+      path: `/system/reportCards/${integerPathParam('id', id)}`,
       method: 'put',
       data: reportCard,
     })
@@ -5346,7 +5346,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ReportCard> {
     return this.request({
-      path: `/system/reportCards/${id}`,
+      path: `/system/reportCards/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5357,7 +5357,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ReportCardInfo> = {},
   ): Promise<ReportCardInfo> {
     return this.request({
-      path: `/system/reportCards/${id}/info`,
+      path: `/system/reportCards/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -5368,7 +5368,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ReportCardDetail> = {},
   ): Promise<Array<ReportCardDetail>> {
     return this.request({
-      path: `/system/reportCards/${parentId}/details`,
+      path: `/system/reportCards/${integerPathParam('parentId', parentId)}/details`,
       method: 'get',
       params,
     })
@@ -5379,7 +5379,7 @@ export class SystemAPI extends ManageBaseAPI {
     reportCardDetail: ReportCardDetail,
   ): Promise<ReportCardDetail> {
     return this.request({
-      path: `/system/reportCards/${parentId}/details`,
+      path: `/system/reportCards/${integerPathParam('parentId', parentId)}/details`,
       method: 'post',
       data: reportCardDetail,
     })
@@ -5391,7 +5391,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ReportCardDetail> = {},
   ): Promise<ReportCardDetail> {
     return this.request({
-      path: `/system/reportCards/${parentId}/details/${id}`,
+      path: `/system/reportCards/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5402,7 +5402,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/reportCards/${parentId}/details/${id}`,
+      path: `/system/reportCards/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -5413,7 +5413,7 @@ export class SystemAPI extends ManageBaseAPI {
     reportCardDetail: ReportCardDetail,
   ): Promise<ReportCardDetail> {
     return this.request({
-      path: `/system/reportCards/${parentId}/details/${id}`,
+      path: `/system/reportCards/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'put',
       data: reportCardDetail,
     })
@@ -5425,7 +5425,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ReportCardDetail> {
     return this.request({
-      path: `/system/reportCards/${parentId}/details/${id}`,
+      path: `/system/reportCards/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5436,7 +5436,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/reportCards/${parentId}/details/count`,
+      path: `/system/reportCards/${integerPathParam('parentId', parentId)}/details/count`,
       method: 'get',
       params,
     })
@@ -5481,7 +5481,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ReportDataResponse> = {},
   ): Promise<ReportDataResponse> {
     return this.request({
-      path: `/system/reports/${reportName}`,
+      path: `/system/reports/${stringPathParam('reportName', reportName)}`,
       method: 'get',
       params,
     })
@@ -5492,7 +5492,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<ReportColumnDefinition> = {},
   ): Promise<Array<ReportColumnDefinition>> {
     return this.request({
-      path: `/system/reports/${reportName}/columns`,
+      path: `/system/reports/${stringPathParam('reportName', reportName)}/columns`,
       method: 'get',
       params,
     })
@@ -5503,7 +5503,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/reports/${reportName}/count`,
+      path: `/system/reports/${stringPathParam('reportName', reportName)}/count`,
       method: 'get',
       params,
     })
@@ -5532,7 +5532,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SecurityRole> = {},
   ): Promise<SecurityRole> {
     return this.request({
-      path: `/system/securityroles/${id}`,
+      path: `/system/securityroles/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5540,7 +5540,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemSecurityrolesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/securityroles/${id}`,
+      path: `/system/securityroles/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -5550,7 +5550,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SecurityRoleInfo> = {},
   ): Promise<SecurityRoleInfo> {
     return this.request({
-      path: `/system/securityroles/${id}/info`,
+      path: `/system/securityroles/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -5561,7 +5561,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SecurityRoleSetting> = {},
   ): Promise<Array<SecurityRoleSetting>> {
     return this.request({
-      path: `/system/securityRoles/${parentId}/settings`,
+      path: `/system/securityRoles/${integerPathParam('parentId', parentId)}/settings`,
       method: 'get',
       params,
     })
@@ -5573,7 +5573,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SecurityRoleSetting> = {},
   ): Promise<SecurityRoleSetting> {
     return this.request({
-      path: `/system/securityRoles/${parentId}/settings/${id}`,
+      path: `/system/securityRoles/${integerPathParam('parentId', parentId)}/settings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5584,7 +5584,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/securityRoles/${parentId}/settings/count`,
+      path: `/system/securityRoles/${integerPathParam('parentId', parentId)}/settings/count`,
       method: 'get',
       params,
     })
@@ -5629,7 +5629,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SystemSetting> = {},
   ): Promise<SystemSetting> {
     return this.request({
-      path: `/system/settings/${id}`,
+      path: `/system/settings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5637,7 +5637,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemSettingsById(id: number, systemSetting: SystemSetting): Promise<SystemSetting> {
     return this.request({
-      path: `/system/settings/${id}`,
+      path: `/system/settings/${integerPathParam('id', id)}`,
       method: 'put',
       data: systemSetting,
     })
@@ -5648,7 +5648,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SystemSetting> {
     return this.request({
-      path: `/system/settings/${id}`,
+      path: `/system/settings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5675,7 +5675,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SetupScreen> = {},
   ): Promise<SetupScreen> {
     return this.request({
-      path: `/system/setupScreens/${id}`,
+      path: `/system/setupScreens/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5712,7 +5712,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SkillCategory> = {},
   ): Promise<SkillCategory> {
     return this.request({
-      path: `/system/skillCategories/${id}`,
+      path: `/system/skillCategories/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5720,14 +5720,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemSkillCategoriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/skillCategories/${id}`,
+      path: `/system/skillCategories/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemSkillCategoriesById(id: number, skillCategory: SkillCategory): Promise<SkillCategory> {
     return this.request({
-      path: `/system/skillCategories/${id}`,
+      path: `/system/skillCategories/${integerPathParam('id', id)}`,
       method: 'put',
       data: skillCategory,
     })
@@ -5738,7 +5738,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SkillCategory> {
     return this.request({
-      path: `/system/skillCategories/${id}`,
+      path: `/system/skillCategories/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5770,7 +5770,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemSkillsById(id: number, params: CommonParameters<Skill> = {}): Promise<Skill> {
     return this.request({
-      path: `/system/skills/${id}`,
+      path: `/system/skills/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5778,14 +5778,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemSkillsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/skills/${id}`,
+      path: `/system/skills/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemSkillsById(id: number, skill: Skill): Promise<Skill> {
     return this.request({
-      path: `/system/skills/${id}`,
+      path: `/system/skills/${integerPathParam('id', id)}`,
       method: 'put',
       data: skill,
     })
@@ -5793,7 +5793,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   patchSystemSkillsById(id: number, patchOperations: Array<PatchOperation>): Promise<Skill> {
     return this.request({
-      path: `/system/skills/${id}`,
+      path: `/system/skills/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5804,7 +5804,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SkillInfo> = {},
   ): Promise<SkillInfo> {
     return this.request({
-      path: `/system/skills/${id}/info`,
+      path: `/system/skills/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -5857,7 +5857,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SsoConfiguration> = {},
   ): Promise<SsoConfiguration> {
     return this.request({
-      path: `/system/ssoConfigurations/${id}`,
+      path: `/system/ssoConfigurations/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5868,7 +5868,7 @@ export class SystemAPI extends ManageBaseAPI {
     ssoConfiguration: SsoConfiguration,
   ): Promise<SsoConfiguration> {
     return this.request({
-      path: `/system/ssoConfigurations/${id}`,
+      path: `/system/ssoConfigurations/${integerPathParam('id', id)}`,
       method: 'put',
       data: ssoConfiguration,
     })
@@ -5879,7 +5879,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SsoConfiguration> {
     return this.request({
-      path: `/system/ssoConfigurations/${id}`,
+      path: `/system/ssoConfigurations/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -5887,7 +5887,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemSsoConfigurationsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/ssoConfigurations/${id}`,
+      path: `/system/ssoConfigurations/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -5897,7 +5897,7 @@ export class SystemAPI extends ManageBaseAPI {
     ssoConfiguration: SsoConfiguration,
   ): Promise<SsoConfiguration> {
     return this.request({
-      path: `/system/ssoConfigurations/${id}/registertoken`,
+      path: `/system/ssoConfigurations/${integerPathParam('id', id)}/registertoken`,
       method: 'post',
       data: ssoConfiguration,
     })
@@ -5908,7 +5908,7 @@ export class SystemAPI extends ManageBaseAPI {
     ssoConfiguration: SsoConfiguration,
   ): Promise<SsoConfiguration> {
     return this.request({
-      path: `/system/ssoConfigurations/${id}/submitmembers`,
+      path: `/system/ssoConfigurations/${integerPathParam('id', id)}/submitmembers`,
       method: 'post',
       data: ssoConfiguration,
     })
@@ -5935,7 +5935,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SsoUser> = {},
   ): Promise<SsoUser> {
     return this.request({
-      path: `/system/ssoUsers/${externalId}`,
+      path: `/system/ssoUsers/${integerPathParam('externalId', externalId)}`,
       method: 'get',
       params,
     })
@@ -5972,7 +5972,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<StandardNote> = {},
   ): Promise<StandardNote> {
     return this.request({
-      path: `/system/standardNotes/${id}`,
+      path: `/system/standardNotes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -5980,14 +5980,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemStandardNotesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/standardNotes/${id}`,
+      path: `/system/standardNotes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemStandardNotesById(id: number, standardNote: StandardNote): Promise<StandardNote> {
     return this.request({
-      path: `/system/standardNotes/${id}`,
+      path: `/system/standardNotes/${integerPathParam('id', id)}`,
       method: 'put',
       data: standardNote,
     })
@@ -5998,7 +5998,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<StandardNote> {
     return this.request({
-      path: `/system/standardNotes/${id}`,
+      path: `/system/standardNotes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6017,7 +6017,7 @@ export class SystemAPI extends ManageBaseAPI {
     object: Record<string, unknown>,
   ): Promise<StandardReportResult> {
     return this.request({
-      path: `/system/standardreport/${id}`,
+      path: `/system/standardreport/${integerPathParam('id', id)}`,
       method: 'post',
       data: object,
     })
@@ -6028,7 +6028,7 @@ export class SystemAPI extends ManageBaseAPI {
     object: Record<string, unknown>,
   ): Promise<StandardReportResult> {
     return this.request({
-      path: `/system/standardreport/${reportlink}`,
+      path: `/system/standardreport/${stringPathParam('reportlink', reportlink)}`,
       method: 'post',
       data: object,
     })
@@ -6056,7 +6056,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SurveyQuestionValue> = {},
   ): Promise<Array<SurveyQuestionValue>> {
     return this.request({
-      path: `/system/surveys/${grandparentId}/questions/${parentId}/values`,
+      path: `/system/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values`,
       method: 'get',
       params,
     })
@@ -6068,7 +6068,7 @@ export class SystemAPI extends ManageBaseAPI {
     surveyQuestionValue: SurveyQuestionValue,
   ): Promise<SurveyQuestionValue> {
     return this.request({
-      path: `/system/surveys/${grandparentId}/questions/${parentId}/values`,
+      path: `/system/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values`,
       method: 'post',
       data: surveyQuestionValue,
     })
@@ -6081,7 +6081,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SurveyQuestionValue> = {},
   ): Promise<SurveyQuestionValue> {
     return this.request({
-      path: `/system/surveys/${grandparentId}/questions/${parentId}/values/${id}`,
+      path: `/system/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6093,7 +6093,7 @@ export class SystemAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/surveys/${grandparentId}/questions/${parentId}/values/${id}`,
+      path: `/system/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -6105,7 +6105,7 @@ export class SystemAPI extends ManageBaseAPI {
     surveyQuestionValue: SurveyQuestionValue,
   ): Promise<SurveyQuestionValue> {
     return this.request({
-      path: `/system/surveys/${grandparentId}/questions/${parentId}/values/${id}`,
+      path: `/system/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}`,
       method: 'put',
       data: surveyQuestionValue,
     })
@@ -6118,7 +6118,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SurveyQuestionValue> {
     return this.request({
-      path: `/system/surveys/${grandparentId}/questions/${parentId}/values/${id}`,
+      path: `/system/surveys/${integerPathParam('grandparentId', grandparentId)}/questions/${integerPathParam('parentId', parentId)}/values/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6126,7 +6126,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemSurveysById(id: number, params: CommonParameters<Survey> = {}): Promise<Survey> {
     return this.request({
-      path: `/system/surveys/${id}`,
+      path: `/system/surveys/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6134,14 +6134,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemSurveysById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/surveys/${id}`,
+      path: `/system/surveys/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemSurveysById(id: number, survey: Survey): Promise<Survey> {
     return this.request({
-      path: `/system/surveys/${id}`,
+      path: `/system/surveys/${integerPathParam('id', id)}`,
       method: 'put',
       data: survey,
     })
@@ -6149,7 +6149,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   patchSystemSurveysById(id: number, patchOperations: Array<PatchOperation>): Promise<Survey> {
     return this.request({
-      path: `/system/surveys/${id}`,
+      path: `/system/surveys/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6157,7 +6157,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemSurveysByIdCopy(id: number): Promise<Survey> {
     return this.request({
-      path: `/system/surveys/${id}/copy`,
+      path: `/system/surveys/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -6167,7 +6167,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SurveyInfo> = {},
   ): Promise<SurveyInfo> {
     return this.request({
-      path: `/system/surveys/${id}/info`,
+      path: `/system/surveys/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -6178,7 +6178,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SurveyQuestion> = {},
   ): Promise<Array<SurveyQuestion>> {
     return this.request({
-      path: `/system/surveys/${parentId}/questions`,
+      path: `/system/surveys/${integerPathParam('parentId', parentId)}/questions`,
       method: 'get',
       params,
     })
@@ -6189,7 +6189,7 @@ export class SystemAPI extends ManageBaseAPI {
     surveyQuestion: SurveyQuestion,
   ): Promise<SurveyQuestion> {
     return this.request({
-      path: `/system/surveys/${parentId}/questions`,
+      path: `/system/surveys/${integerPathParam('parentId', parentId)}/questions`,
       method: 'post',
       data: surveyQuestion,
     })
@@ -6201,7 +6201,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<SurveyQuestion> = {},
   ): Promise<SurveyQuestion> {
     return this.request({
-      path: `/system/surveys/${parentId}/questions/${id}`,
+      path: `/system/surveys/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6212,7 +6212,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/surveys/${parentId}/questions/${id}`,
+      path: `/system/surveys/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -6223,7 +6223,7 @@ export class SystemAPI extends ManageBaseAPI {
     surveyQuestion: SurveyQuestion,
   ): Promise<SurveyQuestion> {
     return this.request({
-      path: `/system/surveys/${parentId}/questions/${id}`,
+      path: `/system/surveys/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'put',
       data: surveyQuestion,
     })
@@ -6235,7 +6235,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SurveyQuestion> {
     return this.request({
-      path: `/system/surveys/${parentId}/questions/${id}`,
+      path: `/system/surveys/${integerPathParam('parentId', parentId)}/questions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6246,7 +6246,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/surveys/${parentId}/questions/count`,
+      path: `/system/surveys/${integerPathParam('parentId', parentId)}/questions/count`,
       method: 'get',
       params,
     })
@@ -6299,7 +6299,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<TimeZoneSetup> = {},
   ): Promise<TimeZoneSetup> {
     return this.request({
-      path: `/system/timeZoneSetups/${id}`,
+      path: `/system/timeZoneSetups/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6307,7 +6307,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   putSystemTimeZoneSetupsById(id: number, timeZoneSetup: TimeZoneSetup): Promise<TimeZoneSetup> {
     return this.request({
-      path: `/system/timeZoneSetups/${id}`,
+      path: `/system/timeZoneSetups/${integerPathParam('id', id)}`,
       method: 'put',
       data: timeZoneSetup,
     })
@@ -6318,7 +6318,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TimeZoneSetup> {
     return this.request({
-      path: `/system/timeZoneSetups/${id}`,
+      path: `/system/timeZoneSetups/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6326,7 +6326,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemTimeZoneSetupsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/timeZoneSetups/${id}`,
+      path: `/system/timeZoneSetups/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -6336,7 +6336,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<TimeZoneSetupInfo> = {},
   ): Promise<TimeZoneSetupInfo> {
     return this.request({
-      path: `/system/timeZoneSetups/${id}/info`,
+      path: `/system/timeZoneSetups/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -6391,7 +6391,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<TodayPageCategory> = {},
   ): Promise<TodayPageCategory> {
     return this.request({
-      path: `/system/todayPageCategories/${id}`,
+      path: `/system/todayPageCategories/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6399,7 +6399,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemTodayPageCategoriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/todayPageCategories/${id}`,
+      path: `/system/todayPageCategories/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -6409,7 +6409,7 @@ export class SystemAPI extends ManageBaseAPI {
     todayPageCategory: TodayPageCategory,
   ): Promise<TodayPageCategory> {
     return this.request({
-      path: `/system/todayPageCategories/${id}`,
+      path: `/system/todayPageCategories/${integerPathParam('id', id)}`,
       method: 'put',
       data: todayPageCategory,
     })
@@ -6420,7 +6420,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TodayPageCategory> {
     return this.request({
-      path: `/system/todayPageCategories/${id}`,
+      path: `/system/todayPageCategories/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6457,7 +6457,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<TodayPageLink> = {},
   ): Promise<TodayPageLink> {
     return this.request({
-      path: `/system/todayPagelinks/${id}`,
+      path: `/system/todayPagelinks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6465,7 +6465,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemTodayPagelinksById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/todayPagelinks/${id}`,
+      path: `/system/todayPagelinks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -6475,7 +6475,7 @@ export class SystemAPI extends ManageBaseAPI {
     companyTypeAssociation: TodayPageLink,
   ): Promise<TodayPageLink> {
     return this.request({
-      path: `/system/todayPagelinks/${id}`,
+      path: `/system/todayPagelinks/${integerPathParam('id', id)}`,
       method: 'put',
       data: companyTypeAssociation,
     })
@@ -6486,7 +6486,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<TodayPageLink> {
     return this.request({
-      path: `/system/todayPagelinks/${id}`,
+      path: `/system/todayPagelinks/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6523,7 +6523,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<UserDefinedField> = {},
   ): Promise<UserDefinedField> {
     return this.request({
-      path: `/system/userDefinedFields/${id}`,
+      path: `/system/userDefinedFields/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6531,7 +6531,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemUserDefinedFieldsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/userDefinedFields/${id}`,
+      path: `/system/userDefinedFields/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -6541,7 +6541,7 @@ export class SystemAPI extends ManageBaseAPI {
     userDefinedField: UserDefinedField,
   ): Promise<UserDefinedField> {
     return this.request({
-      path: `/system/userDefinedFields/${id}`,
+      path: `/system/userDefinedFields/${integerPathParam('id', id)}`,
       method: 'put',
       data: userDefinedField,
     })
@@ -6552,7 +6552,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<UserDefinedField> {
     return this.request({
-      path: `/system/userDefinedFields/${id}`,
+      path: `/system/userDefinedFields/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6563,7 +6563,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<UserDefinedFieldInfo> = {},
   ): Promise<UserDefinedFieldInfo> {
     return this.request({
-      path: `/system/userDefinedFields/${id}/info`,
+      path: `/system/userDefinedFields/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -6620,7 +6620,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowActionAutomateParameter> = {},
   ): Promise<Array<WorkflowActionAutomateParameter>> {
     return this.request({
-      path: `/system/workflowActions/${parentId}/automateParameters`,
+      path: `/system/workflowActions/${integerPathParam('parentId', parentId)}/automateParameters`,
       method: 'get',
       params,
     })
@@ -6631,7 +6631,7 @@ export class SystemAPI extends ManageBaseAPI {
     workflowActionAutomateParameter: WorkflowActionAutomateParameter,
   ): Promise<WorkflowActionAutomateParameter> {
     return this.request({
-      path: `/system/workflowActions/${parentId}/automateParameters`,
+      path: `/system/workflowActions/${integerPathParam('parentId', parentId)}/automateParameters`,
       method: 'post',
       data: workflowActionAutomateParameter,
     })
@@ -6643,7 +6643,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowActionAutomateParameter> = {},
   ): Promise<WorkflowActionAutomateParameter> {
     return this.request({
-      path: `/system/workflowActions/${parentId}/automateParameters/${id}`,
+      path: `/system/workflowActions/${integerPathParam('parentId', parentId)}/automateParameters/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6654,7 +6654,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/workflowActions/${parentId}/automateParameters/${id}`,
+      path: `/system/workflowActions/${integerPathParam('parentId', parentId)}/automateParameters/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -6665,7 +6665,7 @@ export class SystemAPI extends ManageBaseAPI {
     workflowActionAutomateParameter: WorkflowActionAutomateParameter,
   ): Promise<WorkflowActionAutomateParameter> {
     return this.request({
-      path: `/system/workflowActions/${parentId}/automateParameters/${id}`,
+      path: `/system/workflowActions/${integerPathParam('parentId', parentId)}/automateParameters/${integerPathParam('id', id)}`,
       method: 'put',
       data: workflowActionAutomateParameter,
     })
@@ -6677,7 +6677,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<WorkflowActionAutomateParameter> {
     return this.request({
-      path: `/system/workflowActions/${parentId}/automateParameters/${id}`,
+      path: `/system/workflowActions/${integerPathParam('parentId', parentId)}/automateParameters/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6688,7 +6688,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/workflowActions/${parentId}/automateParameters/count`,
+      path: `/system/workflowActions/${integerPathParam('parentId', parentId)}/automateParameters/count`,
       method: 'get',
       params,
     })
@@ -6709,7 +6709,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowActionAutomateParameter> = {},
   ): Promise<WorkflowActionAutomateParameter> {
     return this.request({
-      path: `/system/workflowActions/automateParameters/${id}`,
+      path: `/system/workflowActions/automateParameters/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6737,7 +6737,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowAction> = {},
   ): Promise<Array<WorkflowAction>> {
     return this.request({
-      path: `/system/workflows/${grandparentId}/events/${parentId}/actions`,
+      path: `/system/workflows/${integerPathParam('grandparentId', grandparentId)}/events/${integerPathParam('parentId', parentId)}/actions`,
       method: 'get',
       params,
     })
@@ -6749,7 +6749,7 @@ export class SystemAPI extends ManageBaseAPI {
     workflowAction: WorkflowAction,
   ): Promise<WorkflowAction> {
     return this.request({
-      path: `/system/workflows/${grandparentId}/events/${parentId}/actions`,
+      path: `/system/workflows/${integerPathParam('grandparentId', grandparentId)}/events/${integerPathParam('parentId', parentId)}/actions`,
       method: 'post',
       data: workflowAction,
     })
@@ -6762,7 +6762,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowAction> = {},
   ): Promise<WorkflowAction> {
     return this.request({
-      path: `/system/workflows/${grandparentId}/events/${parentId}/actions/${id}`,
+      path: `/system/workflows/${integerPathParam('grandparentId', grandparentId)}/events/${integerPathParam('parentId', parentId)}/actions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6774,7 +6774,7 @@ export class SystemAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/workflows/${grandparentId}/events/${parentId}/actions/${id}`,
+      path: `/system/workflows/${integerPathParam('grandparentId', grandparentId)}/events/${integerPathParam('parentId', parentId)}/actions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -6786,7 +6786,7 @@ export class SystemAPI extends ManageBaseAPI {
     workflowAction: WorkflowAction,
   ): Promise<WorkflowAction> {
     return this.request({
-      path: `/system/workflows/${grandparentId}/events/${parentId}/actions/${id}`,
+      path: `/system/workflows/${integerPathParam('grandparentId', grandparentId)}/events/${integerPathParam('parentId', parentId)}/actions/${integerPathParam('id', id)}`,
       method: 'put',
       data: workflowAction,
     })
@@ -6799,7 +6799,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<WorkflowAction> {
     return this.request({
-      path: `/system/workflows/${grandparentId}/events/${parentId}/actions/${id}`,
+      path: `/system/workflows/${integerPathParam('grandparentId', grandparentId)}/events/${integerPathParam('parentId', parentId)}/actions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6811,7 +6811,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/workflows/${grandparentId}/events/${parentId}/actions/count`,
+      path: `/system/workflows/${integerPathParam('grandparentId', grandparentId)}/events/${integerPathParam('parentId', parentId)}/actions/count`,
       method: 'get',
       params,
     })
@@ -6823,7 +6823,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowTriggerOption> = {},
   ): Promise<Array<WorkflowTriggerOption>> {
     return this.request({
-      path: `/system/workflows/${grandparentId}/triggers/${parentId}/options`,
+      path: `/system/workflows/${integerPathParam('grandparentId', grandparentId)}/triggers/${integerPathParam('parentId', parentId)}/options`,
       method: 'get',
       params,
     })
@@ -6835,7 +6835,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/workflows/${grandparentId}/triggers/${parentId}/options/count`,
+      path: `/system/workflows/${integerPathParam('grandparentId', grandparentId)}/triggers/${integerPathParam('parentId', parentId)}/options/count`,
       method: 'get',
       params,
     })
@@ -6843,7 +6843,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   getSystemWorkflowsById(id: number, params: CommonParameters<Workflow> = {}): Promise<Workflow> {
     return this.request({
-      path: `/system/workflows/${id}`,
+      path: `/system/workflows/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6851,14 +6851,14 @@ export class SystemAPI extends ManageBaseAPI {
 
   deleteSystemWorkflowsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/workflows/${id}`,
+      path: `/system/workflows/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putSystemWorkflowsById(id: number, workflow: Workflow): Promise<Workflow> {
     return this.request({
-      path: `/system/workflows/${id}`,
+      path: `/system/workflows/${integerPathParam('id', id)}`,
       method: 'put',
       data: workflow,
     })
@@ -6866,7 +6866,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   patchSystemWorkflowsById(id: number, patchOperations: Array<PatchOperation>): Promise<Workflow> {
     return this.request({
-      path: `/system/workflows/${id}`,
+      path: `/system/workflows/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6874,7 +6874,7 @@ export class SystemAPI extends ManageBaseAPI {
 
   postSystemWorkflowsByIdCopy(id: number): Promise<Workflow> {
     return this.request({
-      path: `/system/workflows/${id}/copy`,
+      path: `/system/workflows/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -6884,7 +6884,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowAttachment> = {},
   ): Promise<Array<WorkflowAttachment>> {
     return this.request({
-      path: `/system/workflows/${parentId}/attachments`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/attachments`,
       method: 'get',
       params,
     })
@@ -6896,7 +6896,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowAttachment> = {},
   ): Promise<WorkflowAttachment> {
     return this.request({
-      path: `/system/workflows/${parentId}/attachments/${id}`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/attachments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6907,7 +6907,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/workflows/${parentId}/attachments/count`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/attachments/count`,
       method: 'get',
       params,
     })
@@ -6918,7 +6918,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowEvent> = {},
   ): Promise<Array<WorkflowEvent>> {
     return this.request({
-      path: `/system/workflows/${parentId}/events`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/events`,
       method: 'get',
       params,
     })
@@ -6929,7 +6929,7 @@ export class SystemAPI extends ManageBaseAPI {
     workflowEvent: WorkflowEvent,
   ): Promise<WorkflowEvent> {
     return this.request({
-      path: `/system/workflows/${parentId}/events`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/events`,
       method: 'post',
       data: workflowEvent,
     })
@@ -6941,7 +6941,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowEvent> = {},
   ): Promise<WorkflowEvent> {
     return this.request({
-      path: `/system/workflows/${parentId}/events/${id}`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/events/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -6952,7 +6952,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/workflows/${parentId}/events/${id}`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/events/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -6963,7 +6963,7 @@ export class SystemAPI extends ManageBaseAPI {
     workflowEvent: WorkflowEvent,
   ): Promise<WorkflowEvent> {
     return this.request({
-      path: `/system/workflows/${parentId}/events/${id}`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/events/${integerPathParam('id', id)}`,
       method: 'put',
       data: workflowEvent,
     })
@@ -6975,7 +6975,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<WorkflowEvent> {
     return this.request({
-      path: `/system/workflows/${parentId}/events/${id}`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/events/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -6986,7 +6986,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<WorkflowEvent> {
     return this.request({
-      path: `/system/workflows/${parentId}/events/${id}/copy`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/events/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -6997,7 +6997,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<object> = {},
   ): Promise<Array<object>> {
     return this.request({
-      path: `/system/workflows/${parentId}/events/${id}/test`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/events/${integerPathParam('id', id)}/test`,
       method: 'get',
       params,
     })
@@ -7008,7 +7008,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/workflows/${parentId}/events/count`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/events/count`,
       method: 'get',
       params,
     })
@@ -7019,7 +7019,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowNotifyType> = {},
   ): Promise<Array<WorkflowNotifyType>> {
     return this.request({
-      path: `/system/workflows/${parentId}/notifyTypes`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/notifyTypes`,
       method: 'get',
       params,
     })
@@ -7031,7 +7031,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowNotifyType> = {},
   ): Promise<WorkflowNotifyType> {
     return this.request({
-      path: `/system/workflows/${parentId}/notifyTypes/${id}`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/notifyTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -7043,7 +7043,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowNotifyTypeInfo> = {},
   ): Promise<WorkflowNotifyTypeInfo> {
     return this.request({
-      path: `/system/workflows/${parentId}/notifyTypes/${id}/info`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/notifyTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -7054,7 +7054,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/workflows/${parentId}/notifyTypes/count`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/notifyTypes/count`,
       method: 'get',
       params,
     })
@@ -7065,7 +7065,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowNotifyTypeInfo> = {},
   ): Promise<Array<WorkflowNotifyTypeInfo>> {
     return this.request({
-      path: `/system/workflows/${parentId}/notifyTypes/info`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/notifyTypes/info`,
       method: 'get',
       params,
     })
@@ -7076,7 +7076,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/workflows/${parentId}/notifyTypes/info/count`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/notifyTypes/info/count`,
       method: 'get',
       params,
     })
@@ -7087,7 +7087,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowTrigger> = {},
   ): Promise<Array<WorkflowTrigger>> {
     return this.request({
-      path: `/system/workflows/${parentId}/triggers`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/triggers`,
       method: 'get',
       params,
     })
@@ -7098,7 +7098,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/system/workflows/${parentId}/triggers/count`,
+      path: `/system/workflows/${integerPathParam('parentId', parentId)}/triggers/count`,
       method: 'get',
       params,
     })
@@ -7119,7 +7119,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowAttachment> = {},
   ): Promise<Array<WorkflowAttachment>> {
     return this.request({
-      path: `/system/workflows/attachments/${id}`,
+      path: `/system/workflows/attachments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -7148,7 +7148,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowEvent> = {},
   ): Promise<WorkflowEvent> {
     return this.request({
-      path: `/system/workflows/events/${id}`,
+      path: `/system/workflows/events/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -7169,7 +7169,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowAction> = {},
   ): Promise<WorkflowAction> {
     return this.request({
-      path: `/system/workflows/events/actions/${id}`,
+      path: `/system/workflows/events/actions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -7190,7 +7190,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowNotifyType> = {},
   ): Promise<Array<WorkflowNotifyType>> {
     return this.request({
-      path: `/system/workflows/notifyTypes/${id}`,
+      path: `/system/workflows/notifyTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -7211,7 +7211,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowTableType> = {},
   ): Promise<WorkflowTableType> {
     return this.request({
-      path: `/system/workflows/tableTypes/${id}`,
+      path: `/system/workflows/tableTypes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -7222,7 +7222,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowTableTypeInfo> = {},
   ): Promise<WorkflowTableTypeInfo> {
     return this.request({
-      path: `/system/workflows/tableTypes/${id}/info`,
+      path: `/system/workflows/tableTypes/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -7233,7 +7233,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowTrigger> = {},
   ): Promise<Array<WorkflowTrigger>> {
     return this.request({
-      path: `/system/workflows/tableTypes/${id}/triggers`,
+      path: `/system/workflows/tableTypes/${integerPathParam('id', id)}/triggers`,
       method: 'get',
       params,
     })
@@ -7245,7 +7245,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowTriggerOption> = {},
   ): Promise<Array<WorkflowTriggerOption>> {
     return this.request({
-      path: `/system/workflows/tableTypes/${id}/triggers/${parentId}/options`,
+      path: `/system/workflows/tableTypes/${integerPathParam('id', id)}/triggers/${integerPathParam('parentId', parentId)}/options`,
       method: 'get',
       params,
     })
@@ -7312,7 +7312,7 @@ export class SystemAPI extends ManageBaseAPI {
     workflowActionUserDefinedField: WorkflowActionUserDefinedField,
   ): Promise<WorkflowActionUserDefinedField> {
     return this.request({
-      path: `/system/workflows/userdefinedfields/${id}`,
+      path: `/system/workflows/userdefinedfields/${integerPathParam('id', id)}`,
       method: 'put',
       data: workflowActionUserDefinedField,
     })
@@ -7323,7 +7323,7 @@ export class SystemAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<WorkflowActionUserDefinedField> {
     return this.request({
-      path: `/system/workflows/userdefinedfields/${id}`,
+      path: `/system/workflows/userdefinedfields/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -7333,7 +7333,7 @@ export class SystemAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/system/workflows/userdefinedfields/actions/${parentId}`,
+      path: `/system/workflows/userdefinedfields/actions/${integerPathParam('parentId', parentId)}`,
       method: 'delete',
     })
   }
@@ -7343,7 +7343,7 @@ export class SystemAPI extends ManageBaseAPI {
     workflowActionUserDefinedField: WorkflowActionUserDefinedField,
   ): Promise<WorkflowActionUserDefinedField> {
     return this.request({
-      path: `/system/workflows/userdefinedfields/events/${grandparentId}`,
+      path: `/system/workflows/userdefinedfields/events/${integerPathParam('grandparentId', grandparentId)}`,
       method: 'post',
       data: workflowActionUserDefinedField,
     })
@@ -7355,7 +7355,7 @@ export class SystemAPI extends ManageBaseAPI {
     params: CommonParameters<WorkflowActionUserDefinedField> = {},
   ): Promise<Array<WorkflowActionUserDefinedField>> {
     return this.request({
-      path: `/system/workflows/userdefinedfields/events/${grandparentId}/actions/${parentId}`,
+      path: `/system/workflows/userdefinedfields/events/${integerPathParam('grandparentId', grandparentId)}/actions/${integerPathParam('parentId', parentId)}`,
       method: 'get',
       params,
     })

@@ -1,5 +1,5 @@
 /* This file was auto-generated, do not manually edit. */
-import { ManageBaseAPI } from '../BaseAPI'
+import { ManageBaseAPI, integerPathParam, stringPathParam } from '../BaseAPI'
 import { components } from '../ManageTypes'
 import { CommonParameters } from '../ManageAPI'
 import { NoContentResponse } from '../types'
@@ -169,7 +169,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ProcurementAdjustment> = {},
   ): Promise<ProcurementAdjustment> {
     return this.request({
-      path: `/procurement/adjustments/${id}`,
+      path: `/procurement/adjustments/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -177,7 +177,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementAdjustmentsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/adjustments/${id}`,
+      path: `/procurement/adjustments/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -187,7 +187,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     adjustment: ProcurementAdjustment,
   ): Promise<ProcurementAdjustment> {
     return this.request({
-      path: `/procurement/adjustments/${id}`,
+      path: `/procurement/adjustments/${integerPathParam('id', id)}`,
       method: 'put',
       data: adjustment,
     })
@@ -198,7 +198,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProcurementAdjustment> {
     return this.request({
-      path: `/procurement/adjustments/${id}`,
+      path: `/procurement/adjustments/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -209,7 +209,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<AdjustmentDetail> = {},
   ): Promise<Array<AdjustmentDetail>> {
     return this.request({
-      path: `/procurement/adjustments/${parentId}/details`,
+      path: `/procurement/adjustments/${integerPathParam('parentId', parentId)}/details`,
       method: 'get',
       params,
     })
@@ -220,7 +220,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     adjustmentDetail: AdjustmentDetail,
   ): Promise<AdjustmentDetail> {
     return this.request({
-      path: `/procurement/adjustments/${parentId}/details`,
+      path: `/procurement/adjustments/${integerPathParam('parentId', parentId)}/details`,
       method: 'post',
       data: adjustmentDetail,
     })
@@ -232,7 +232,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<AdjustmentDetail> = {},
   ): Promise<AdjustmentDetail> {
     return this.request({
-      path: `/procurement/adjustments/${parentId}/details/${id}`,
+      path: `/procurement/adjustments/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -243,7 +243,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/adjustments/${parentId}/details/${id}`,
+      path: `/procurement/adjustments/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -253,7 +253,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/adjustments/${parentId}/details/count`,
+      path: `/procurement/adjustments/${integerPathParam('parentId', parentId)}/details/count`,
       method: 'get',
       params,
     })
@@ -290,7 +290,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<AdjustmentType> = {},
   ): Promise<AdjustmentType> {
     return this.request({
-      path: `/procurement/adjustments/types/${id}`,
+      path: `/procurement/adjustments/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -298,7 +298,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementAdjustmentsTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/adjustments/types/${id}`,
+      path: `/procurement/adjustments/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -308,7 +308,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     adjustmentTypes: AdjustmentType,
   ): Promise<AdjustmentType> {
     return this.request({
-      path: `/procurement/adjustments/types/${id}`,
+      path: `/procurement/adjustments/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: adjustmentTypes,
     })
@@ -319,7 +319,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<AdjustmentType> {
     return this.request({
-      path: `/procurement/adjustments/types/${id}`,
+      path: `/procurement/adjustments/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -330,7 +330,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<AdjustmentTypeInfo> = {},
   ): Promise<AdjustmentTypeInfo> {
     return this.request({
-      path: `/procurement/adjustments/types/${id}/info`,
+      path: `/procurement/adjustments/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -341,7 +341,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/adjustments/types/${id}/usages`,
+      path: `/procurement/adjustments/types/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -352,7 +352,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/adjustments/types/${id}/usages/list`,
+      path: `/procurement/adjustments/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -405,7 +405,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/catalog/${catalogItemIdentifier}/quantityOnHand`,
+      path: `/procurement/catalog/${stringPathParam('catalogItemIdentifier', catalogItemIdentifier)}/quantityOnHand`,
       method: 'get',
       params,
     })
@@ -416,7 +416,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<CatalogItem> = {},
   ): Promise<CatalogItem> {
     return this.request({
-      path: `/procurement/catalog/${id}`,
+      path: `/procurement/catalog/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -424,14 +424,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementCatalogById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/catalog/${id}`,
+      path: `/procurement/catalog/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementCatalogById(id: number, catalogItem: CatalogItem): Promise<CatalogItem> {
     return this.request({
-      path: `/procurement/catalog/${id}`,
+      path: `/procurement/catalog/${integerPathParam('id', id)}`,
       method: 'put',
       data: catalogItem,
     })
@@ -442,7 +442,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CatalogItem> {
     return this.request({
-      path: `/procurement/catalog/${id}`,
+      path: `/procurement/catalog/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -450,7 +450,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   postProcurementCatalogByIdCopy(id: number): Promise<CatalogItem> {
     return this.request({
-      path: `/procurement/catalog/${id}/copy`,
+      path: `/procurement/catalog/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -460,7 +460,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<CatalogItemInfo> = {},
   ): Promise<CatalogItemInfo> {
     return this.request({
-      path: `/procurement/catalog/${id}/info`,
+      path: `/procurement/catalog/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -471,7 +471,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     catalogPricing: CatalogPricing,
   ): Promise<CatalogPricing> {
     return this.request({
-      path: `/procurement/catalog/${id}/pricing`,
+      path: `/procurement/catalog/${integerPathParam('id', id)}/pricing`,
       method: 'post',
       data: catalogPricing,
     })
@@ -482,7 +482,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<CatalogComponent> = {},
   ): Promise<Array<CatalogComponent>> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/components`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/components`,
       method: 'get',
       params,
     })
@@ -493,7 +493,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     catalogComponent: CatalogComponent,
   ): Promise<CatalogComponent> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/components`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/components`,
       method: 'post',
       data: catalogComponent,
     })
@@ -505,7 +505,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<CatalogComponent> = {},
   ): Promise<CatalogComponent> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/components/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/components/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -516,7 +516,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/components/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/components/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -527,7 +527,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     catalogComponent: CatalogComponent,
   ): Promise<CatalogComponent> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/components/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/components/${integerPathParam('id', id)}`,
       method: 'put',
       data: catalogComponent,
     })
@@ -539,7 +539,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<CatalogComponent> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/components/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/components/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -550,7 +550,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/components/count`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/components/count`,
       method: 'get',
       params,
     })
@@ -561,7 +561,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<CatalogInventory> = {},
   ): Promise<Array<CatalogInventory>> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/inventory`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/inventory`,
       method: 'get',
       params,
     })
@@ -573,7 +573,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<CatalogInventory> = {},
   ): Promise<CatalogInventory> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/inventory/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/inventory/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -584,7 +584,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/inventory/count`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/inventory/count`,
       method: 'get',
       params,
     })
@@ -595,7 +595,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<MinimumStockByWarehouse> = {},
   ): Promise<Array<MinimumStockByWarehouse>> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/minimumStockByWarehouse`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/minimumStockByWarehouse`,
       method: 'get',
       params,
     })
@@ -606,7 +606,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     minimumStockByWarehouse: MinimumStockByWarehouse,
   ): Promise<MinimumStockByWarehouse> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/minimumStockByWarehouse`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/minimumStockByWarehouse`,
       method: 'post',
       data: minimumStockByWarehouse,
     })
@@ -618,7 +618,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<MinimumStockByWarehouse> = {},
   ): Promise<MinimumStockByWarehouse> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/minimumStockByWarehouse/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/minimumStockByWarehouse/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -629,7 +629,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/minimumStockByWarehouse/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/minimumStockByWarehouse/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -640,7 +640,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     minimumStockByWarehouse: MinimumStockByWarehouse,
   ): Promise<MinimumStockByWarehouse> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/minimumStockByWarehouse/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/minimumStockByWarehouse/${integerPathParam('id', id)}`,
       method: 'put',
       data: minimumStockByWarehouse,
     })
@@ -652,7 +652,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<MinimumStockByWarehouse> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/minimumStockByWarehouse/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/minimumStockByWarehouse/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -663,7 +663,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/minimumStockByWarehouse/count`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/minimumStockByWarehouse/count`,
       method: 'get',
       params,
     })
@@ -674,7 +674,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     id: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/vendors/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/vendors/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -685,7 +685,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     catalogItem: CatalogItem,
   ): Promise<CatalogVendors> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/vendors/${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/vendors/${integerPathParam('id', id)}`,
       method: 'put',
       data: catalogItem,
     })
@@ -697,7 +697,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<BillingCycle> {
     return this.request({
-      path: `/procurement/catalog/${parentId}/vendors/${id}${id}`,
+      path: `/procurement/catalog/${integerPathParam('parentId', parentId)}/vendors/${integerPathParam('id', id)}${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -742,7 +742,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<CatalogVendors> = {},
   ): Promise<Array<CatalogVendors>> {
     return this.request({
-      path: `/procurement/catalog/vendors/${parentId}`,
+      path: `/procurement/catalog/vendors/${integerPathParam('parentId', parentId)}`,
       method: 'get',
       params,
     })
@@ -769,7 +769,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Category> = {},
   ): Promise<Category> {
     return this.request({
-      path: `/procurement/categories/${id}`,
+      path: `/procurement/categories/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -777,14 +777,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementCategoriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/categories/${id}`,
+      path: `/procurement/categories/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementCategoriesById(id: number, category: Category): Promise<Category> {
     return this.request({
-      path: `/procurement/categories/${id}`,
+      path: `/procurement/categories/${integerPathParam('id', id)}`,
       method: 'put',
       data: category,
     })
@@ -795,7 +795,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Category> {
     return this.request({
-      path: `/procurement/categories/${id}`,
+      path: `/procurement/categories/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -806,7 +806,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<CategoryInfo> = {},
   ): Promise<CategoryInfo> {
     return this.request({
-      path: `/procurement/categories/${id}/info`,
+      path: `/procurement/categories/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -817,7 +817,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<LegacySubCategory> = {},
   ): Promise<Array<LegacySubCategory>> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/`,
       method: 'get',
       params,
     })
@@ -828,7 +828,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     subCategory: LegacySubCategory,
   ): Promise<LegacySubCategory> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/`,
       method: 'post',
       data: subCategory,
     })
@@ -840,7 +840,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<LegacySubCategory> = {},
   ): Promise<LegacySubCategory> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/${id}`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -851,7 +851,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/${id}`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -862,7 +862,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     subCategory: LegacySubCategory,
   ): Promise<LegacySubCategory> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/${id}`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/${integerPathParam('id', id)}`,
       method: 'put',
       data: subCategory,
     })
@@ -874,7 +874,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<LegacySubCategory> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/${id}`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -886,7 +886,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<LegacySubCategoryInfo> = {},
   ): Promise<LegacySubCategoryInfo> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/${id}/info`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -897,7 +897,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/count`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/count`,
       method: 'get',
       params,
     })
@@ -908,7 +908,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<LegacySubCategoryInfo> = {},
   ): Promise<Array<LegacySubCategoryInfo>> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/info`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/info`,
       method: 'get',
       params,
     })
@@ -919,7 +919,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/categories/${parentId}/subcategories/info/count`,
+      path: `/procurement/categories/${integerPathParam('parentId', parentId)}/subcategories/info/count`,
       method: 'get',
       params,
     })
@@ -971,7 +971,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementChangeorderById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/changeorder/${id}`,
+      path: `/procurement/changeorder/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -981,7 +981,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ChangeOrder> {
     return this.request({
-      path: `/procurement/changeorder/${id}`,
+      path: `/procurement/changeorder/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1018,7 +1018,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<DirectionalSync> = {},
   ): Promise<DirectionalSync> {
     return this.request({
-      path: `/procurement/directionalSyncs/${id}`,
+      path: `/procurement/directionalSyncs/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1026,7 +1026,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementDirectionalSyncsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/directionalSyncs/${id}`,
+      path: `/procurement/directionalSyncs/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1036,7 +1036,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     directionalSync: DirectionalSync,
   ): Promise<DirectionalSync> {
     return this.request({
-      path: `/procurement/directionalSyncs/${id}`,
+      path: `/procurement/directionalSyncs/${integerPathParam('id', id)}`,
       method: 'put',
       data: directionalSync,
     })
@@ -1047,7 +1047,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<DirectionalSync> {
     return this.request({
-      path: `/procurement/directionalSyncs/${id}`,
+      path: `/procurement/directionalSyncs/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1076,7 +1076,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<InvoiceGrouping> = {},
   ): Promise<InvoiceGrouping> {
     return this.request({
-      path: `/procurement/invoicegrouping/${id}`,
+      path: `/procurement/invoicegrouping/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1084,7 +1084,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementInvoicegroupingById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/invoicegrouping/${id}`,
+      path: `/procurement/invoicegrouping/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1094,7 +1094,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     invoiceGrouping: InvoiceGrouping,
   ): Promise<InvoiceGrouping> {
     return this.request({
-      path: `/procurement/invoicegrouping/${id}`,
+      path: `/procurement/invoicegrouping/${integerPathParam('id', id)}`,
       method: 'put',
       data: invoiceGrouping,
     })
@@ -1105,7 +1105,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<InvoiceGrouping> {
     return this.request({
-      path: `/procurement/invoicegrouping/${id}`,
+      path: `/procurement/invoicegrouping/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1116,7 +1116,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/invoicegrouping/${id}/usages`,
+      path: `/procurement/invoicegrouping/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -1127,7 +1127,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/invoicegrouping/${id}/usages/list`,
+      path: `/procurement/invoicegrouping/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -1172,7 +1172,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Manufacturer> = {},
   ): Promise<Manufacturer> {
     return this.request({
-      path: `/procurement/manufacturers/${id}`,
+      path: `/procurement/manufacturers/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1180,14 +1180,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementManufacturersById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/manufacturers/${id}`,
+      path: `/procurement/manufacturers/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementManufacturersById(id: number, manufacturer: Manufacturer): Promise<Manufacturer> {
     return this.request({
-      path: `/procurement/manufacturers/${id}`,
+      path: `/procurement/manufacturers/${integerPathParam('id', id)}`,
       method: 'put',
       data: manufacturer,
     })
@@ -1198,7 +1198,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Manufacturer> {
     return this.request({
-      path: `/procurement/manufacturers/${id}`,
+      path: `/procurement/manufacturers/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1209,7 +1209,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ManufacturerInfo> = {},
   ): Promise<ManufacturerInfo> {
     return this.request({
-      path: `/procurement/manufacturers/${id}/info`,
+      path: `/procurement/manufacturers/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1256,7 +1256,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<OnHandSerialNumber> = {},
   ): Promise<OnHandSerialNumber> {
     return this.request({
-      path: `/procurement/onhandserialnumbers/${id}`,
+      path: `/procurement/onhandserialnumbers/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1294,7 +1294,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PricingBreak> = {},
   ): Promise<Array<PricingBreak>> {
     return this.request({
-      path: `/procurement/pricingschedules/${grandparentId}/details/${parentId}/breaks`,
+      path: `/procurement/pricingschedules/${integerPathParam('grandparentId', grandparentId)}/details/${integerPathParam('parentId', parentId)}/breaks`,
       method: 'get',
       params,
     })
@@ -1306,7 +1306,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     pricingBreak: PricingBreak,
   ): Promise<PricingBreak> {
     return this.request({
-      path: `/procurement/pricingschedules/${grandparentId}/details/${parentId}/breaks`,
+      path: `/procurement/pricingschedules/${integerPathParam('grandparentId', grandparentId)}/details/${integerPathParam('parentId', parentId)}/breaks`,
       method: 'post',
       data: pricingBreak,
     })
@@ -1319,7 +1319,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PricingBreak> = {},
   ): Promise<PricingBreak> {
     return this.request({
-      path: `/procurement/pricingschedules/${grandparentId}/details/${parentId}/breaks/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('grandparentId', grandparentId)}/details/${integerPathParam('parentId', parentId)}/breaks/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1331,7 +1331,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     grandparentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/pricingschedules/${grandparentId}/details/${parentId}/breaks/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('grandparentId', grandparentId)}/details/${integerPathParam('parentId', parentId)}/breaks/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1343,7 +1343,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     pricingBreak: PricingBreak,
   ): Promise<PricingBreak> {
     return this.request({
-      path: `/procurement/pricingschedules/${grandparentId}/details/${parentId}/breaks/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('grandparentId', grandparentId)}/details/${integerPathParam('parentId', parentId)}/breaks/${integerPathParam('id', id)}`,
       method: 'put',
       data: pricingBreak,
     })
@@ -1356,7 +1356,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PricingBreak> {
     return this.request({
-      path: `/procurement/pricingschedules/${grandparentId}/details/${parentId}/breaks/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('grandparentId', grandparentId)}/details/${integerPathParam('parentId', parentId)}/breaks/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1368,7 +1368,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/pricingschedules/${grandparentId}/details/${parentId}/breaks/count`,
+      path: `/procurement/pricingschedules/${integerPathParam('grandparentId', grandparentId)}/details/${integerPathParam('parentId', parentId)}/breaks/count`,
       method: 'get',
       params,
     })
@@ -1379,7 +1379,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PricingSchedule> = {},
   ): Promise<PricingSchedule> {
     return this.request({
-      path: `/procurement/pricingschedules/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1387,7 +1387,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementPricingschedulesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/pricingschedules/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1397,7 +1397,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     pricingSchedule: PricingSchedule,
   ): Promise<PricingSchedule> {
     return this.request({
-      path: `/procurement/pricingschedules/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('id', id)}`,
       method: 'put',
       data: pricingSchedule,
     })
@@ -1408,7 +1408,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PricingSchedule> {
     return this.request({
-      path: `/procurement/pricingschedules/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1419,7 +1419,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PricingDetail> = {},
   ): Promise<Array<PricingDetail>> {
     return this.request({
-      path: `/procurement/pricingschedules/${parentId}/details`,
+      path: `/procurement/pricingschedules/${integerPathParam('parentId', parentId)}/details`,
       method: 'get',
       params,
     })
@@ -1430,7 +1430,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     pricingDetail: PricingDetail,
   ): Promise<PricingDetail> {
     return this.request({
-      path: `/procurement/pricingschedules/${parentId}/details`,
+      path: `/procurement/pricingschedules/${integerPathParam('parentId', parentId)}/details`,
       method: 'post',
       data: pricingDetail,
     })
@@ -1442,7 +1442,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PricingDetail> = {},
   ): Promise<PricingDetail> {
     return this.request({
-      path: `/procurement/pricingschedules/${parentId}/details/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1453,7 +1453,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/pricingschedules/${parentId}/details/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1464,7 +1464,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     pricingDetail: PricingDetail,
   ): Promise<PricingDetail> {
     return this.request({
-      path: `/procurement/pricingschedules/${parentId}/details/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'put',
       data: pricingDetail,
     })
@@ -1476,7 +1476,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PricingDetail> {
     return this.request({
-      path: `/procurement/pricingschedules/${parentId}/details/${id}`,
+      path: `/procurement/pricingschedules/${integerPathParam('parentId', parentId)}/details/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1487,7 +1487,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/pricingschedules/${parentId}/details/count`,
+      path: `/procurement/pricingschedules/${integerPathParam('parentId', parentId)}/details/count`,
       method: 'get',
       params,
     })
@@ -1522,7 +1522,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ProductItem> = {},
   ): Promise<ProductItem> {
     return this.request({
-      path: `/procurement/products/${id}`,
+      path: `/procurement/products/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1530,14 +1530,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementProductsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/products/${id}`,
+      path: `/procurement/products/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementProductsById(id: number, productItem: ProductItem): Promise<ProductItem> {
     return this.request({
-      path: `/procurement/products/${id}`,
+      path: `/procurement/products/${integerPathParam('id', id)}`,
       method: 'put',
       data: productItem,
     })
@@ -1548,7 +1548,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProductItem> {
     return this.request({
-      path: `/procurement/products/${id}`,
+      path: `/procurement/products/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1556,7 +1556,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   postProcurementProductsByIdDetach(id: number, detach: ProductDetach): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/products/${id}/detach`,
+      path: `/procurement/products/${integerPathParam('id', id)}/detach`,
       method: 'post',
       data: detach,
     })
@@ -1567,7 +1567,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ProductComponent> = {},
   ): Promise<Array<ProductComponent>> {
     return this.request({
-      path: `/procurement/products/${parentId}/components`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/components`,
       method: 'get',
       params,
     })
@@ -1578,7 +1578,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     productComponent: ProductComponent,
   ): Promise<Array<ProductComponent>> {
     return this.request({
-      path: `/procurement/products/${parentId}/components`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/components`,
       method: 'post',
       data: productComponent,
     })
@@ -1590,7 +1590,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ProductComponent> = {},
   ): Promise<Array<ProductComponent>> {
     return this.request({
-      path: `/procurement/products/${parentId}/components/${id}`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/components/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1601,7 +1601,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/products/${parentId}/components/${id}`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/components/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1612,7 +1612,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     productComponent: ProductComponent,
   ): Promise<Array<ProductComponent>> {
     return this.request({
-      path: `/procurement/products/${parentId}/components/${id}`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/components/${integerPathParam('id', id)}`,
       method: 'put',
       data: productComponent,
     })
@@ -1624,7 +1624,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Array<ProductComponent>> {
     return this.request({
-      path: `/procurement/products/${parentId}/components/${id}`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/components/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1635,7 +1635,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/products/${parentId}/components/count`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/components/count`,
       method: 'get',
       params,
     })
@@ -1646,7 +1646,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ProductPickingShippingDetail> = {},
   ): Promise<Array<ProductPickingShippingDetail>> {
     return this.request({
-      path: `/procurement/products/${parentId}/pickingShippingDetails`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/pickingShippingDetails`,
       method: 'get',
       params,
     })
@@ -1657,7 +1657,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     productPickingShippingDetails: ProductPickingShippingDetail,
   ): Promise<Array<ProductPickingShippingDetail>> {
     return this.request({
-      path: `/procurement/products/${parentId}/pickingShippingDetails`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/pickingShippingDetails`,
       method: 'post',
       data: productPickingShippingDetails,
     })
@@ -1669,7 +1669,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ProductPickingShippingDetail> = {},
   ): Promise<Array<ProductPickingShippingDetail>> {
     return this.request({
-      path: `/procurement/products/${parentId}/pickingShippingDetails/${id}`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/pickingShippingDetails/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1680,7 +1680,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/products/${parentId}/pickingShippingDetails/${id}`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/pickingShippingDetails/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1691,7 +1691,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     productPickingShippingDetails: ProductPickingShippingDetail,
   ): Promise<Array<ProductPickingShippingDetail>> {
     return this.request({
-      path: `/procurement/products/${parentId}/pickingShippingDetails/${id}`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/pickingShippingDetails/${integerPathParam('id', id)}`,
       method: 'put',
       data: productPickingShippingDetails,
     })
@@ -1703,7 +1703,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Array<ProductPickingShippingDetail>> {
     return this.request({
-      path: `/procurement/products/${parentId}/pickingShippingDetails/${id}`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/pickingShippingDetails/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1714,7 +1714,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/products/${parentId}/pickingShippingDetails/count`,
+      path: `/procurement/products/${integerPathParam('parentId', parentId)}/pickingShippingDetails/count`,
       method: 'get',
       params,
     })
@@ -1751,7 +1751,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrder> = {},
   ): Promise<PurchaseOrder> {
     return this.request({
-      path: `/procurement/purchaseorders/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1759,7 +1759,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementPurchaseordersById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/purchaseorders/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1769,7 +1769,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrder: PurchaseOrder,
   ): Promise<PurchaseOrder> {
     return this.request({
-      path: `/procurement/purchaseorders/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('id', id)}`,
       method: 'put',
       data: purchaseOrder,
     })
@@ -1780,7 +1780,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PurchaseOrder> {
     return this.request({
-      path: `/procurement/purchaseorders/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1788,7 +1788,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   postProcurementPurchaseordersByIdCopy(id: number): Promise<PurchaseOrder> {
     return this.request({
-      path: `/procurement/purchaseorders/${id}/copy`,
+      path: `/procurement/purchaseorders/${integerPathParam('id', id)}/copy`,
       method: 'post',
     })
   }
@@ -1798,7 +1798,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderInfo> = {},
   ): Promise<PurchaseOrderInfo> {
     return this.request({
-      path: `/procurement/purchaseorders/${id}/info`,
+      path: `/procurement/purchaseorders/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -1809,7 +1809,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<HttpResponseMessage> = {},
   ): Promise<HttpResponseMessage> {
     return this.request({
-      path: `/procurement/purchaseorders/${id}/quickAccess/count`,
+      path: `/procurement/purchaseorders/${integerPathParam('id', id)}/quickAccess/count`,
       method: 'get',
       params,
     })
@@ -1817,14 +1817,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   postProcurementPurchaseordersByIdRebatch(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/procurement/purchaseorders/${id}/rebatch`,
+      path: `/procurement/purchaseorders/${integerPathParam('id', id)}/rebatch`,
       method: 'post',
     })
   }
 
   postProcurementPurchaseordersByIdUnbatch(id: number): Promise<SuccessResponse> {
     return this.request({
-      path: `/procurement/purchaseorders/${id}/unbatch`,
+      path: `/procurement/purchaseorders/${integerPathParam('id', id)}/unbatch`,
       method: 'post',
     })
   }
@@ -1834,7 +1834,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderLineItem> = {},
   ): Promise<Array<PurchaseOrderLineItem>> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems`,
       method: 'get',
       params,
     })
@@ -1845,7 +1845,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderLineItem: PurchaseOrderLineItem,
   ): Promise<PurchaseOrderLineItem> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems`,
       method: 'post',
       data: purchaseOrderLineItem,
     })
@@ -1853,7 +1853,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementPurchaseordersByParentIdLineitems(parentId: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems`,
       method: 'delete',
     })
   }
@@ -1864,7 +1864,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderLineItem> = {},
   ): Promise<PurchaseOrderLineItem> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1876,7 +1876,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderLineItem: PurchaseOrderLineItem,
   ): Promise<PurchaseOrderLineItem> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems/${integerPathParam('id', id)}`,
       method: 'put',
       data: purchaseOrderLineItem,
     })
@@ -1888,7 +1888,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PurchaseOrderLineItem> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -1899,7 +1899,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderLineItems: Array<PurchaseOrderLineItem>,
   ): Promise<BulkResult> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems/bulk`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems/bulk`,
       method: 'post',
       data: purchaseOrderLineItems,
     })
@@ -1910,7 +1910,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderLineItems: IdCollection,
   ): Promise<BulkResult> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems/bulk`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems/bulk`,
       method: 'delete',
       data: purchaseOrderLineItems,
     })
@@ -1921,7 +1921,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderLineItems: Array<PurchaseOrderLineItem>,
   ): Promise<BulkResult> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems/bulk`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems/bulk`,
       method: 'put',
       data: purchaseOrderLineItems,
     })
@@ -1932,7 +1932,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/lineitems/count`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/lineitems/count`,
       method: 'get',
       params,
     })
@@ -1943,7 +1943,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderNote> = {},
   ): Promise<Array<PurchaseOrderNote>> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/notes`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/notes`,
       method: 'get',
       params,
     })
@@ -1954,7 +1954,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     PurchaseOrderNote: PurchaseOrderNote,
   ): Promise<PurchaseOrderNote> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/notes`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/notes`,
       method: 'post',
       data: PurchaseOrderNote,
     })
@@ -1966,7 +1966,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderNote> = {},
   ): Promise<PurchaseOrderNote> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/notes/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -1977,7 +1977,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/notes/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -1988,7 +1988,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     PurchaseOrderNote: PurchaseOrderNote,
   ): Promise<PurchaseOrderNote> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/notes/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'put',
       data: PurchaseOrderNote,
     })
@@ -2000,7 +2000,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PurchaseOrderNote> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/notes/${id}`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/notes/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2011,7 +2011,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/purchaseorders/${parentId}/notes/count`,
+      path: `/procurement/purchaseorders/${integerPathParam('parentId', parentId)}/notes/count`,
       method: 'get',
       params,
     })
@@ -2068,7 +2068,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderStatus> = {},
   ): Promise<PurchaseOrderStatus> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2076,7 +2076,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementPurchaseorderstatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2086,7 +2086,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PurchaseOrderStatus> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2097,7 +2097,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderStatus: PurchaseOrderStatus,
   ): Promise<PurchaseOrderStatus> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: purchaseOrderStatus,
     })
@@ -2108,7 +2108,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderStatusInfo> = {},
   ): Promise<PurchaseOrderStatusInfo> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${id}/info`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2119,7 +2119,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${id}/usages`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2130,7 +2130,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${id}/usages/list`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2141,7 +2141,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderStatusEmailTemplate> = {},
   ): Promise<Array<PurchaseOrderStatusEmailTemplate>> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/emailtemplates/`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/emailtemplates/`,
       method: 'get',
       params,
     })
@@ -2152,7 +2152,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderStatusEmailTemplate: PurchaseOrderStatusEmailTemplate,
   ): Promise<PurchaseOrderStatusEmailTemplate> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/emailtemplates/`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/emailtemplates/`,
       method: 'post',
       data: purchaseOrderStatusEmailTemplate,
     })
@@ -2164,7 +2164,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderStatusEmailTemplate> = {},
   ): Promise<PurchaseOrderStatusEmailTemplate> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/emailtemplates/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2175,7 +2175,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/emailtemplates/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2186,7 +2186,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderStatusEmailTemplate: PurchaseOrderStatusEmailTemplate,
   ): Promise<PurchaseOrderStatusEmailTemplate> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/emailtemplates/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'put',
       data: purchaseOrderStatusEmailTemplate,
     })
@@ -2198,7 +2198,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PurchaseOrderStatusEmailTemplate> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/emailtemplates/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2209,7 +2209,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/emailtemplates/count`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/emailtemplates/count`,
       method: 'get',
       params,
     })
@@ -2220,7 +2220,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderStatusNotification> = {},
   ): Promise<Array<PurchaseOrderStatusNotification>> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/notifications`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'get',
       params,
     })
@@ -2231,7 +2231,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderStatusNotification: PurchaseOrderStatusNotification,
   ): Promise<PurchaseOrderStatusNotification> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/notifications`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'post',
       data: purchaseOrderStatusNotification,
     })
@@ -2243,7 +2243,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<PurchaseOrderStatusNotification> = {},
   ): Promise<PurchaseOrderStatusNotification> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/notifications/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2254,7 +2254,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/notifications/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2265,7 +2265,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     purchaseOrderStatusNotification: PurchaseOrderStatusNotification,
   ): Promise<PurchaseOrderStatusNotification> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/notifications/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: purchaseOrderStatusNotification,
     })
@@ -2277,7 +2277,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<PurchaseOrderStatusNotification> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/notifications/${id}`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2288,7 +2288,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/purchaseorderstatuses/${parentId}/notifications/count`,
+      path: `/procurement/purchaseorderstatuses/${integerPathParam('parentId', parentId)}/notifications/count`,
       method: 'get',
       params,
     })
@@ -2351,7 +2351,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaAction> = {},
   ): Promise<RmaAction> {
     return this.request({
-      path: `/procurement/rmaActions/${id}`,
+      path: `/procurement/rmaActions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2359,14 +2359,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementRmaActionsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/rmaActions/${id}`,
+      path: `/procurement/rmaActions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementRmaActionsById(id: number, rmaAction: RmaAction): Promise<RmaAction> {
     return this.request({
-      path: `/procurement/rmaActions/${id}`,
+      path: `/procurement/rmaActions/${integerPathParam('id', id)}`,
       method: 'put',
       data: rmaAction,
     })
@@ -2377,7 +2377,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<RmaAction> {
     return this.request({
-      path: `/procurement/rmaActions/${id}`,
+      path: `/procurement/rmaActions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2388,7 +2388,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaActionInfo> = {},
   ): Promise<RmaActionInfo> {
     return this.request({
-      path: `/procurement/rmaActions/${id}/info`,
+      path: `/procurement/rmaActions/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2399,7 +2399,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/rmaActions/${id}/usages`,
+      path: `/procurement/rmaActions/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2410,7 +2410,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/rmaActions/${id}/usages/list`,
+      path: `/procurement/rmaActions/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2465,7 +2465,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaDisposition> = {},
   ): Promise<RmaDisposition> {
     return this.request({
-      path: `/procurement/RMADispositions/${id}`,
+      path: `/procurement/RMADispositions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2473,7 +2473,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementRMADispositionsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/RMADispositions/${id}`,
+      path: `/procurement/RMADispositions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2483,7 +2483,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     rmaDisposition: RmaDisposition,
   ): Promise<RmaDisposition> {
     return this.request({
-      path: `/procurement/RMADispositions/${id}`,
+      path: `/procurement/RMADispositions/${integerPathParam('id', id)}`,
       method: 'put',
       data: rmaDisposition,
     })
@@ -2494,7 +2494,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<RmaDisposition> {
     return this.request({
-      path: `/procurement/RMADispositions/${id}`,
+      path: `/procurement/RMADispositions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2505,7 +2505,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaDispositionInfo> = {},
   ): Promise<RmaDispositionInfo> {
     return this.request({
-      path: `/procurement/RMADispositions/${id}/info`,
+      path: `/procurement/RMADispositions/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2516,7 +2516,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/RMADispositions/${id}/usages`,
+      path: `/procurement/RMADispositions/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2527,7 +2527,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/RMADispositions/${id}/usages/list`,
+      path: `/procurement/RMADispositions/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2580,7 +2580,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaStatus> = {},
   ): Promise<RmaStatus> {
     return this.request({
-      path: `/procurement/rmaStatuses/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2588,14 +2588,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementRmaStatusesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/rmaStatuses/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementRmaStatusesById(id: number, rmaStatus: RmaStatus): Promise<RmaStatus> {
     return this.request({
-      path: `/procurement/rmaStatuses/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('id', id)}`,
       method: 'put',
       data: rmaStatus,
     })
@@ -2606,7 +2606,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<RmaStatus> {
     return this.request({
-      path: `/procurement/rmaStatuses/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2617,7 +2617,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaStatusInfo> = {},
   ): Promise<RmaStatusInfo> {
     return this.request({
-      path: `/procurement/rmaStatuses/${id}/info`,
+      path: `/procurement/rmaStatuses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -2628,7 +2628,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/rmaStatuses/${id}/usages`,
+      path: `/procurement/rmaStatuses/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -2639,7 +2639,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/rmaStatuses/${id}/usages/list`,
+      path: `/procurement/rmaStatuses/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -2650,7 +2650,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaStatusEmailTemplate> = {},
   ): Promise<Array<RmaStatusEmailTemplate>> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/emailtemplates/`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/emailtemplates/`,
       method: 'get',
       params,
     })
@@ -2661,7 +2661,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     rmaStatusEmailTemplate: RmaStatusEmailTemplate,
   ): Promise<RmaStatusEmailTemplate> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/emailtemplates/`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/emailtemplates/`,
       method: 'post',
       data: rmaStatusEmailTemplate,
     })
@@ -2673,7 +2673,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaStatusEmailTemplate> = {},
   ): Promise<RmaStatusEmailTemplate> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/emailtemplates/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2684,7 +2684,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/emailtemplates/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2695,7 +2695,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     rmaStatusEmailTemplate: RmaStatusEmailTemplate,
   ): Promise<RmaStatusEmailTemplate> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/emailtemplates/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'put',
       data: rmaStatusEmailTemplate,
     })
@@ -2707,7 +2707,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<RmaStatusEmailTemplate> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/emailtemplates/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/emailtemplates/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2718,7 +2718,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/emailtemplates/count`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/emailtemplates/count`,
       method: 'get',
       params,
     })
@@ -2729,7 +2729,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaStatusNotification> = {},
   ): Promise<Array<RmaStatusNotification>> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/notifications`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'get',
       params,
     })
@@ -2740,7 +2740,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     rmaStatusNotification: RmaStatusNotification,
   ): Promise<RmaStatusNotification> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/notifications`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/notifications`,
       method: 'post',
       data: rmaStatusNotification,
     })
@@ -2752,7 +2752,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<RmaStatusNotification> = {},
   ): Promise<RmaStatusNotification> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/notifications/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2763,7 +2763,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/notifications/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2774,7 +2774,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     rmaStatusNotification: RmaStatusNotification,
   ): Promise<RmaStatusNotification> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/notifications/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'put',
       data: rmaStatusNotification,
     })
@@ -2786,7 +2786,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<RmaStatusNotification> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/notifications/${id}`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/notifications/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2797,7 +2797,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/rmaStatuses/${parentId}/notifications/count`,
+      path: `/procurement/rmaStatuses/${integerPathParam('parentId', parentId)}/notifications/count`,
       method: 'get',
       params,
     })
@@ -2847,7 +2847,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   getProcurementRmaTagsById(id: number, params: CommonParameters<RmaTag> = {}): Promise<RmaTag> {
     return this.request({
-      path: `/procurement/rmaTags/${id}`,
+      path: `/procurement/rmaTags/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2855,14 +2855,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementRmaTagsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/rmaTags/${id}`,
+      path: `/procurement/rmaTags/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementRmaTagsById(id: number, rmaTag: RmaTag): Promise<RmaTag> {
     return this.request({
-      path: `/procurement/rmaTags/${id}`,
+      path: `/procurement/rmaTags/${integerPathParam('id', id)}`,
       method: 'put',
       data: rmaTag,
     })
@@ -2870,7 +2870,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   patchProcurementRmaTagsById(id: number, patchOperations: Array<PatchOperation>): Promise<RmaTag> {
     return this.request({
-      path: `/procurement/rmaTags/${id}`,
+      path: `/procurement/rmaTags/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2907,7 +2907,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ProcurementSetting> = {},
   ): Promise<ProcurementSetting> {
     return this.request({
-      path: `/procurement/settings/${id}`,
+      path: `/procurement/settings/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2918,7 +2918,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     procurementSetting: ProcurementSetting,
   ): Promise<ProcurementSetting> {
     return this.request({
-      path: `/procurement/settings/${id}`,
+      path: `/procurement/settings/${integerPathParam('id', id)}`,
       method: 'put',
       data: procurementSetting,
     })
@@ -2929,7 +2929,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProcurementSetting> {
     return this.request({
-      path: `/procurement/settings/${id}`,
+      path: `/procurement/settings/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -2966,7 +2966,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ShipmentMethod> = {},
   ): Promise<ShipmentMethod> {
     return this.request({
-      path: `/procurement/shipmentmethods/${id}`,
+      path: `/procurement/shipmentmethods/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -2974,7 +2974,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementShipmentmethodsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/shipmentmethods/${id}`,
+      path: `/procurement/shipmentmethods/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -2984,7 +2984,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     shipmentMethod: ShipmentMethod,
   ): Promise<ShipmentMethod> {
     return this.request({
-      path: `/procurement/shipmentmethods/${id}`,
+      path: `/procurement/shipmentmethods/${integerPathParam('id', id)}`,
       method: 'put',
       data: shipmentMethod,
     })
@@ -2995,7 +2995,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ShipmentMethod> {
     return this.request({
-      path: `/procurement/shipmentmethods/${id}`,
+      path: `/procurement/shipmentmethods/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3006,7 +3006,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ShipmentMethodInfo> = {},
   ): Promise<ShipmentMethodInfo> {
     return this.request({
-      path: `/procurement/shipmentmethods/${id}/info`,
+      path: `/procurement/shipmentmethods/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3017,7 +3017,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/shipmentmethods/${id}/usages`,
+      path: `/procurement/shipmentmethods/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -3028,7 +3028,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/shipmentmethods/${id}/usages/list`,
+      path: `/procurement/shipmentmethods/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -3083,7 +3083,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<SubCategory> = {},
   ): Promise<SubCategory> {
     return this.request({
-      path: `/procurement/subcategories/${id}`,
+      path: `/procurement/subcategories/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3091,14 +3091,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementSubcategoriesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/subcategories/${id}`,
+      path: `/procurement/subcategories/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementSubcategoriesById(id: number, subCategory: SubCategory): Promise<SubCategory> {
     return this.request({
-      path: `/procurement/subcategories/${id}`,
+      path: `/procurement/subcategories/${integerPathParam('id', id)}`,
       method: 'put',
       data: subCategory,
     })
@@ -3109,7 +3109,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<SubCategory> {
     return this.request({
-      path: `/procurement/subcategories/${id}`,
+      path: `/procurement/subcategories/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3120,7 +3120,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<SubCategoryInfo> = {},
   ): Promise<SubCategoryInfo> {
     return this.request({
-      path: `/procurement/subcategories/${id}/info`,
+      path: `/procurement/subcategories/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3131,7 +3131,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/subcategories/${id}/usages`,
+      path: `/procurement/subcategories/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -3142,7 +3142,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/subcategories/${id}/usages/list`,
+      path: `/procurement/subcategories/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -3195,7 +3195,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ProductType> = {},
   ): Promise<ProductType> {
     return this.request({
-      path: `/procurement/types/${id}`,
+      path: `/procurement/types/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3203,14 +3203,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementTypesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/types/${id}`,
+      path: `/procurement/types/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementTypesById(id: number, productTypes: ProductType): Promise<ProductType> {
     return this.request({
-      path: `/procurement/types/${id}`,
+      path: `/procurement/types/${integerPathParam('id', id)}`,
       method: 'put',
       data: productTypes,
     })
@@ -3221,7 +3221,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<ProductType> {
     return this.request({
-      path: `/procurement/types/${id}`,
+      path: `/procurement/types/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3232,7 +3232,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<ProductTypeInfo> = {},
   ): Promise<ProductTypeInfo> {
     return this.request({
-      path: `/procurement/types/${id}/info`,
+      path: `/procurement/types/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3243,7 +3243,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/types/${id}/usages`,
+      path: `/procurement/types/${integerPathParam('id', id)}/usages`,
       method: 'get',
       params,
     })
@@ -3254,7 +3254,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Usage> = {},
   ): Promise<Array<Usage>> {
     return this.request({
-      path: `/procurement/types/${id}/usages/list`,
+      path: `/procurement/types/${integerPathParam('id', id)}/usages/list`,
       method: 'get',
       params,
     })
@@ -3309,7 +3309,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<UnitOfMeasure> = {},
   ): Promise<UnitOfMeasure> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${id}`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3317,7 +3317,7 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementUnitOfMeasuresById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${id}`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3327,7 +3327,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     unitOfMeasure: UnitOfMeasure,
   ): Promise<UnitOfMeasure> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${id}`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('id', id)}`,
       method: 'put',
       data: unitOfMeasure,
     })
@@ -3338,7 +3338,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<UnitOfMeasure> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${id}`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3349,7 +3349,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Conversion> = {},
   ): Promise<Array<Conversion>> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${parentId}/conversions`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('parentId', parentId)}/conversions`,
       method: 'get',
       params,
     })
@@ -3360,7 +3360,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     conversion: Conversion,
   ): Promise<Conversion> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${parentId}/conversions`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('parentId', parentId)}/conversions`,
       method: 'post',
       data: conversion,
     })
@@ -3372,7 +3372,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Conversion> = {},
   ): Promise<Conversion> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${parentId}/conversions/${id}`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('parentId', parentId)}/conversions/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3383,7 +3383,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     parentId: number,
   ): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${parentId}/conversions/${id}`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('parentId', parentId)}/conversions/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
@@ -3394,7 +3394,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     conversion: Conversion,
   ): Promise<Conversion> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${parentId}/conversions/${id}`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('parentId', parentId)}/conversions/${integerPathParam('id', id)}`,
       method: 'put',
       data: conversion,
     })
@@ -3406,7 +3406,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Conversion> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${parentId}/conversions/${id}`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('parentId', parentId)}/conversions/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3417,7 +3417,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/unitOfMeasures/${parentId}/conversions/count`,
+      path: `/procurement/unitOfMeasures/${integerPathParam('parentId', parentId)}/conversions/count`,
       method: 'get',
       params,
     })
@@ -3454,7 +3454,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<WarehouseBin> = {},
   ): Promise<WarehouseBin> {
     return this.request({
-      path: `/procurement/warehouseBins/${id}`,
+      path: `/procurement/warehouseBins/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3462,14 +3462,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementWarehouseBinsById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/warehouseBins/${id}`,
+      path: `/procurement/warehouseBins/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementWarehouseBinsById(id: number, warehouseBin: WarehouseBin): Promise<WarehouseBin> {
     return this.request({
-      path: `/procurement/warehouseBins/${id}`,
+      path: `/procurement/warehouseBins/${integerPathParam('id', id)}`,
       method: 'put',
       data: warehouseBin,
     })
@@ -3480,7 +3480,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<WarehouseBin> {
     return this.request({
-      path: `/procurement/warehouseBins/${id}`,
+      path: `/procurement/warehouseBins/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3491,7 +3491,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<WarehouseBinInfo> = {},
   ): Promise<WarehouseBinInfo> {
     return this.request({
-      path: `/procurement/warehouseBins/${id}/info`,
+      path: `/procurement/warehouseBins/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
@@ -3502,7 +3502,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<InventoryOnHand> = {},
   ): Promise<Array<InventoryOnHand>> {
     return this.request({
-      path: `/procurement/warehouseBins/${parentId}/inventoryOnHand`,
+      path: `/procurement/warehouseBins/${integerPathParam('parentId', parentId)}/inventoryOnHand`,
       method: 'get',
       params,
     })
@@ -3514,7 +3514,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<InventoryOnHand> = {},
   ): Promise<InventoryOnHand> {
     return this.request({
-      path: `/procurement/warehouseBins/${parentId}/inventoryOnHand/${id}`,
+      path: `/procurement/warehouseBins/${integerPathParam('parentId', parentId)}/inventoryOnHand/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3525,7 +3525,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Count> = {},
   ): Promise<Count> {
     return this.request({
-      path: `/procurement/warehouseBins/${parentId}/inventoryOnHand/count`,
+      path: `/procurement/warehouseBins/${integerPathParam('parentId', parentId)}/inventoryOnHand/count`,
       method: 'get',
       params,
     })
@@ -3578,7 +3578,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<Warehouse> = {},
   ): Promise<Warehouse> {
     return this.request({
-      path: `/procurement/warehouses/${id}`,
+      path: `/procurement/warehouses/${integerPathParam('id', id)}`,
       method: 'get',
       params,
     })
@@ -3586,14 +3586,14 @@ export class ProcurementAPI extends ManageBaseAPI {
 
   deleteProcurementWarehousesById(id: number): Promise<NoContentResponse> {
     return this.request({
-      path: `/procurement/warehouses/${id}`,
+      path: `/procurement/warehouses/${integerPathParam('id', id)}`,
       method: 'delete',
     })
   }
 
   putProcurementWarehousesById(id: number, warehouse: Warehouse): Promise<Warehouse> {
     return this.request({
-      path: `/procurement/warehouses/${id}`,
+      path: `/procurement/warehouses/${integerPathParam('id', id)}`,
       method: 'put',
       data: warehouse,
     })
@@ -3604,7 +3604,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     patchOperations: Array<PatchOperation>,
   ): Promise<Warehouse> {
     return this.request({
-      path: `/procurement/warehouses/${id}`,
+      path: `/procurement/warehouses/${integerPathParam('id', id)}`,
       method: 'patch',
       data: patchOperations,
     })
@@ -3615,7 +3615,7 @@ export class ProcurementAPI extends ManageBaseAPI {
     params: CommonParameters<WarehouseInfo> = {},
   ): Promise<WarehouseInfo> {
     return this.request({
-      path: `/procurement/warehouses/${id}/info`,
+      path: `/procurement/warehouses/${integerPathParam('id', id)}/info`,
       method: 'get',
       params,
     })
